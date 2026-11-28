@@ -62,6 +62,41 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Make Friends &amp; Photowalk Meetup",
+    "image": "https://cdn-az.allevents.in/events9/banners/dbce7c6dcf2ad5f47f61f772febb6043405a931e8e860ffd8e27872e56333513-rimg-w1200-h675-dcf8f8f8-gmir?v=1787974811",
+    "startDate": "2026-12-26T10:00:00+05:30",
+    "endDate": "2026-12-26T12:00:00+05:30",
+    "url": "https://allevents.in/bangalore/make-friends-and-photowalk-meetup/200029764432013",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru (currently online during our photo challenges)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cubbon Park, Zubaida Mansion, Ambedkar Veedhi, Sampangi Rama Nagar, Bengaluru 560001, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.977122135749",
+        "longitude": "77.594642461457"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "📸 GLOBAL PHOTOWALK MEETUP 🌍\nMeet new people, make friends & explore the city through photography!\n..........\nBring your phone or camera — beginners and professionals are all welcome.\nThis is above all a social event to meet new people while enjoying a fun photowalk.\n..........\n✨ Details\nOnline regis",
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "BlaBla Language Exchange - India",
+        "url": "https://allevents.in/org/blabla-language-exchange-india/20346061"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Candlelight Open Air: Best of Bollywood | Bengaluru",
     "image": "https://cdn-az.allevents.in/events4/banners/c04ff8ee8abc3e6c4c0641b9260f251ea25120e4a9422e89a11b2595af4ec720-rimg-w768-h768-dc080808-gmir?v=1788368284",
     "startDate": "2026-12-26T23:00:00+05:30",
@@ -90,41 +125,6 @@
         "@type": "Organization",
         "name": "Spotlight & Stadium",
         "url": "https://allevents.in/org/spotlight-and-stadium/27513115"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "name": "South Side Story 2026 - Bengaluru",
-    "image": "https://cdn-az.allevents.in/events10/banners/3badf49e078adb3791b52b9a419c6f5cdee9743a2500ab73a4bdb002ae6b9b69-rimg-w1200-h628-dc080818-gmir?v=1788532441",
-    "startDate": "2026-11-28T14:00:00+05:30",
-    "url": "https://allevents.in/bangalore/south-side-story-2026-bengaluru/200030629077923",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Bhartiya City Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "487 Hegde Nagar Main Road, Ramakrishna Hegde Nagar, Bengaluru 560077, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.07350051949",
-        "longitude": "77.633662009612"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "RED FM South Side Story is Coming to Bengaluru!\n\nGet ready! RED FM South Side Story is finally making its much-awaited Bengaluru debut on November 28, 2026, at Bhartiya Mall of Bengaluru.\n\n📅 Date: November 28, 2026\n📍 Venue: Bhartiya Mall – Mall Of Bengaluru, Thanisandra Main Road\n🎟️ Tickets: Availab",
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "RED FM Bengaluru",
-        "url": "https://allevents.in/org/red-fm-bengaluru/23265297",
-        "description": "Namma Bengaluru's one-stop for Entertainment"
       }
     ]
   },
@@ -811,25 +811,25 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "18 Adavr Barri - Solo Special by Vadiraj",
-    "image": "https://cdn-az.allevents.in/events1/banners/962e06b0-d917-11f1-903c-1fb53f357c14-rimg-w1200-h600-dc180808-gmir.jpg?v=1793883075",
-    "startDate": "2026-11-28T16:00:00+05:30",
-    "endDate": "2026-11-28T17:30:00+05:30",
-    "url": "https://allevents.in/bangalore/18-adavr-barri-solo-special-by-vadiraj/3900030976911915",
+    "image": "https://cdn-az.allevents.in/events1/banners/962e06b0-d917-11f1-903c-1fb53f357c14-rimg-w1200-h600-dc180808-gmir.jpg?v=1793883081",
+    "startDate": "2026-12-05T16:00:00+05:30",
+    "endDate": "2026-12-05T17:30:00+05:30",
+    "url": "https://allevents.in/bangalore/18-adavr-barri-solo-special-by-vadiraj/3900030976912921",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "The Laugh Junction: Bengaluru",
+      "name": "Vyoma ArtSpace and Studio Theatre: Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "No.17, 2nd floor, 9th main, 17th cross Road, Sector 7, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "streetAddress": "126/A, 8th Main Road, 3rd Phase, JP Nagar, Bengaluru, Karnataka 560078, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9122",
-        "longitude": "77.6357"
+        "latitude": "12.915",
+        "longitude": "77.5951"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -840,9 +840,9 @@
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
         "availabilityStarts": "2026-11-05",
-        "availabilityEnds": "2026-11-28T17:30:00+05:30",
+        "availabilityEnds": "2026-12-05T17:30:00+05:30",
         "validFrom": "2026-11-05",
-        "url": "https://allevents.in/bangalore/18-adavr-barri-solo-special-by-vadiraj/3900030976911915"
+        "url": "https://allevents.in/bangalore/18-adavr-barri-solo-special-by-vadiraj/3900030976912921"
       }
     ]
   },
@@ -928,25 +928,25 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Dirty Biryani",
-    "image": "https://cdn-az.allevents.in/events6/banners/203efc90-dee2-11f1-9229-e1e3625cadbe-rimg-w1200-h600-dcf8f868-gmir.jpg?v=1794519833",
-    "startDate": "2026-12-20T15:00:00+05:30",
-    "endDate": "2026-12-20T16:40:00+05:30",
-    "url": "https://allevents.in/bangalore/dirty-biryani/3900030977162643",
+    "image": "https://cdn-az.allevents.in/events6/banners/203efc90-dee2-11f1-9229-e1e3625cadbe-rimg-w1200-h600-dcf8f868-gmir.jpg?v=1794519821",
+    "startDate": "2026-12-12T15:30:00+05:30",
+    "endDate": "2026-12-12T17:10:00+05:30",
+    "url": "https://allevents.in/bangalore/dirty-biryani/3900030977161332",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Sabha Blr: Bengaluru",
+      "name": "Vyoma ArtSpace and Studio Theatre: Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "262, Kamaraj Road, Shivaji Nagar, Bengaluru, Karnataka 560042, India",
+        "streetAddress": "126/A, 8th Main Road, 3rd Phase, JP Nagar, Bengaluru, Karnataka 560078, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9835",
-        "longitude": "77.611"
+        "latitude": "12.915",
+        "longitude": "77.5951"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -957,48 +957,9 @@
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
         "availabilityStarts": "2026-11-05",
-        "availabilityEnds": "2026-12-20T16:40:00+05:30",
+        "availabilityEnds": "2026-12-12T17:10:00+05:30",
         "validFrom": "2026-11-05",
-        "url": "https://allevents.in/bangalore/dirty-biryani/3900030977162643"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Pukkate Salahe (Comedy Drama)",
-    "image": "https://cdn-az.allevents.in/events6/banners/8a01d160-ea0f-11f1-a9c1-936d785209d3-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1795748788",
-    "startDate": "2026-11-28T19:00:00+05:30",
-    "endDate": "2026-11-28T20:30:00+05:30",
-    "url": "https://allevents.in/bangalore/pukkate-salahe-comedy-drama/3900030977172453",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Dr.C Ashwath Kala Bhavana: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "7th Cross Road, NR Colony, Basavanagudi, Bengaluru, Karnataka 560004, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9378",
-        "longitude": "77.5694"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Based on popular writer Dundiraj's play, Vikasam presents \"Pukkate Salahe\". A humorous satire based on a TV Show that claims to solve problems based on astrology to people who call them from all over Karnataka. You get a chance to hear various dialects of Kannada.",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-05",
-        "availabilityEnds": "2026-11-28T20:30:00+05:30",
-        "validFrom": "2026-11-05",
-        "url": "https://allevents.in/bangalore/pukkate-salahe-comedy-drama/3900030977172453"
+        "url": "https://allevents.in/bangalore/dirty-biryani/3900030977161332"
       }
     ]
   },
@@ -1084,7 +1045,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Gumma Banda Gumma",
-    "image": "https://cdn-az.allevents.in/events7/banners/067cad40-d9b8-11f1-8ed8-ab03d89c84bc-rimg-w1200-h600-dc68b8b8-gmir.jpg?v=1793951983",
+    "image": "https://cdn-az.allevents.in/events6/banners/ef73b950-eacd-11f1-ae7e-31c56c87bd9f-rimg-w1200-h600-dc68b8b8-gmir.jpg?v=1795830563",
     "startDate": "2026-12-06T15:30:00+05:30",
     "endDate": "2026-12-06T16:40:00+05:30",
     "url": "https://allevents.in/bangalore/gumma-banda-gumma/3900030982653543",
@@ -1116,45 +1077,6 @@
         "availabilityEnds": "2026-12-06T16:40:00+05:30",
         "validFrom": "2026-11-06",
         "url": "https://allevents.in/bangalore/gumma-banda-gumma/3900030982653543"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Guess Basanti Guess - A Bollywood Antakshari Quiz",
-    "image": "https://cdn-az.allevents.in/events1/banners/787d1ff0-d9ff-11f1-8ed8-ab03d89c84bc-rimg-w1200-h600-dc380808-gmir.jpg?v=1793982668",
-    "startDate": "2026-11-28T17:00:00+05:30",
-    "endDate": "2026-11-28T19:00:00+05:30",
-    "url": "https://allevents.in/bangalore/guess-basanti-guess-a-bollywood-antakshari-quiz/3900030986763709",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Bloom Creative Zone, HSR: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "2nd and 3rd floor, AJ Towers, 1174, Bloom Creative Zone - HSR, 24th Main Road, Above Axis Bank, Sector 2, HSR Layout, Bengaluru, Karnataka 560102, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9068",
-        "longitude": "77.6489"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "All Bollywood fans, this one`s for you!Can you guess a Bollywood song in 0.1 seconds? Recognise a hook step from a single move? Recall lyrics, iconic scenes, or the most random Bollywood trivia out of nowhere?If Bollywood is your superpower (and your friends think it`s useless), it`s finally time to",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-06",
-        "availabilityEnds": "2026-11-28T19:00:00+05:30",
-        "validFrom": "2026-11-06",
-        "url": "https://allevents.in/bangalore/guess-basanti-guess-a-bollywood-antakshari-quiz/3900030986763709"
       }
     ]
   },
@@ -1447,45 +1369,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "name": "Kanya",
-    "image": "https://cdn-az.allevents.in/events1/banners/6b339110-e744-11f1-b308-e755fe884311-rimg-w1200-h600-dc981818-gmir.jpg?v=1795441646",
-    "startDate": "2026-11-28T21:15:00+05:30",
-    "endDate": "2026-11-28T23:15:00+05:30",
-    "url": "https://allevents.in/bangalore/kanya/3900031057274737",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Hard Rock Cafe: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "40 St Marks Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9759",
-        "longitude": "77.6016"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready for a night of Bollywood madness with Kanya, bringing you an energetic Bollywood set packed with chartbusters, dance-floor favourites and all the hits you love. From timeless classics to the latest party anthems, expect non-stop music, high energy and a night full of sing-alongs and dance",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-16",
-        "availabilityEnds": "2026-11-28T23:15:00+05:30",
-        "validFrom": "2026-11-16",
-        "url": "https://allevents.in/bangalore/kanya/3900031057274737"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Standing Up by Kunal Kamra (Last Few Shows)",
     "image": "https://cdn-az.allevents.in/events7/banners/1bc00f00-e744-11f1-b308-e755fe884311-rimg-w1200-h600-dca8a8a8-gmir.jpg?v=1795441513",
@@ -1520,6 +1403,45 @@
         "availabilityEnds": "2026-12-25T17:30:00+05:30",
         "validFrom": "2026-11-16",
         "url": "https://allevents.in/bangalore/standing-up-by-kunal-kamra-last-few-shows/3900031057283143"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Aadat Si Ho Gayi Thi",
+    "image": "https://cdn-az.allevents.in/events9/banners/abae19e0-e780-11f1-b308-e755fe884311-rimg-w1200-h600-dc080808-gmir.jpg?v=1795467524",
+    "startDate": "2026-12-18T15:30:00+05:30",
+    "endDate": "2026-12-18T17:30:00+05:30",
+    "url": "https://allevents.in/bangalore/aadat-si-ho-gayi-thi/3900031059016755",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Alliance Francaise: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "108, Thimmaiah Road, Vasanth Nagar, Opp.U.N.I. Building, Bengaluru, Karnataka 560052, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9914",
+        "longitude": "77.5969"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Aadat Si Ho Gayi Thi, is a psychlogical thriller in two acts. Every office has someone you've stopped seeing. Aman sits by the window column, arrives before everyone and leaves after everyone, and has spent four years becoming part of the furniture. He quotes Ghalib and Jaun Elia under his breath. N",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-16",
+        "availabilityEnds": "2026-12-18T17:30:00+05:30",
+        "validFrom": "2026-11-16",
+        "url": "https://allevents.in/bangalore/aadat-si-ho-gayi-thi/3900031059016755"
       }
     ]
   },
@@ -1722,7 +1644,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Closer: A Stand-up Comedy Show by Vivek Kapruwan",
-    "image": "https://cdn-az.allevents.in/events1/banners/f6258310-e4f5-11f1-a5fd-470b6141b80e-rimg-w1200-h600-dc080808-gmir.jpg?v=1795188047",
+    "image": "https://cdn-az.allevents.in/events7/banners/0ac91810-ea8f-11f1-8898-3b7c8bfcfa28-rimg-w1200-h600-dcd8f828-gmir.jpg?v=1795803550",
     "startDate": "2026-12-05T21:00:00+05:30",
     "endDate": "2026-12-05T22:30:00+05:30",
     "url": "https://allevents.in/bangalore/closer-a-stand-up-comedy-show-by-vivek-kapruwan/3900031088497347",
@@ -1744,7 +1666,7 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Self Respect + Ego = SingleSorry to say, but this show is all about breakups, heartbreaks, toxic relationships, exes and the beautiful disaster called love!Come, let's celebrate being single and laugh at our heartbreaks together!",
+    "description": "Self Respect + Ego = SingleSorry to say, but this show is all about breakups, heartbreaks, toxic relationships, exes and the beautiful disaster called love!Come, let`s celebrate being single and laugh at our heartbreaks together!",
     "offers": [
       {
         "@type": "AggregateOffer",
@@ -1760,39 +1682,39 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Get Ready to Rock ft. The Fifth Dimension",
-    "image": "https://cdn-az.allevents.in/events8/banners/5b9cad10-ea94-11f1-8898-3b7c8bfcfa28-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1795805833",
-    "startDate": "2026-11-28T20:00:00+05:30",
-    "endDate": "2026-11-28T23:59:00+05:30",
-    "url": "https://allevents.in/bangalore/get-ready-to-rock-ft-the-fifth-dimension/3900031088521245",
+    "name": "The Hat-Dance Disaster - An Anansi Story",
+    "image": "https://cdn-az.allevents.in/events6/banners/9df1b0e0-eb41-11f1-ae7e-31c56c87bd9f-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1795880248",
+    "startDate": "2026-12-13T16:00:00+05:30",
+    "endDate": "2026-12-13T16:45:00+05:30",
+    "url": "https://allevents.in/bangalore/the-hat-dance-disaster-an-anansi-story/3900031092028055",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "ABV - Artisanal Bier Village: Bengaluru",
+      "name": "Ranga Shankara: Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "ABV, Previously known as The Pallet Brewhouse and Kitchen, Hoodi, Whitefield Main Road, Thigalarapalya, Mahadevpura, Krishnarajapuram, Bengaluru, Karnataka 560048, India",
+        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9918",
-        "longitude": "77.7199"
+        "latitude": "12.9116",
+        "longitude": "77.5871"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready to rock. The Fifth Dimension are back at The Pallet by ABV, and this time they are turning the amps up. Six musicians, one full live set of the rock anthems you grew up on, played loud, played tight, and built to keep the room on its feet from the first riff to the last. ABV craft beers br",
+    "description": "Anansi the trickster spider loves three things above all - his hair, his hats and food. When food becomes scarce, Anansi turns to Mama for help but his greed gets him into a soup and changes him forever. This lively tale from West Africa will have children laughing, singing, chanting and even dancin",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-20",
-        "availabilityEnds": "2026-11-28T23:59:00+05:30",
-        "validFrom": "2026-11-20",
-        "url": "https://allevents.in/bangalore/get-ready-to-rock-ft-the-fifth-dimension/3900031088521245"
+        "availabilityStarts": "2026-11-21",
+        "availabilityEnds": "2026-12-13T16:45:00+05:30",
+        "validFrom": "2026-11-21",
+        "url": "https://allevents.in/bangalore/the-hat-dance-disaster-an-anansi-story/3900031092028055"
       }
     ]
   },
@@ -2150,45 +2072,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Tribute to Mika singh at HSR layout",
-    "image": "https://cdn-az.allevents.in/events10/banners/18e88410-e8fc-11f1-b658-c50265814e4f-rimg-w1200-h600-dc080808-gmir.jpg?v=1795630487",
-    "startDate": "2026-11-28T20:00:00+05:30",
-    "endDate": "2026-11-29T00:00:00+05:30",
-    "url": "https://allevents.in/bangalore/tribute-to-mika-singh-at-hsr-layout/3900031131567047",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Don`t Tell Mama: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "14, 9th Main Road, 13th Cross Road, Sector 6, HSR Layout, Below The Elite Royale, Bengaluru, Karnataka 560102, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9158",
-        "longitude": "77.6345"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "MIKA SINGH TRIBUTE NIGHT DONT TELL MAMA HSR LAYOUT!Get ready for a night packed with Bollywood madness, iconic party anthems and non stop dance floor vibesWe're bringing the ultimate Mika Singh party experience to Don't Tell Mama HSR Layout featuring all the chartbusters party hits and Punjabi beats",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-25",
-        "availabilityEnds": "2026-11-29T00:00:00+05:30",
-        "validFrom": "2026-11-25",
-        "url": "https://allevents.in/bangalore/tribute-to-mika-singh-at-hsr-layout/3900031131567047"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "SUNDAZE SUNDAY-Bollywood Night ft DJ Mark",
     "image": "https://cdn-az.allevents.in/events3/banners/219dddc0-e8fd-11f1-b658-c50265814e4f-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1795630931",
     "startDate": "2026-11-29T19:30:00+05:30",
@@ -2261,45 +2144,6 @@
         "availabilityEnds": "2026-12-03T01:01:00+05:30",
         "validFrom": "2026-11-26",
         "url": "https://allevents.in/bangalore/tease-tuesdays-ladies-night/3900031139559136"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Impasto painting workshop",
-    "image": "https://cdn-az.allevents.in/events3/banners/c2e76d10-e978-11f1-b658-c50265814e4f-rimg-w1200-h600-dcf8e8d8-gmir.jpg?v=1795684030",
-    "startDate": "2026-11-28T15:00:00+05:30",
-    "endDate": "2026-11-28T18:00:00+05:30",
-    "url": "https://allevents.in/bangalore/impasto-painting-workshop/3900031141172910",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Nagavara SOCIAL: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Manyata Business Park, Outer Ring Road Unit 25, 1st Floor, Hilton Garden Inn retail unit, NXT Plaza Embassy, Nagavara, Bengaluru, Karnataka 560045, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.0415",
-        "longitude": "77.6197"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Celebrate the essence of winter and creativity with Kreativehue  Impasto painting Workshop! Whether you are an absolute beginner or an art enthusiast, this guided workshop offers a relaxing and immersive environment to express your artistic side.This workshop is suitable for beginners as well as art",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-11-28T18:00:00+05:30",
-        "validFrom": "2026-11-26",
-        "url": "https://allevents.in/bangalore/impasto-painting-workshop/3900031141172910"
       }
     ]
   },
@@ -2456,92 +2300,6 @@
         "availabilityEnds": "2026-12-11T20:00:00+05:30",
         "validFrom": "2026-11-27",
         "url": "https://allevents.in/bangalore/india-art-festival/3900031150651518"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Festival",
-    "name": "Festival of Sound And Speed",
-    "image": "https://cdn-az.allevents.in/events5/banners/0b3f6eb0-a08f-11f1-a9b6-5f3c34d9259b-rimg-w1200-h675-dc181818-gmir.png?v=1787667165",
-    "startDate": "2026-11-28T16:00:00+05:30",
-    "endDate": "2026-11-29T22:00:00+05:30",
-    "url": "https://allevents.in/bangalore/festival-of-sound-and-speed/4100030614301346",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "District Arena @ Terraform",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Survey No - 147/15, Taluk, near Embassy Riding School, Jala Hobali, Yelahanka, Tharahunise, Bengaluru, Karnataka 562157, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.1741517",
-        "longitude": "77.5961395"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "A one-of-a-kind festival where the world of speed meets the world of sound. Experience record-breaking drifters and athletes, discover emerging artists, and enjoy powerful live performances, all brought together in one high-energy experience.This first-of-its-kind format brings speed and sound toget",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-08-25",
-        "availabilityEnds": "2026-11-29T22:00:00+05:30",
-        "validFrom": "2026-08-25",
-        "lowPrice": "3500.00",
-        "highPrice": "18000.00",
-        "price": "3500.00",
-        "url": "https://allevents.in/bangalore/festival-of-sound-and-speed/4100030614301346"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-08-25",
-        "availabilityEnds": "",
-        "validFrom": "2026-08-25",
-        "url": "https://allevents.in/bangalore/festival-of-sound-and-speed/4100030614301346",
-        "price": "3500.00",
-        "name": "Early Bird | General Access | 2-Day Pass"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-08-25",
-        "availabilityEnds": "",
-        "validFrom": "2026-08-25",
-        "url": "https://allevents.in/bangalore/festival-of-sound-and-speed/4100030614301346",
-        "price": "18000.00",
-        "name": "Early Bird | Premium Lounge | 2-Day Pass"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-08-25",
-        "availabilityEnds": "",
-        "validFrom": "2026-08-25",
-        "url": "https://allevents.in/bangalore/festival-of-sound-and-speed/4100030614301346",
-        "price": "5500.00",
-        "name": "Early Bird | Fanpit Left | 2-Day Pass"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-08-25",
-        "availabilityEnds": "",
-        "validFrom": "2026-08-25",
-        "url": "https://allevents.in/bangalore/festival-of-sound-and-speed/4100030614301346",
-        "price": "5500.00",
-        "name": "Early Bird | Fanpit Right | 2-Day Pass"
       }
     ]
   },
@@ -2846,216 +2604,61 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "🎧 DJ Music 🍸",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b06f20c72c0e.jpg",
-    "startDate": "2026-11-29T19:00:00+05:30",
-    "endDate": "2026-11-29T20:00:00+05:30",
-    "url": "https://allevents.in/bangalore/dj-music-tickets/80001078011970",
+    "name": "Startup Pitches by CEDAT",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6af6e8eee34b6.jpg",
+    "startDate": "2026-12-02T18:00:00+05:30",
+    "endDate": "2026-12-02T19:00:00+05:30",
+    "url": "https://allevents.in/bangalore/startup-pitches-by-cedat-tickets/80001596059398",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x3bae1758ca08d923:0x48515f42efd4de9e?entry=s&sa=X&ved=2ahUKEwi1sueyq6OYAxVbRmwGHRuXNH8Q4kB6BAgYEAA&hl=en",
+      "name": "Zieers Systems Pvt Ltd",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "The Stage Cafe",
+        "streetAddress": "KLP Arcade, 5BC-938, 2nd Cross Rd, Babusabpalya, Hennur Gardens, Bengaluru, Karnataka 560113, India",
+        "postalCode": "560113",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.971598625183105",
-        "longitude": "77.59456634521484"
+        "latitude": "13.0226367",
+        "longitude": "77.64897030000002"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "🚨 THIS WEEKEND, WE MEET IN SPACE! 🚨No plans? Bring your friends and join the UNKNOWN ERA community for a night of DJ music, good vibes, drinks, new connections and unforgettable moments. 🎶🔥🎧 DJ Music 🍸 Drinks & Chill 🤝 Meet & Network 🪩 Party vibes all night📅 Sunday, 29 November 🎟️ FREE ENTRY for UNK",
+    "description": "Building a startup? Or already scaling one?Join us for Startup Pitches — a relaxed yet impactful event where founders take the stage to share their ideas, products and journeys.This event is all about real pitches, real feedback and real connections.Founders will present their startups in a supporti",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-25",
-        "availabilityEnds": "2026-11-29T20:00:00+05:30",
-        "validFrom": "2026-11-25",
-        "lowPrice": "1000.00",
-        "highPrice": "1200.00",
-        "price": "1000.00",
-        "url": "https://allevents.in/bangalore/dj-music-tickets/80001078011970"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-25",
-        "availabilityEnds": "2026-11-29T20:00:00+05:30",
-        "validFrom": "2026-11-25",
-        "price": "1200.00",
-        "url": "https://allevents.in/bangalore/dj-music-tickets/80001078011970",
-        "availability": "https://schema.org/InStock",
-        "name": "UNKNOWN ERA "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-25",
-        "availabilityEnds": "2026-11-29T20:00:00+05:30",
-        "validFrom": "2026-11-25",
-        "price": "1000.00",
-        "url": "https://allevents.in/bangalore/dj-music-tickets/80001078011970",
-        "availability": "https://schema.org/InStock",
-        "name": "UNKNOWNERA"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Unknown era",
-        "url": "https://allevents.in/org/unknown-era/28452879",
-        "description": "UNKNOWN ERA | Bangalore\n🎭 Event & Experience Collective\n\nHouse Parties • Raves • Stranger Meetups\nBlind Dates • Mystery Events • Themed Parties\nComedy Nights • Open Mics • Social Experiences\n\nCreating experiences. Connecting strangers.\nStep into the unknown. ✨"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Pickleball Socials - All levels are welcome",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6afb08251e62f.jpg",
-    "startDate": "2026-11-29T11:00:00+05:30",
-    "endDate": "2026-11-29T13:00:00+05:30",
-    "url": "https://allevents.in/bangalore/pickleball-socials-all-levels-are-welcome-tickets/80001254868336",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "CoPlay Machaxi Pickleball | Koramangala",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "901/1, 80 Feet Rd, Venkappa Garden, 6th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "postalCode": "560095",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9395564",
-        "longitude": "77.6259695"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Looking for a fun new way to meet people in Bengaluru?Whether you’re trying the sport for the first time or already love the game, this is a relaxed social experience designed to help you meet like-minded people.At the Plus One Tribe we are inviting curious people who always wanted to try their hand",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-16",
-        "availabilityEnds": "2026-11-29T13:00:00+05:30",
-        "validFrom": "2026-11-16",
-        "lowPrice": "650.00",
-        "highPrice": "650.00",
-        "price": "650.00",
-        "url": "https://allevents.in/bangalore/pickleball-socials-all-levels-are-welcome-tickets/80001254868336"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-16",
-        "availabilityEnds": "2026-11-29T13:00:00+05:30",
-        "validFrom": "2026-11-16",
-        "price": "650.00",
-        "url": "https://allevents.in/bangalore/pickleball-socials-all-levels-are-welcome-tickets/80001254868336",
-        "availability": "https://schema.org/InStock",
-        "name": "Pickleball Socials"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "The Plus One Tribe",
-        "url": "https://allevents.in/org/the-plus-one-tribe/28422590"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Tamil Fake Kalyanam Party",
-    "image": "https://cdn2.allevents.in/ai-banners/ai_banner_6b0844dfd101f.jpg",
-    "startDate": "2026-11-28T20:00:00+05:30",
-    "endDate": "2026-11-29T01:00:00+05:30",
-    "url": "https://allevents.in/bangalore/tamil-fake-kalyanam-party-tickets/80001369847101",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Babylonia - Global Food and Cocktails",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "7th Block, 9, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "postalCode": "560095",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.936228",
-        "longitude": "77.6157097"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "🎊❤️‍🔥 FAKE KALYANAM – A WEDDING PARTY LIKE NO OTHER! ❤️‍🔥🎊💍 THE BENGALURU NIGHT SHIFT PRESENTS🔥 FAKE KALYANAM PARTY! 🔥📅 Date: Saturday, 28 November 2026⏰ Time: 8:00 PM – 1:00 AM🎧 Featuring: DJ MAX🎶 Tamil | Kannada | Malayalam | Telugu🎟️ FREE ENTRY FOR ALL🍹 FREE DRINKS FOR LADIES🥻 COMPLIMENTARY DRINK",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-11-29T01:00:00+05:30",
-        "validFrom": "2026-11-26",
+        "availabilityStarts": "2026-11-02",
+        "availabilityEnds": "2026-12-02T19:00:00+05:30",
+        "validFrom": "2026-11-02",
         "lowPrice": "0.00",
         "highPrice": "0.00",
         "price": "0.00",
-        "url": "https://allevents.in/bangalore/tamil-fake-kalyanam-party-tickets/80001369847101"
+        "url": "https://allevents.in/bangalore/startup-pitches-by-cedat-tickets/80001596059398"
       },
       {
         "@type": "Offer",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-11-29T01:00:00+05:30",
-        "validFrom": "2026-11-26",
+        "availabilityStarts": "2026-11-02",
+        "availabilityEnds": "2026-12-02T19:00:00+05:30",
+        "validFrom": "2026-11-02",
         "price": "0.00",
-        "url": "https://allevents.in/bangalore/tamil-fake-kalyanam-party-tickets/80001369847101",
+        "url": "https://allevents.in/bangalore/startup-pitches-by-cedat-tickets/80001596059398",
         "availability": "https://schema.org/InStock",
-        "name": "GIRLS FREE ENTRY ON GUESTLIST✅"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-11-29T01:00:00+05:30",
-        "validFrom": "2026-11-26",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/tamil-fake-kalyanam-party-tickets/80001369847101",
-        "availability": "https://schema.org/InStock",
-        "name": "BOYS FREE ENTRY ON GUESTLIST✅"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-11-29T01:00:00+05:30",
-        "validFrom": "2026-11-26",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/tamil-fake-kalyanam-party-tickets/80001369847101",
-        "availability": "https://schema.org/InStock",
-        "name": "COUPLES FREE ENTRY ON GUESTLIST✅"
+        "name": "Standard Ticket"
       }
     ],
     "organizer": [
       {
         "@type": "Organization",
-        "name": "GLAMBU",
-        "url": "https://allevents.in/org/glambu/27862034"
+        "name": "CEDAT ",
+        "url": "https://allevents.in/org/cedat/25336161"
       }
     ]
   },
@@ -3091,149 +2694,6 @@
         "@type": "Organization",
         "name": "National Mental Health Festival",
         "url": "https://allevents.in/org/national-mental-health-festival/28429316"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "name": "Super Star South -",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6af6e6767fe97.jpg",
-    "startDate": "2026-12-12T21:00:00+05:30",
-    "endDate": "2026-12-13T00:00:00+05:30",
-    "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Boche Club - Brigade Road",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Level 4, EVA Mall, Brigade Rd, Ashok Nagar, Bengaluru, Karnataka 560025, India",
-        "postalCode": "560025",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9709371",
-        "longitude": "77.6072212"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "✨ Get ready for an unforgettable night of music and celebration at Super Star South! This is a special DJ night concert dedicated to all the Rajini fans out there, celebrating a phenomenal 75 years of being Rajinified, as well as honoring the amazing VDJ Andy's 50th milestone. It’s a night to dance,",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "lowPrice": "299.00",
-        "highPrice": "549.00",
-        "price": "299.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "299.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird Ladies "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "399.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird stags "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "549.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Couple entry "
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Trisha Anand",
-        "url": "https://allevents.in/org/trisha-anand/25326442"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Bengaluru Potters Market 2026 - Free Entry",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6afff86ccbd66.jpg",
-    "startDate": "2026-12-04T10:30:00+05:30",
-    "endDate": "2026-12-06T19:00:00+05:30",
-    "url": "https://allevents.in/bangalore/bengaluru-potters-market-2026-free-entry-tickets/80002913952026",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Karnataka Chitrakala Parishath",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Art Complex, 1, Kumarakrupa Rd, near The Lalit Hotel, Kumara Park East, Seshadripuram, Bengaluru, Karnataka 560001",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.971598625183105",
-        "longitude": "77.59456634521484"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Join us at the 5th edition of the Bengaluru Potters Market and discover the artistry of 30+ talented studio potters from across India!Immerse yourself in a captivating array of handmade ceramics, from exquisite tableware and home décor to expressive sculptures and unique, one-of-a-kind pieces.Whethe",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-20",
-        "availabilityEnds": "2026-12-06T19:00:00+05:30",
-        "validFrom": "2026-11-20",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/bengaluru-potters-market-2026-free-entry-tickets/80002913952026"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-20",
-        "availabilityEnds": "2026-12-06T19:00:00+05:30",
-        "validFrom": "2026-11-20",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/bengaluru-potters-market-2026-free-entry-tickets/80002913952026",
-        "availability": "https://schema.org/InStock",
-        "name": "Bengaluru Potters Market - 4th to 6th Dec, 2026 "
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Bengaluru Studio Potters Market",
-        "url": "https://allevents.in/org/bengaluru-studio-potters-market/25143717"
       }
     ]
   },
@@ -3602,6 +3062,128 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Bengaluru Boardgames",
+    "image": "https://cdn-az.allevents.in/events8/banners/4672467c17506270ad8f4d7c0366296d70b506ffe32648dbe9fd8a88d8b93d0f-rimg-w1200-h1098-dc080808-gmir.jpg?v=1792404440",
+    "startDate": "2026-04-26T17:00:00+05:30",
+    "endDate": "2026-12-17T23:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/the-bengaluru-boardgames/100001988144242950",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bloom Creative Zone - HSR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "24th Main Road",
+        "postalCode": "560102",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9068196",
+        "longitude": "77.64893479999999"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Join in the action.Bond over Boardgames.\nThere are dedicated game masters to help everyone find a suitable game, form groups and teach rules",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-10-19",
+        "availabilityEnds": "2026-12-17T23:00:00+05:30",
+        "validFrom": "2026-10-19",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/the-bengaluru-boardgames/100001988144242950"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-10-19",
+        "availabilityEnds": "",
+        "validFrom": "2026-10-19",
+        "url": "https://allevents.in/bengaluru/the-bengaluru-boardgames/100001988144242950",
+        "price": 0,
+        "name": "On-the-spot Payment"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "HSR meetups",
+        "url": "https://allevents.in/org/hsr-meetups/25535050"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Java Training with Placement in Electronic City Bangalore",
+    "image": "https://cdn-az.allevents.in/events6/banners/11e9c94e11a57957fbe22e47d8011d64c55b3df9cd140c76a20cdc9577803935-rimg-w1200-h668-dc134a8e-gmir.jpg?v=1779879385",
+    "startDate": "2026-05-28T10:00:00+05:30",
+    "endDate": "2026-12-18T11:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/java-training-with-placement-in-electronic-city-bangalore/100001990389374198",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "eMexo Technologies",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3rd Cross Road",
+        "postalCode": "560100",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.8401051",
+        "longitude": "77.6501601"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Free Java training with placement event in Electronic City. Must call to verify before visit. Limited seats.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": "2026-12-18T11:00:00+05:30",
+        "validFrom": "2026-05-27",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/java-training-with-placement-in-electronic-city-bangalore/100001990389374198"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": "",
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bengaluru/java-training-with-placement-in-electronic-city-bangalore/100001990389374198",
+        "price": 0,
+        "name": "Free Java Placement Seminar – Verified Entry"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "eMexo Technologie",
+        "url": "https://allevents.in/org/emexo-technologie/27594755"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "South Bengaluru Startups Meetup by CEDAT",
     "image": "https://cdn-az.allevents.in/events2/banners/1037ec4ea75890e43cb8c24e3085bd7ad8daa8b9f5bc85b1ca67e8012c607a05-rimg-w1200-h900-dc181818-gmir.jpg?v=1794271576",
     "startDate": "2026-12-11T18:00:00+05:30",
@@ -3650,6 +3232,68 @@
         "url": "https://allevents.in/bengaluru/south-bengaluru-startups-meetup-by-cedat/100002004471566414",
         "price": 0,
         "name": "South Bengaluru Startups Meetup by CEDAT"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "CEDAT",
+        "url": "https://allevents.in/org/cedat/25486355",
+        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Startup Stories by Bengaluru Founders",
+    "image": "https://cdn-az.allevents.in/events10/banners/9cad193942110e0f5b1ceb1f364e75e55b62387ef2eba34f3ed067f9e2b48ef1-rimg-w1200-h900-dc181818-gmir.jpg?v=1794529924",
+    "startDate": "2026-12-21T18:00:00+05:30",
+    "endDate": "2026-12-21T20:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002004570538442",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "KDP Building",
+        "postalCode": "560029",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9345742",
+        "longitude": "77.6094961"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready for an exciting evening with Startup Stories by Bengaluru Founders. An event where ideas, inspiration and meaningful connects",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-13",
+        "availabilityEnds": "2026-12-21T20:00:00+05:30",
+        "validFrom": "2026-11-13",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002004570538442"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-13",
+        "availabilityEnds": "",
+        "validFrom": "2026-11-13",
+        "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002004570538442",
+        "price": 0,
+        "name": "Startup Stories by Bengaluru Founders"
       }
     ],
     "organizer": [
@@ -3725,30 +3369,30 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Dhuni · Chapter 1 · Crane x Mk1 Foundry",
-    "image": "https://cdn-az.allevents.in/events7/banners/3de164d0-e4d3-11f1-a5fd-470b6141b80e-rimg-w1200-h1200-dc080808-gmir.jpg?v=1795173135",
-    "startDate": "2026-11-28T18:00:00+00:00",
-    "endDate": "2026-11-28T21:00:00+00:00",
-    "url": "https://allevents.in/bengaluru/dhuni-·-chapter-1-·-crane-x-mk1-foundry/4700031086732315",
+    "name": "Bangalore Product Mixer #4 | Product Reactor",
+    "image": "https://cdn-az.allevents.in/events6/banners/45a4d9e0-e4d3-11f1-a5fd-470b6141b80e-rimg-w1200-h1200-dc2808f8-gmir.png?v=1795173148",
+    "startDate": "2026-12-05T18:00:00+00:00",
+    "endDate": "2026-12-05T20:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/bangalore-product-mixer-4-product-reactor/4700031086732928",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "4th Floor (lift or stairs, your call)",
+      "name": "Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Crane Venture Capital",
+        "name": "Bengaluru, India",
         "addressLocality": "Bengaluru",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9725059",
-        "longitude": "77.6389981"
+        "latitude": "12.912228031101",
+        "longitude": "77.652798648086"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "A dhuni is a fire kept alive, around which people gather. For centuries, wandering yogis tended them, and seekers came to sit by the fire and learn.\n\nThis is ours. A quarterly evening at Crane for engineers and founders building hardware in India, along with Mk1 Foundry.\n\nJoin us and listen to real"
+    "description": "Product Managers Connect is a relaxed, high value networking meetup created exclusively for product managers.\n\nThe goal is simple: connect, exchange experiences, and build professional relationships with peers in the product community.\n\nWhat to expect\n\nA casual, conversation driven environment.\n\nDed"
   },
   {
     "@context": "https://schema.org",
@@ -3921,34 +3565,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Future of Data - Bangalore",
-    "image": "https://cdn-az.allevents.in/events1/banners/7997c1e0-e5eb-11f1-b8a0-65efcc089f98-rimg-w1200-h1200-dc180848-gmir.png?v=1795293494",
-    "startDate": "2026-11-28T09:30:00+00:00",
-    "endDate": "2026-11-28T13:30:00+00:00",
-    "url": "https://allevents.in/bengaluru/future-of-data-bangalore/4700031093981314",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Cloudera",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Cloudera",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9274767",
-        "longitude": "77.6330263"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Future of Data - Bangalore\n\nOpen Lakehouse & AI\n\n📍 3rd Floor, Essae Vaishnavi Summit (No. 6/B)7th Main, 80 Feet Road, 3rd Block, Koramangala Industrial LayoutBengaluru, Karnataka 560034, India🗓️ Saturday, November 28, 2026 | 9:30 AM–1:30 PM IST☕ Doors open at 9:30 AM · Talks kick off at 10:00 AM💥 Fr"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Build your own office of AI coworkers | Hack Hour by Munder Difflin",
     "image": "https://cdn-az.allevents.in/events8/banners/a34cca30-e5eb-11f1-b8a0-65efcc089f98-rimg-w1200-h1200-dc080818-gmir.png?v=1795293564",
     "startDate": "2026-12-12T15:00:00+00:00",
@@ -4033,6 +3649,34 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Vision Board Workshop for Women",
+    "image": "https://cdn-az.allevents.in/events6/banners/bb560c90-e5eb-11f1-b8a0-65efcc089f98-rimg-w1200-h1200-dc682898-gmir.jpg?v=1795293604",
+    "startDate": "2026-12-05T16:00:00+00:00",
+    "endDate": "2026-12-05T18:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/vision-board-workshop-for-women/4700031093993905",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Brunch Project",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Brunch Project",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9334415",
+        "longitude": "77.6269846"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "2027 is almost here, and we're planning for it the fun way: with scissors, glue and a really good coffee (or matcha).\n\nJoin WIPM and The Brunch Project for a slow, cosy Saturday afternoon of cutting, pasting and putting your dreams for the new year on paper. You'll leave with a vision board that's e"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Drawing Minds: Comics, Care, and Conversations | Workshop",
     "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293606",
     "startDate": "2026-12-06T12:00:00+00:00",
@@ -4057,6 +3701,34 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nWhat does a racing mind look like? How do you draw overwhelm? This workshop introduces Graphic Medicine, the field that uses comics to explore health, illness, neurodiversity and care, then"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Illusions of the Mind: Exploring Mental Health Through Magic | Workshop",
+    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293608",
+    "startDate": "2026-12-05T13:15:00+00:00",
+    "endDate": "2026-12-05T14:45:00+00:00",
+    "url": "https://allevents.in/bengaluru/illusions-of-the-mind-exploring-mental-health-through-magic-workshop/4700031093994808",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Venue: Hands-On Zone",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jayamahal Palace Hotel",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9972",
+        "longitude": "77.5979361"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nWhy do we miss what’s right in front of us? Through live magic, illusions and audience participation, this workshop shows how the mind perceives, remembers, assumes and sometimes fools itse"
   },
   {
     "@context": "https://schema.org",
@@ -4089,6 +3761,34 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Move, Reflect, Release: A Guided Movement Workshop for Mental Well-Being | Workshop",
+    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293611",
+    "startDate": "2026-12-05T11:15:00+00:00",
+    "endDate": "2026-12-05T12:45:00+00:00",
+    "url": "https://allevents.in/bengaluru/move-reflect-release-a-guided-movement-workshop-for-mental-well-being-workshop/4700031093995411",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Venue: Big Tent",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jayamahal Palace Hotel",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9972",
+        "longitude": "77.5979361"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nMovement isn’t a luxury; it’s one of the ways our bodies process feelings. Rooted in community dance and dance movement therapy, this guided session helps you land in the present, listen to"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Blow Your Own Trumpet: Find Your Genius. Build Your Authority. Monetize Your Visibility.",
     "image": "https://cdn-az.allevents.in/events6/banners/c85dc5e0-e5eb-11f1-b8a0-65efcc089f98-rimg-w1200-h1200-dcf8f8e8-gmir.png?v=1795293626",
     "startDate": "2026-12-05T14:00:00+00:00",
@@ -4113,6 +3813,34 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "A transformational personal branding workshop for founders and senior leaders ready to build a profitable personal brand in 2027.\n\nSaturday, 5 December 2026DATE\n\n2:00–5:00 PM ISTTIME\n\nBengaluruVENUE\n\nFree | 30 seatsREGISTRATION APPROVAL REQUIRED\n\nYou’ve built a business, led teams or spent years mas"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Product-led Growth for Startups",
+    "image": "https://cdn-az.allevents.in/events4/banners/e0ce2f70-e6a4-11f1-b8a0-65efcc089f98-rimg-w1050-h1050-dcf8f8f8-gmir.png?v=1795373124",
+    "startDate": "2026-12-05T16:00:00+00:00",
+    "endDate": "2026-12-05T17:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/product-led-growth-for-startups/4700031100079125",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.936114558337",
+        "longitude": "77.612301552112"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "🚀 Calling All Product Folks & Founders!\n\nAre you building or scaling a product? Curious about how product-led growth (PLG) can supercharge your go-to-market strategy?\n\nJoin us for an insightful session on Product-Led Growth for SaaS Startups — designed specifically for product managers and SaaS foun"
   },
   {
     "@context": "https://schema.org",

@@ -8,32 +8,6 @@
       "address": "Science Gallery, Bangalore",
       "url": "https://maps.app.goo.gl/yAV4Vt4XrcVU4fCT9"
     },
-    "startDate": "2026-11-28T16:30:00+05:30",
-    "endDate": "2026-11-28T18:00:00+05:30",
-    "description": "Step beyond the visible and into the world of QUANTUM. Join our Experimentors, Anandita and Rohit, as they trace the connections between science, art and imagination. Discover the stories and ideas behind the works and experience the many strange, playful and thought-provoking ways quantum phenomena come to life.",
-    "url": "https://quantum.scigalleryblr.org/programmes?p=general-walkthrough-en29",
-    "isAccessibleForFree": true,
-    "maximumAttendeeCapacity": "50",
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Anandita Balsavar"
-      },
-      {
-        "@type": "Person",
-        "name": "Rohit Taeja Kumar"
-      }
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "QUANTUM Trails",
-    "location": {
-      "@type": "Place",
-      "name": "Science Gallery Bengaluru",
-      "address": "Science Gallery, Bangalore",
-      "url": "https://maps.app.goo.gl/yAV4Vt4XrcVU4fCT9"
-    },
     "startDate": "2026-11-29T12:00:00+05:30",
     "endDate": "2026-11-29T13:30:00+05:30",
     "description": "Step beyond the visible and into the world of QUANTUM. Join our Experimentor and Mediator, Ashita and Chandana, as they trace the connections between science, art and imagination. Discover the stories and ideas behind the works and experience the many strange, playful and thought-provoking ways quantum phenomena come to life.",
@@ -97,37 +71,6 @@
       {
         "@type": "Person",
         "name": "Abhishek Dhar"
-      }
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "Is the Future of Computing Quantum?",
-    "location": {
-      "@type": "Place",
-      "name": "Lecture Hall, Science Gallery Bengaluru",
-      "address": "Science Gallery, Bangalore",
-      "url": "https://maps.app.goo.gl/eVX2nGLv4NG9HKzS8"
-    },
-    "startDate": "2026-11-28T18:00:00+05:30",
-    "endDate": "2026-11-28T20:00:00+05:30",
-    "description": "Quantum computing has captured the imagination of scientists, technology enthusiasts and the wider public. Promising to tackle computational challenges beyond the reach of today’s classical computers, it has opened up exciting possibilities while raising important questions about the future of technology. But how close are we to realising this potential, and what can quantum computers actually do today?\n\nThis panel brings together Shankar Kumar Selvaraja from the Indian Institute of Science, Quanfluence co-founder Biman Chattopadhyay, and Science writer Debdutta Paul to explore the current state of quantum computing and its possibilities. The conversation goes beyond the hype to explore where quantum computing stands today, what lies on the horizon, and how this emerging technology might change the way we solve some of the world's most complex problems.",
-    "url": "https://quantum.scigalleryblr.org/programmes?p=is-the-future-of-computing-quantum",
-    "isAccessibleForFree": true,
-    "maximumAttendeeCapacity": "100",
-    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FDilution_Fridge_with_Quantum_Processors_Enclosed_008_8K%20Large.jpeg-1794748231663?alt=media&token=581b06af-d209-4d36-9456-e9fcb576b848",
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Biman Chattopadhyay"
-      },
-      {
-        "@type": "Person",
-        "name": "Debdutta Paul"
-      },
-      {
-        "@type": "Person",
-        "name": "Shankar Kumar Selvaraja"
       }
     ]
   },
@@ -433,6 +376,29 @@
       {
         "@type": "Person",
         "name": "Sarasi Ganguly"
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "In Your Words: Showcase",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall, Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/jwjGeJVgghfGSW4k9"
+    },
+    "startDate": "2026-12-27T18:00:00+05:30",
+    "endDate": "2026-12-27T20:00:00+05:30",
+    "description": "What happens when the world is not quite as certain as we think it is?\n\nThis question prompted our search for the perspectives of young writers and poets from across the country. After receiving mentorship from novelist Anil Menon, a selection of these young writers are ready to present their work to the public, exploring the unexpected ways quantum physics intersects with memory, identity, relationships, and everyday life.\n\nJoin us for a public reading and showcase of their work.",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=in-your-words-showcase",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "100",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FQUANTUM_IYW_web_1080%20x%201086%20(1)%20Large.jpg-1795885026153?alt=media&token=ed6c0712-65bd-49b4-a8ee-f0e84fe27e27",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Anil Menon"
       }
     ]
   }
