@@ -407,7 +407,7 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
+    "@type": "MusicEvent",
     "name": "Pyay..Ishq..Muhabbat.. Refreshing Songs of 90s",
     "image": "https://cdn-az.allevents.in/events10/banners/db70a7a546d7b5036565762e5128e19be845e80676509154da23331150ac2561-rimg-w960-h480-dcf8f8f8-gmir?v=1795771762",
     "startDate": "2026-12-06T18:00:00+05:30",
@@ -1760,45 +1760,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "SATURDAY NIGHT LIVE Ft. KALAANGI",
-    "image": "https://cdn-az.allevents.in/events9/banners/d070aff0-e5ea-11f1-b8a0-65efcc089f98-rimg-w1200-h600-dc080808-gmir.jpg?v=1795293210",
-    "startDate": "2026-11-28T20:30:00+05:30",
-    "endDate": "2026-11-28T23:30:00+05:30",
-    "url": "https://allevents.in/bangalore/saturday-night-live-ft-kalaangi/3900031093943731",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "ICB Indian Craft Brewery: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Sy no 90/3, K, 572/90, Outer Ring Road, Manayata Tech Park, Nagawara, Beside Manpo Convention Center, DadaMastan Layout,Bengaluru, Karnataka 560077, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.0419",
-        "longitude": "77.6161"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "DIFFERENT LANGUAGES. SAME GOOSEBUMPS.Some songs hit differently when they are live. Some nights are better when you don't have to pick just one language.This Saturday, KALAANGI takes over ICB for a multilingual live music experience that brings together different sounds, familiar melodies and the ki",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-21",
-        "availabilityEnds": "2026-11-28T23:30:00+05:30",
-        "validFrom": "2026-11-21",
-        "url": "https://allevents.in/bangalore/saturday-night-live-ft-kalaangi/3900031093943731"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Malayalam Kalyanam Fake Wedding Edition",
     "image": "https://cdn-az.allevents.in/events1/banners/dcafb5b0-e624-11f1-b8a0-65efcc089f98-rimg-w1200-h600-dc080808-gmir.jpg?v=1795318142",
     "startDate": "2026-12-06T17:00:00+05:30",
@@ -2149,45 +2110,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "AURORA NIGHT SATURDAYS WITH BOLLYWOOD MUSIC",
-    "image": "https://cdn-az.allevents.in/events2/banners/f85bd030-e978-11f1-b658-c50265814e4f-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1795684119",
-    "startDate": "2026-11-28T21:30:00+05:30",
-    "endDate": "2026-11-29T02:31:00+05:30",
-    "url": "https://allevents.in/bangalore/aurora-night-saturdays-with-bollywood-music/3900031141177740",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Mirror Pub: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "No 24, Purushotham Arcade, Kml Industrial Area, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.933",
-        "longitude": "77.6133"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "A BOLLYWOOD MIRROR SATURDAY NIGHT IS HAPPENING ON STARTING AT 8 PM AT MIRROR PUB KORAMANGALA GET READY FOR AN ELECTRIFYING NIGHT OF BOLLYWOOD AND EDM MUSICFREE ENTRY FOR ALLFREE DRINKS FOR LADIES UNLIMITEDFOOD AND DRINKS COUPON REQUIREDEVENT BY ATABB APROMOTIONSVENUE MIRROR PUB KORAMANGALA",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-11-29T02:31:00+05:30",
-        "validFrom": "2026-11-26",
-        "url": "https://allevents.in/bangalore/aurora-night-saturdays-with-bollywood-music/3900031141177740"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "LITJAM - The Sufi Jam - Bengaluru",
     "image": "https://cdn-az.allevents.in/events10/banners/1b93fb50-e9c8-11f1-a886-57f4b1b0504a-rimg-w1200-h600-dc081808-gmir.jpg?v=1795718109",
@@ -2300,81 +2222,6 @@
         "availabilityEnds": "2026-12-11T20:00:00+05:30",
         "validFrom": "2026-11-27",
         "url": "https://allevents.in/bangalore/india-art-festival/3900031150651518"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "MARVEL THE UNRIVALED RUN - Bengaluru",
-    "image": "https://cdn-az.allevents.in/events3/banners/d9700940-d869-11f1-a198-17b8412ad614-rimg-w1200-h656-dc181818-gmir.jpg?v=1793808455",
-    "startDate": "2026-11-29T06:30:00+05:30",
-    "endDate": "2026-11-29T12:00:00+05:30",
-    "url": "https://allevents.in/bangalore/marvel-the-unrivaled-run-bengaluru/4100030969788436",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Phoenix Mall Of Asia",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "239/240, Byatarayanapura, Yelahanka, Hobli Yelahanka Taluk, 3HCR+244, Bellary Rd, Indra Nagar, Shabhari Nagar, Bengaluru, Karnataka 560092, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.0708253",
-        "longitude": "77.5924911"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "MARVEL - THE UNRIVALED RUN, BENGALURURace Village: 27 & 28 November 2026Race Day: 29 November 2026ALL ROADS LEAD TO DOOMAssemble with fellow fans, unleash your inner Super Hero, and race through action-packed missions to create your very own origin story!All registered participants will receive the",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-04",
-        "availabilityEnds": "2026-11-29T12:00:00+05:30",
-        "validFrom": "2026-11-04",
-        "lowPrice": "1400.00",
-        "highPrice": "2100.00",
-        "price": "1400.00",
-        "url": "https://allevents.in/bangalore/marvel-the-unrivaled-run-bengaluru/4100030969788436"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-04",
-        "availabilityEnds": "",
-        "validFrom": "2026-11-04",
-        "url": "https://allevents.in/bangalore/marvel-the-unrivaled-run-bengaluru/4100030969788436",
-        "price": "1400.00",
-        "name": "3KM - Timed Run - Fantastic Run"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-04",
-        "availabilityEnds": "",
-        "validFrom": "2026-11-04",
-        "url": "https://allevents.in/bangalore/marvel-the-unrivaled-run-bengaluru/4100030969788436",
-        "price": "1750.00",
-        "name": "5KM - Timed Run - X-Men Unite Run"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-04",
-        "availabilityEnds": "",
-        "validFrom": "2026-11-04",
-        "url": "https://allevents.in/bangalore/marvel-the-unrivaled-run-bengaluru/4100030969788436",
-        "price": "2100.00",
-        "name": "10KM -Timed Run - Avengers Assemble Run"
       }
     ]
   },
@@ -2604,6 +2451,162 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Founders X Investors Pitch | 19th December | Banglore | Fortis Origin",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6afe7a2f05b4b.jpg",
+    "startDate": "2026-12-19T15:00:00+05:30",
+    "endDate": "2026-12-19T20:00:00+05:30",
+    "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Fortis origin, IDFC startup lounge, Koremangla",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "IDFC Firstwings startup lounge ",
+        "postalCode": "400056",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.971598625183105",
+        "longitude": "77.59456634521484"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "The Founders X Investors Pitch | 19th December | IDfc startup lounge Founders X Investors – Flagship Pitch SeriesWe're back with our flagship Founders X Investors Pitch Event — a high-impact platform built to connect ambitious founders with serious capital and strategic partners.Our last edition bro",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-09-09",
+        "availabilityEnds": "2026-12-19T20:00:00+05:30",
+        "validFrom": "2026-09-09",
+        "lowPrice": "699.00",
+        "highPrice": "14999.00",
+        "price": "699.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-09-09",
+        "availabilityEnds": "2026-12-19T20:00:00+05:30",
+        "validFrom": "2026-09-09",
+        "price": "699.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
+        "availability": "https://schema.org/InStock",
+        "name": "Startup Attendee Slot"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-09-09",
+        "availabilityEnds": "2026-12-19T20:00:00+05:30",
+        "validFrom": "2026-09-09",
+        "price": "1299.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
+        "availability": "https://schema.org/InStock",
+        "name": "Investor Panel Slot"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-09-09",
+        "availabilityEnds": "2026-12-19T20:00:00+05:30",
+        "validFrom": "2026-09-09",
+        "price": "2999.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
+        "availability": "https://schema.org/InStock",
+        "name": "Startup Pitch Slot"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-09-09",
+        "availabilityEnds": "2026-12-19T20:00:00+05:30",
+        "validFrom": "2026-09-09",
+        "price": "14999.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
+        "availability": "https://schema.org/InStock",
+        "name": "Accelerator Pitch Slot "
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "The Founders",
+        "url": "https://allevents.in/org/the-founders/25499127",
+        "description": "The Founders is a community built for and by entrepreneurs, innovators, and investors who believe in collaboration over competition. Whether you're launching your first startup, scaling your business, or investing in groundbreaking ideas, this is the place where you’ll find the right people, real opportunities, and powerful conversations that fuel growth.\n"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Pickleball Socials - All levels are welcome",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6afb08251e62f.jpg",
+    "startDate": "2026-11-29T11:00:00+05:30",
+    "endDate": "2026-11-29T13:00:00+05:30",
+    "url": "https://allevents.in/bangalore/pickleball-socials-all-levels-are-welcome-tickets/80001254868336",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "CoPlay Machaxi Pickleball | Koramangala",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "901/1, 80 Feet Rd, Venkappa Garden, 6th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "postalCode": "560095",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9395564",
+        "longitude": "77.6259695"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Looking for a fun new way to meet people in Bengaluru?Whether you’re trying the sport for the first time or already love the game, this is a relaxed social experience designed to help you meet like-minded people.At the Plus One Tribe we are inviting curious people who always wanted to try their hand",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-16",
+        "availabilityEnds": "2026-11-29T13:00:00+05:30",
+        "validFrom": "2026-11-16",
+        "lowPrice": "650.00",
+        "highPrice": "650.00",
+        "price": "650.00",
+        "url": "https://allevents.in/bangalore/pickleball-socials-all-levels-are-welcome-tickets/80001254868336"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-16",
+        "availabilityEnds": "2026-11-29T13:00:00+05:30",
+        "validFrom": "2026-11-16",
+        "price": "650.00",
+        "url": "https://allevents.in/bangalore/pickleball-socials-all-levels-are-welcome-tickets/80001254868336",
+        "availability": "https://schema.org/InStock",
+        "name": "Pickleball Socials"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "The Plus One Tribe",
+        "url": "https://allevents.in/org/the-plus-one-tribe/28422590"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Startup Pitches by CEDAT",
     "image": "https://cdn2.allevents.in/thumbs/thumb6af6e8eee34b6.jpg",
     "startDate": "2026-12-02T18:00:00+05:30",
@@ -2694,6 +2697,281 @@
         "@type": "Organization",
         "name": "National Mental Health Festival",
         "url": "https://allevents.in/org/national-mental-health-festival/28429316"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Indian Youth Parliament - Banglore National Session - 2026",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6af5c0a311c74.jpg",
+    "startDate": "2026-12-27T07:00:00+05:30",
+    "endDate": "2026-12-30T17:00:00+05:30",
+    "url": "https://allevents.in/bangalore/indian-youth-parliament-banglore-national-session-2026-tickets/80002683979781",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Vidhana Soudha in Bengaluru, Karnataka",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vidhana Soudha in Bengaluru, Karnataka",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9715987000",
+        "longitude": "77.5945627000"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "https://indianyouthparliament.co.in/Brief Note: Indian Youth Parliament (IYP)Establishment & LegacyEstablished in 1999 and founded by Shri Ashutosh Joshi (National Convenor), the Indian Youth Parliament is recognized as the world's oldest independent youth parliament platform. It operates under the",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-12",
+        "availabilityEnds": "2026-12-30T17:00:00+05:30",
+        "validFrom": "2026-11-12",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/indian-youth-parliament-banglore-national-session-2026-tickets/80002683979781"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-12",
+        "availabilityEnds": "2026-12-30T17:00:00+05:30",
+        "validFrom": "2026-11-12",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/indian-youth-parliament-banglore-national-session-2026-tickets/80002683979781",
+        "availability": "https://schema.org/InStock",
+        "name": "Youth (18-21)"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-12",
+        "availabilityEnds": "2026-12-30T17:00:00+05:30",
+        "validFrom": "2026-11-12",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/indian-youth-parliament-banglore-national-session-2026-tickets/80002683979781",
+        "availability": "https://schema.org/InStock",
+        "name": "Youth (21-23)"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-12",
+        "availabilityEnds": "2026-12-30T17:00:00+05:30",
+        "validFrom": "2026-11-12",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/indian-youth-parliament-banglore-national-session-2026-tickets/80002683979781",
+        "availability": "https://schema.org/InStock",
+        "name": "Others"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Indian Youth Parliament Official ",
+        "url": "https://allevents.in/org/indian-youth-parliament-official/18883980"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": "Super Star South -",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6af6e6767fe97.jpg",
+    "startDate": "2026-12-12T21:00:00+05:30",
+    "endDate": "2026-12-13T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Boche Club - Brigade Road",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Level 4, EVA Mall, Brigade Rd, Ashok Nagar, Bengaluru, Karnataka 560025, India",
+        "postalCode": "560025",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9709371",
+        "longitude": "77.6072212"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "✨ Get ready for an unforgettable night of music and celebration at Super Star South! This is a special DJ night concert dedicated to all the Rajini fans out there, celebrating a phenomenal 75 years of being Rajinified, as well as honoring the amazing VDJ Andy's 50th milestone. It’s a night to dance,",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-11",
+        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "validFrom": "2026-11-11",
+        "lowPrice": "299.00",
+        "highPrice": "549.00",
+        "price": "299.00",
+        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-11",
+        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "validFrom": "2026-11-11",
+        "price": "299.00",
+        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
+        "availability": "https://schema.org/InStock",
+        "name": "Early Bird Ladies "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-11",
+        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "validFrom": "2026-11-11",
+        "price": "399.00",
+        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
+        "availability": "https://schema.org/InStock",
+        "name": "Early Bird stags "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-11",
+        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "validFrom": "2026-11-11",
+        "price": "549.00",
+        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
+        "availability": "https://schema.org/InStock",
+        "name": "Early Couple entry "
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Trisha Anand",
+        "url": "https://allevents.in/org/trisha-anand/25326442"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Bengaluru Potters Market 2026 - Free Entry",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6afff86ccbd66.jpg",
+    "startDate": "2026-12-04T10:30:00+05:30",
+    "endDate": "2026-12-06T19:00:00+05:30",
+    "url": "https://allevents.in/bangalore/bengaluru-potters-market-2026-free-entry-tickets/80002913952026",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka Chitrakala Parishath",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Art Complex, 1, Kumarakrupa Rd, near The Lalit Hotel, Kumara Park East, Seshadripuram, Bengaluru, Karnataka 560001",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.971598625183105",
+        "longitude": "77.59456634521484"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Join us at the 5th edition of the Bengaluru Potters Market and discover the artistry of 30+ talented studio potters from across India!Immerse yourself in a captivating array of handmade ceramics, from exquisite tableware and home décor to expressive sculptures and unique, one-of-a-kind pieces.Whethe",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-20",
+        "availabilityEnds": "2026-12-06T19:00:00+05:30",
+        "validFrom": "2026-11-20",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/bengaluru-potters-market-2026-free-entry-tickets/80002913952026"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-20",
+        "availabilityEnds": "2026-12-06T19:00:00+05:30",
+        "validFrom": "2026-11-20",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/bengaluru-potters-market-2026-free-entry-tickets/80002913952026",
+        "availability": "https://schema.org/InStock",
+        "name": "Bengaluru Potters Market - 4th to 6th Dec, 2026 "
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Bengaluru Studio Potters Market",
+        "url": "https://allevents.in/org/bengaluru-studio-potters-market/25143717"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "KTCA Vanabhojanalu 2026",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6af1c15e7f830.jpg",
+    "startDate": "2026-12-05T10:30:00+05:30",
+    "endDate": "2026-12-05T16:30:00+05:30",
+    "url": "https://allevents.in/bangalore/ktca-vanabhojanalu-2026/80003543876686",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Children's Play Area",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sathya Sai Grama - Muddenahalli Rd, Sathya Sai Grama, Chikkamuddenahalli, Karnataka 562103, India",
+        "postalCode": "562103",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.404711",
+        "longitude": "77.6942088"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "KTCA is planning Karthika Masa Vanabhojanalu.✨ Join Us for Vanabhojanalu 2026! ✨Get ready to immerse yourself in a beautiful day of nature and culture! Vanabhojanalu, hosted by the Karnataka Telangana Cultural Association (KTCA), invites you to celebrate friendship, food, and the great outdoors in a",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-09",
+        "availabilityEnds": "2026-12-05T16:30:00+05:30",
+        "validFrom": "2026-11-09",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/ktca-vanabhojanalu-2026/80003543876686"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Karnataka Telangana Cultural Association (KTCA)",
+        "url": "https://allevents.in/org/karnataka-telangana-cultural-association-ktca/22093801"
       }
     ]
   },
@@ -2851,88 +3129,6 @@
         "name": "The Founders",
         "url": "https://allevents.in/org/the-founders/25499127",
         "description": "The Founders is a community built for and by entrepreneurs, innovators, and investors who believe in collaboration over competition. Whether you're launching your first startup, scaling your business, or investing in groundbreaking ideas, this is the place where you’ll find the right people, real opportunities, and powerful conversations that fuel growth.\n"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Weekend Pool Party, DJ, Belly Dance, Ramp Show, Games, Buffet Dinner &amp; Drinks @ Bengaluru",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6afd6f8d4cd19.jpg",
-    "startDate": "2026-12-12T18:30:00+05:30",
-    "endDate": "2026-12-12T23:45:00+05:30",
-    "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Varthur Main Rd, Phase 1, Ramagondanahalli, Whitefield, Bengaluru, Karnataka 560066",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Varthur Main Rd, Phase 1, Ramagondanahalli, Whitefield, Bengaluru, Karnataka 560066",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.955903",
-        "longitude": "77.7136323"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "The perfect Weekend bash to take you into the New Era is here, featuring sweet deals on Johnnie Walker! Because we believe in #Safety First, all our outposts will be following the necessary safety & hygiene protocols. 1+1 on drinks till 11pm! Belly, Pole Dance, Ramp Show, DJ Music, Indoor Games with",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2026-12-12T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2026-12-12T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-        "availability": "https://schema.org/InStock",
-        "name": "GOLD ENTRY (For our Members only)"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2026-12-12T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-        "availability": "https://schema.org/InStock",
-        "name": "SILVER ENTRY (For General Public &amp; Non-Members)"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2026-12-12T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-        "availability": "https://schema.org/InStock",
-        "name": "VIP &amp; SPECIAL ENTRY (For our Special Guests only)"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "priya events",
-        "url": "https://allevents.in/org/priya-events/28435200"
       }
     ]
   },
@@ -3232,6 +3428,68 @@
         "url": "https://allevents.in/bengaluru/south-bengaluru-startups-meetup-by-cedat/100002004471566414",
         "price": 0,
         "name": "South Bengaluru Startups Meetup by CEDAT"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "CEDAT",
+        "url": "https://allevents.in/org/cedat/25486355",
+        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Namma Bengaluru Startups Meetup by CEDAT",
+    "image": "https://cdn-az.allevents.in/events2/banners/f7da21aa7680e168af0408faaa7570a2675a2ee874048e3ddcbb7bf36b114e26-rimg-w1200-h900-dcf8f8f8-gmir.jpg?v=1794271635",
+    "startDate": "2026-12-16T16:00:00+05:30",
+    "endDate": "2026-12-16T18:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/namma-bengaluru-startups-meetup-by-cedat/100002004569479274",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka Digital Economy Mission (KDEM)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "27th Main Road",
+        "postalCode": "560102",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9201546",
+        "longitude": "77.65109369999999"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Namma Bengaluru Startups Circle is a gathering for people who are creating, building, and growing businesses.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-10",
+        "availabilityEnds": "2026-12-16T18:00:00+05:30",
+        "validFrom": "2026-11-10",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/namma-bengaluru-startups-meetup-by-cedat/100002004569479274"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-10",
+        "availabilityEnds": "",
+        "validFrom": "2026-11-10",
+        "url": "https://allevents.in/bengaluru/namma-bengaluru-startups-meetup-by-cedat/100002004569479274",
+        "price": 0,
+        "name": "Namma Bengaluru Startups Meetup by CEDAT"
       }
     ],
     "organizer": [
@@ -3733,15 +3991,15 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Pause with Paws: An Experiential Workshop with Therapy Dogs | Workshop",
-    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293610",
-    "startDate": "2026-12-06T15:00:00+00:00",
-    "endDate": "2026-12-06T16:00:00+00:00",
-    "url": "https://allevents.in/bengaluru/pause-with-paws-an-experiential-workshop-with-therapy-dogs-workshop/4700031093995210",
+    "name": "Hunt for a Perfect Partner: Do You Have a Checklist? | Workshop",
+    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293618",
+    "startDate": "2026-12-06T12:00:00+00:00",
+    "endDate": "2026-12-06T13:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/hunt-for-a-perfect-partner-do-you-have-a-checklist-workshop/4700031093996418",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Venue: Big Tent",
+      "name": "Venue: Hands-On Zone",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Jayamahal Palace Hotel",
@@ -3756,16 +4014,16 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nDon’t just hear about the power of therapy dogs, feel it. This hands-on session blends mindfulness, gentle movement and sensory play with internationally certified therapy dogs, including a"
+    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nMany of us persevere to find our \"perfect partner\", but is that real or a unicorn at the end of a rainbow? This workshop unpacks this idea and explores emotional, sexual, and value-based co"
   },
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Move, Reflect, Release: A Guided Movement Workshop for Mental Well-Being | Workshop",
-    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293611",
-    "startDate": "2026-12-05T11:15:00+00:00",
-    "endDate": "2026-12-05T12:45:00+00:00",
-    "url": "https://allevents.in/bengaluru/move-reflect-release-a-guided-movement-workshop-for-mental-well-being-workshop/4700031093995411",
+    "name": "Rap Writing for Self-Expression &amp; Community Identity: Govandi Arts Festival x Kali | Workshop",
+    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293622",
+    "startDate": "2026-12-05T13:15:00+00:00",
+    "endDate": "2026-12-05T14:45:00+00:00",
+    "url": "https://allevents.in/bengaluru/rap-writing-for-self-expression-and-community-identity-govandi-arts-festival-x-kali-workshop/4700031093997122",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
@@ -3784,7 +4042,7 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nMovement isn’t a luxury; it’s one of the ways our bodies process feelings. Rooted in community dance and dance movement therapy, this guided session helps you land in the present, listen to"
+    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nWhat happens when young people get the mic to tell their own stories? Rappers from Karnakata and from the Govandi Arts Festival, Mumbai introduce the basics of rap writing through rhythm, w"
   },
   {
     "@context": "https://schema.org",
@@ -3953,5 +4211,33 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "Bring Your Own Keyboard.\n\nA one-day, hands-on summit for engineers shipping AI.Each Hack Hour is a team that built a product, working a real problem with you on your own machine. No keynotes.\n\n⌨️ 20 Hack Hours\n\nHands-on. One hard task, your laptop, and the team that built the product beside you. Eig"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Kathak Recital",
+    "image": "https://cdn-az.allevents.in/events8/banners/1482dd80-ea50-11f1-a9c1-936d785209d3-rimg-w1080-h1350-dcf8e8c8-gmir.jpg?v=1795776513",
+    "startDate": "2026-12-03T16:00:00+00:00",
+    "endDate": "2026-12-03T17:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/kathak-recital/4700031150324433",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Cubbon Bandstand",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cubbon Bandstand",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9767034",
+        "longitude": "77.5939414"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "✨ Poetry in Motion: An Evening of Kathak ✨\n\nAdd a swirl of rhythm and storytelling to your evening at the Flower Festival 2026! Join us as Megha Ramachandra takes the stage at the Bandstand for an enchanting Kathak recital.\n\nWith mesmerizing spins, delicate hand gestures, and lively footwork echoing"
   }
 ]

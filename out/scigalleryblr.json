@@ -1,32 +1,6 @@
 [
   {
     "@type": "EducationEvent",
-    "name": "QUANTUM Trails",
-    "location": {
-      "@type": "Place",
-      "name": "Science Gallery Bengaluru",
-      "address": "Science Gallery, Bangalore",
-      "url": "https://maps.app.goo.gl/yAV4Vt4XrcVU4fCT9"
-    },
-    "startDate": "2026-11-29T12:00:00+05:30",
-    "endDate": "2026-11-29T13:30:00+05:30",
-    "description": "Step beyond the visible and into the world of QUANTUM. Join our Experimentor and Mediator, Ashita and Chandana, as they trace the connections between science, art and imagination. Discover the stories and ideas behind the works and experience the many strange, playful and thought-provoking ways quantum phenomena come to life.",
-    "url": "https://quantum.scigalleryblr.org/programmes?p=general-walkthrough-en30",
-    "isAccessibleForFree": true,
-    "maximumAttendeeCapacity": "50",
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Ashita Yedida"
-      },
-      {
-        "@type": "Person",
-        "name": "Chandana S"
-      }
-    ]
-  },
-  {
-    "@type": "EducationEvent",
     "name": "QUANTUM Kathegalu: Kannada Walkthrough",
     "location": {
       "@type": "Place",
@@ -48,29 +22,6 @@
       {
         "@type": "Person",
         "name": "Vindhya Kumar"
-      }
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "Heat and Electron Transport: Quantum Signatures",
-    "location": {
-      "@type": "Place",
-      "name": "Science Gallery Bengaluru",
-      "address": "Science Gallery, Bangalore",
-      "url": "https://maps.app.goo.gl/hTw8c1RdzKiW6Xpv5"
-    },
-    "startDate": "2026-11-29T11:00:00+05:30",
-    "endDate": "2026-11-29T13:00:00+05:30",
-    "description": "The transport properties of materials is a question of fundamental interest to scientists as well as engineers. Some basic questions are: how good is a material for transporting energy and electrons from one region to another? and; can we predict the transport properties of a given material if we are given all the microscopic details of the constituent atoms? Join Abhishek Dhar as he answers these questions and describes the role of quantum mechanics in transport theory along with the surprises it throws.",
-    "url": "https://quantum.scigalleryblr.org/programmes?p=heat-electron-transport",
-    "isAccessibleForFree": true,
-    "maximumAttendeeCapacity": "100",
-    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FPhononAnimation%20Large.jpeg-1793948339222?alt=media&token=e26ee9f0-8737-4d45-b94e-7e52f6c14446",
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Abhishek Dhar"
       }
     ]
   },
@@ -399,6 +350,29 @@
       {
         "@type": "Person",
         "name": "Anil Menon"
+      }
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Strings from Gravity and Gravity from Strings",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall, Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/jwjGeJVgghfGSW4k9"
+    },
+    "startDate": "2026-12-13T11:00:00+05:30",
+    "endDate": "2026-12-13T13:00:00+05:30",
+    "description": "Why do the rules of the very small and the very large clash, and how might string theory finally unite them?\n\nIn this public lecture, Ashoke Sen explores how string theory bridges the divide between quantum mechanics and Einstein’s general relativity. By replacing point-like particles with tiny, vibrating strings, the theory naturally gives rise to gravity—and remarkably, also works in reverse, showing how the physics of gravity can reveal new insights into strings and fundamental matter. Join us for an accessible journey into one of modern physics' boldest attempts to unify all forces and particles into a single, coherent picture of the universe.",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=strings-from-gravity-and-gravity-from-strings",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "80",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FCalabi-Yau-alternate%202.jpg-1795922722624?alt=media&token=1ed4a836-5edb-42d7-9b86-2e220d074dfa",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Ashoke Sen"
       }
     ]
   }
