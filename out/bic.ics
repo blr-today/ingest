@@ -1,151 +1,205 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <script nonce="NxNKY3Ms1HS1FTbZk15zzg==">
-      (function(){
-          setTimeout(function(){
-              window.location.reload();
-          }, 5000);
-      }())
-  </script>
-  <link rel="icon" href="data:,">
-  <title>One moment, please...</title>
-  <style nonce="NxNKY3Ms1HS1FTbZk15zzg==">
-.spinner {
-    -webkit-animation: spin 1s ease-out;
-    animation: spin 1s ease-out;
-}
-@keyframes spin {
-    0% {
-        -webkit-transform: rotate(0deg);
-        -moz-transform: rotate(0deg);
-        -ms-transform: rotate(0deg);
-        -o-transform: rotate(0deg);
-        transform: rotate(0deg);
-    }
-    100% {
-        -webkit-transform: rotate(360deg);
-        -moz-transform: rotate(360deg);
-        -ms-transform: rotate(360deg);
-        -o-transform: rotate(360deg);
-        transform: rotate(360deg);
-    }
-}
-#outer-container {
-    text-align: center;
-}
-#container {
-        display: inline-block;
-        height: 100px;
-    }
-#text {
-    float: left;
-    height: 100px;
-    line-height: 100px;
-    font-size: 3rem;
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    padding: 0 .4em 0 .2em;
-    letter-spacing: 0.06em;
-    color: rgba(38, 122, 72, 0.86);
-}
-@media (min-height: 180px) {
-    #outer-container {
-        margin-top: 0;
-    }
-}
-@media (min-height: 360px) {
-    #outer-container {
-        margin-top: 5%;
-    }
-}
-@media (min-height: 540px) {
-    #outer-container {
-        margin-top: 10%;
-    }
-}
-@media (min-height: 720px) {
-    #outer-container {
-        margin-top: 20%;
-    }
-}
-@media (min-width: 1450px) {
-    .throbber {
-        width: 90px;
-        height: 90px;
-        float: left;
-        padding: 5px 0 5px 5px;
-        opacity: 0.86;
-    }
-    #container {
-        display: inline-block;
-        border: 3px solid rgb(38, 122, 72, 0.86);
-        border-radius: 51px;
-        height: 100px;
-    }
-}
-
-  </style>
-</head>
-<body>
-  <div id="outer-container">
-    <div id="container">
-<div class="throbber">
-    <svg class="spinner" width="90px" height="90px" viewBox="0 0 47 47"
-         version="1.1"
-         xmlns="http://www.w3.org/2000/svg"
-         xmlns:xlink="http://www.w3.org/1999/xlink">
-        <title>Loader</title>
-        <defs>
-            <polygon id="path-1"
-                     points="0 0.375484146 0 15.7255695 15.7013244 15.7255695 15.7013244 0.375484146 0 0.375484146"></polygon>
-        </defs>
-        <g id="Page-1" stroke="none" stroke-width="1" fill="none"
-           fill-rule="evenodd">
-            <g id="Logo" transform="translate(-5.000000, -2.000000)">
-                <g id="Group-2" transform="translate(5.000000, 2.000000)">
-                    <path d="M22.6150244,4.52988293 C23.1538049,3.06256585 23.6031707,1.59582195 24.231939,0.158882927 C25.1902805,2.22459024 25.8190488,4.43989512 26.7768171,6.47579756 C29.1417195,7.40376098 31.7164024,7.7929439 34.1116829,8.69110244 C28.9623171,11.2663585 23.7229634,13.7510537 18.4836098,16.176139 C19.7709512,12.2545049 21.2382683,8.4217122 22.6150244,4.52988293 L22.6150244,4.52988293 Z"
-                          id="Fill-1" fill="#467C45"></path>
-                    <path d="M13.7718598,8.94461585 C16.1424939,7.68077439 18.4500793,6.28968902 20.8207134,5.02527439 C18.9240915,10.8412378 16.7747012,16.5614817 14.8465549,22.3774451 C12.7292622,18.3950549 10.895689,14.2544695 8.9044939,10.2090305 C8.27228659,8.85004268 7.5455061,7.55353049 7.00844512,6.16359146 C9.31545732,6.95342073 11.4648476,8.24935976 13.7718598,8.94461585"
-                          id="Fill-3" fill="#467C45"></path>
-                    <path d="M24.2134256,15.0745049 C29.4602305,12.4969561 34.7379866,9.91940732 40.0157427,7.4031878 C39.1565598,9.61276098 38.1747183,11.7300537 37.2232549,13.9086756 C38.4504134,16.2099561 39.9544134,18.388578 41.0898646,20.7511878 C35.4435598,18.9405415 29.8287793,17.0381878 24.2134256,15.0745049"
-                          id="Fill-5" fill="#467C45"></path>
-                    <g id="Group-9"
-                       transform="translate(0.000000, 11.919659)">
-                        <mask id="mask-2" fill="white">
-                            <use xlink:href="#path-1"></use>
-                        </mask>
-                        <g id="Clip-8"></g>
-                        <path d="M8.34869024,0.375484146 C9.93064146,3.33419146 11.2781659,6.43963049 12.7426171,9.45622805 C13.7387878,11.5362646 14.793422,13.5876427 15.7013244,15.7255695 C10.4579585,13.9091915 5.21401951,12.03435 -0.000114634146,10.0718134 C2.05069024,9.1341061 4.21842195,8.4898622 6.29845854,7.61119146 C6.97193415,5.17980122 7.67521463,2.77706951 8.34869024,0.375484146"
-                              id="Fill-7" fill="#467C45"
-                              mask="url(#mask-2)"></path>
-                    </g>
-                    <path d="M29.1793195,18.0496049 C33.5600634,19.4670561 37.9081366,21.0776659 42.2888805,22.5593122 C43.6742341,23.0745927 45.1558805,23.4609098 46.5085634,24.1372512 C44.2216122,25.039422 41.9025634,25.9100683 39.6477098,26.8110927 C38.8103073,29.4195927 38.2302585,32.1261049 37.3607585,34.7346049 C35.5890878,31.4497634 34.0432463,28.0353854 32.3684415,24.6852024 C31.3052098,22.4945439 30.1456854,20.3044585 29.1793195,18.0496049"
-                          id="Fill-10" fill="#467C45"></path>
-                    <path d="M28.9972232,29.3489207 C29.5789915,27.69475 30.0684793,26.0113476 30.7419549,24.3887012 C31.538089,25.7660305 32.1811866,27.2356402 32.9154183,28.6444939 C34.7220524,32.4709817 36.68115,36.205189 38.4568329,40.0316768 C36.2827963,39.1449817 34.1402841,38.1654329 31.9364427,37.2460671 C29.6403207,38.4709329 27.4662841,39.9405427 25.1094061,41.1035061 C26.3033207,37.1549329 27.7419793,33.2671159 28.9972232,29.3489207"
-                          id="Fill-12" fill="#467C45"></path>
-                    <path d="M4.97133902,25.64555 C9.93385122,27.1873793 14.7737049,29.036428 19.6748878,30.6705378 C20.4148512,30.9170012 21.1542415,31.1944159 21.8328756,31.5337329 C16.5304732,33.9685622 11.3214976,36.6498549 5.95776585,38.99355 C6.82096098,36.8355622 7.89966829,34.7698549 8.7319122,32.581489 C7.68358293,30.1764646 6.11194878,28.01905 4.97133902,25.64555"
-                          id="Fill-14" fill="#467C45"></path>
-                    <path d="M15.4549183,35.8770488 C19.4671134,33.9317073 23.4483573,31.8952317 27.4915037,30.0433171 C26.4110768,33.6542927 25.0222841,37.203939 23.8186256,40.8143415 C23.1090402,42.7275854 22.5530646,44.7033049 21.7511988,46.5855976 C20.7630524,44.4866463 20.0534671,42.2650366 19.1277963,40.1351341 C16.6276256,39.2094634 14.0042232,38.684439 11.4736744,37.9748537 C12.6773329,37.0801341 14.1584061,36.586061 15.4549183,35.8770488"
-                          id="Fill-16" fill="#467C45"></path>
-                </g>
-            </g>
-        </g>
-    </svg>
-</div>
-      <div id="text">
-        Please wait while your request is being verified...
-      </div>
-    </div>
-  </div>
-  <div id="e5d2mkv8ea7z"></div>
-  <script nonce="NxNKY3Ms1HS1FTbZk15zzg==">
-var a0L=a0S;(function(H,V){var a0Q={H:0x214,V:0x1e7,M:0x203,S:0x200},r=a0S,M=H();while(!![]){try{var S=-parseInt(r(a0Q.H))/0x1+-parseInt(r(0x217))/0x2+-parseInt(r(0x1fe))/0x3+-parseInt(r(0x208))/0x4*(-parseInt(r(a0Q.V))/0x5)+-parseInt(r(a0Q.M))/0x6+parseInt(r(0x1f7))/0x7*(-parseInt(r(a0Q.S))/0x8)+parseInt(r(0x211))/0x9;if(S===V)break;else M['push'](M['shift']());}catch(f){M['push'](M['shift']());}}}(a0M,0xdbd8e));var a0f=window[a0L(0x20f)],a0D={'webdriverCheck':function(){var a0z={H:0x20b},R=a0L;return R(0x20b)in window||!!a0f[R(a0z.H)];},'userAgentCheck':function(){var c=a0L;return/headless|bytespider/i[c(0x1de)](a0f[c(0x1e5)]);},'appVersionCheck':function(){var J=a0L;return/headless/i[J(0x1de)](a0f[J(0x1df)]);},'pluginArraySpoofing':function(){var a0t={H:0x1ea,V:0x1da,M:0x206},Y=a0L;let H=PluginArray[Y(0x206)]===a0f[Y(0x1da)][Y(a0t.H)];if(a0f[Y(a0t.V)]['length']>0x0)H&=Plugin[Y(a0t.M)]===a0f[Y(0x1da)][0x0][Y(0x1ea)];return!H;},'mimeTypeArraySpoofing':function(){var a0Z={H:0x206,V:0x20a,M:0x1ea},b=a0L;let H=MimeTypeArray[b(a0Z.H)]===a0f[b(0x20a)][b(0x1ea)];if(a0f[b(0x20a)][b(0x1ef)]>0x0)H&=MimeType['prototype']===a0f[b(a0Z.V)][0x0][b(a0Z.M)];return!H;},'noLanguage':function(){var a0d={H:0x1fd,V:0x1ef},T=a0L;return!a0f['language']||a0f[T(a0d.H)][T(a0d.V)]===0x0;},'zeroOuterDimensions':function(){var a0B={H:0x20e},a=a0L;return window['outerHeigh'+'t']===0x0&&window[a(a0B.H)]===0x0;}},a0E=function(M,S){var a0m={H:0x1e9,V:0x1eb,M:0x1e0,S:0x213,f:0x1e2},a0s={H:0x205,V:0x1fc,M:0x1ed},C=a0L,f=(function(){var E=!![];return function(U,w){var a0u={H:0x1e3},o=E?function(){var N=a0S;if(w){var g=w[N(a0u.H)](U,arguments);return w=null,g;}}:function(){};return E=![],o;};}()),D=f(this,function(){var F=a0S;return D[F(0x205)]()[F(0x1fc)](F(0x1ed)+'+$')[F(a0s.H)]()[F(0x1e4)+'r'](D)[F(a0s.V)](F(a0s.M)+'+$');});D(),window[C(0x1eb)+C(a0m.H)]?window[C(0x1e0)][C(a0m.V)+C(0x1e9)](C(0x209)+C(0x1fa),M,S):window[C(a0m.M)][C(0x1f3)+'t'](C(a0m.S)+C(a0m.f),M);};function a0M(){var j=['hidden','outerWidth','navigator','entries','35974782oWDEDT','1b41b08f12','onreadysta','1567540qWmWur','input','open','1519532sYBCoS','plugins','filter','ne;','0950635027','test','appVersion','document','ent','techange','apply','constructo','userAgent','createElem','115dKugAd','a6105c0a61','stener','__proto__','addEventLi','getElement','(((.+)+)+)','d49030b349','length','value','method','cttl','attachEven','send','type','form','75054mFXwxc','append','appendChil','Loaded','name','search','languages','4011468DTNjOx','60b54a2be4','16RrJiNI','GET','style','32778TvGIYW','submit','toString','prototype','action','103420wVIxqD','DOMContent','mimeTypes','webdriver','map'];a0M=function(){return j;};return a0M();}function a0S(H,V){var M=a0M();return a0S=function(S,f){S=S-0x1da;var D=M[S];return D;},a0S(H,V);}a0E(function(){var a0X={H:0x1e0,V:0x1f6,M:0x1e0,S:0x1e6,f:0x215,D:0x210,E:0x1dd,U:0x1f8,w:0x1f8,o:0x1f2,g:0x201,x:0x1f4,O:0x201,y:0x207,l:0x1fb,e:0x1f0,A:0x1ee,W:0x1f5,G:0x1f0,n:0x20d,h:0x1fb,L:0x1f9,Q:0x1f9};setTimeout(function(){var i=a0S,H=window[i(a0X.H)][i(0x1ec)+'ById']('e5d2mkv8ea7z'),V=+((+!+[]+!![]+!![])+(+!+[]+!![]+!![]+!![]+[])+(+!+[]+!![])+(+!+[]+!![]+[])+(+!+[]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+!![]+!![]+[])+(+!+[]+!![]+!![])),M=window[i(0x1e0)][i(0x1e6)+'ent'](i(a0X.V)),S=window[i(a0X.M)]['createElem'+'ent'](i(0x215)),f=window[i(0x1e0)][i(0x1e6)+'ent'](i(0x215)),D=window['document'][i(a0X.S)+'ent'](i(0x215)),E=window[i(a0X.H)][i(0x1e6)+i(0x1e1)](i(0x215)),U=window[i(0x1e0)][i(0x1e6)+i(0x1e1)](i(a0X.f)),w=+((+!+[]+!![]+!![])+(+!+[]+!![]+!![]+!![]+[])+(+!+[]+!![])+(+!+[]+[])+(+!+[]+!![]+!![]+!![]+!![])+(+!+[]+!![]+!![]+!![]+[])+(+![])),o='wsidchk',g='pdata',x='https%3A%2F%2Fbangaloreinternationalcentre.org%2Fevents%2F%3Fical%3D1',O='/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f',y='failedChecks',l=Object[i(a0X.D)](a0D)[i(0x20c)](([G,n])=>{try{return n()?G:null;}catch(h){return null;}})[i(0x1db)](G=>G!==null),e=l['length']>0x0;if(e){var A=new URLSearchParams();A[i(0x1f8)]('id',i(0x1e8)+i(0x212)+i(a0X.E)+'9e'),A[i(a0X.U)]('ts','1795937838'),A[i(a0X.w)](o,V+w),A[i(a0X.U)](g,x),A[i(0x1f8)](i(a0X.o),'0'),l['forEach'](G=>A[i(0x1f8)](y,G));var W=new XMLHttpRequest();W[i(0x216)](i(a0X.g),O+'?'+A[i(0x205)]()),W[i(a0X.x)](null);}else M['id']='e5d2mkv8ea7z',M[i(0x202)]='display:no'+i(0x1dc),M[i(0x1f1)]=i(a0X.O),M[i(a0X.y)]=O,S['id']='qew96cs6uq5a',S[i(a0X.l)]=o,S[i(a0X.e)]=V+w,S[i(0x1f5)]=i(0x20d),D[i(a0X.l)]='id',D['value']='7fa3b767c4'+i(0x1ff)+i(a0X.A)+'c7',D[i(a0X.W)]='hidden',E[i(0x1fb)]='ts',E[i(a0X.G)]='1795937838',E['type']=i(a0X.n),f['id']='mc6071dqxy7w',f['name']=g,f[i(a0X.e)]=x,f[i(0x1f5)]='hidden',U[i(a0X.h)]='cttl',U['value']='0',U['type']='hidden',M[i(a0X.L)+'d'](S),M[i(a0X.L)+'d'](f),M[i(a0X.Q)+'d'](D),M[i(0x1f9)+'d'](E),M[i(a0X.L)+'d'](U),H[i(0x1f9)+'d'](M),M[i(0x204)]();},0x3e8);},![]);
-  </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" nonce="NxNKY3Ms1HS1FTbZk15zzg==" data-cf-beacon='{"version":"2024.11.0","token":"3d6ea15f2a154a159b46de3d81d428d2","r":1,"spa":2}' crossorigin="anonymous"></script>
-</body>
-</html>
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bangalore International Centre - ECPv4.8.1//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bangalore International Centre
+X-ORIGINAL-URL:https://bangaloreinternationalcentre.org
+X-WR-CALDESC:Events for Bangalore International Centre
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261202T183000
+DTEND;TZID=Asia/Kolkata:20261202T200000
+DTSTAMP:20261129T203948
+CREATED:20261120T063316Z
+LAST-MODIFIED:20261123T080111Z
+UID:97905-1796236200-1796241600@bangaloreinternationalcentre.org
+SUMMARY:In Search of the Snow Leopard
+DESCRIPTION:Wildlife researcher Munib Khanyari and artist Nirupa Rao discuss their new book\, The Lost Snow Leopard: A Himalayan Adventure\, in conversation with conservationist and scientist Charudutt (Charu) Mishra\, who brings with him three decades of experience in the field\, across High Asia. \nThe book commemorates the first ever estimation of snow leopards in Jammu & Kashmir led by Munib\, Kulbhushansingh Suryawanshi and their colleagues from the Nature Conservation Foundation\, in collaboration with the J&K Wildlife Department. The survey helped ‘find’ the region’s snow leopards; decades of regional conflict had made them exceptionally difficult to study\, and effectively ‘lost’ to science. Playing on this allusion\, The Lost Snow Leopard celebrates Munib’s landmark research\, transforming it into an illustrated work of narrative fiction that can be shared with a wider audience of all age groups. \nMunib and Charu share fascinating\, firsthand experience of tracking and conserving snow leopards in some of the world’s most challenging terrains\, while Nirupa gives us a behind-the-scenes look into combining science and storytelling in the making of the book\, and her artistic process. \nVenue: Auditorium\n\n\nScience and Storytelling \nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLScawNaIEiDeDZNSf6Y2F6MnqnjUzHW1GLCkxHho6MbR7PERkQ/viewform?usp=pp_url)\n*Speakers*: Nirupa Rao\, Munib Khanyari\, Charudutt Mishra\n*Event Categories*: Environment\, Literature\, Photography\, Visual Arts\, Wildlife
+URL:https://bangaloreinternationalcentre.org/event/in-search-of-the-snow-leopard/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Environment,Literature,Photography,Visual Arts,Wildlife
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_nirupa.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261203T183000
+DTEND;TZID=Asia/Kolkata:20261203T200000
+DTSTAMP:20261129T203948
+CREATED:20261124T045857Z
+LAST-MODIFIED:20261126T112040Z
+UID:98010-1796322600-1796328000@bangaloreinternationalcentre.org
+SUMMARY:What's All the Song-and-Dance About?
+DESCRIPTION:This event explores the emergence of Bharatanatyam in the early twentieth century\, told on stage through conversation\, music\, and dance. Who brought this art into modernity\, gesture by gesture? \nGenerations of women from professional dance communities sustained the practice\, but are rarely remembered today. Based on the book From the Corner of Her Eye: The Many Histories of Bharatanatyam\, the conversation shows Bharatanatyam to be a modern form that is also a refashioning of the dance that directly preceded it. \nVenue: Library\n\n\nHow Bharatanatyam Emerged\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSfQghY1HTfDeKQ_cFMop0eoaaAdbPcpdAcZUn0X9zTk6-Labg/viewform?usp=publish-editor)\n*Speakers & Performer*: Justin McCarthy\, Balakrishnan Raghavan\, Annapurna Garimella\n*Event Categories*: Books\, Dance\, History
+URL:https://bangaloreinternationalcentre.org/event/whats-all-the-song-and-dance-about/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Books,Dance,History
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/ThumbnailWATSADA.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261203T190000
+DTEND;TZID=Asia/Kolkata:20261203T201500
+DTSTAMP:20261129T203948
+CREATED:20261124T091436Z
+LAST-MODIFIED:20261127T064917Z
+UID:98146-1796324400-1796328900@bangaloreinternationalcentre.org
+SUMMARY:The German Musical Legacy
+DESCRIPTION:This piano recital celebrates the German musical legacy through the works of Bach\, Beethoven\, and Brahms\, with a special interlude by Claude Debussy. The pianist approaches each piece as a painter might a canvas\, creating art through melody and rhythm. \nThe programme moves from some of Bach’s and Schumann’s most emblematic piano pieces to Debussy’s “Reflections in the Water” and Beethoven’s deeply expressive Piano Sonata in E major\, Op. 109. After a Christmas piece by Liszt\, the evening culminates in Brahms’s dazzling Paganini Variations\, Op. 35 (Book I). \nPresented by: \n \nSupported by:\n    \nAccess contact information for Furtados here. \nVenue: Auditorium\n\n\nCelebrating the Works of Bach\, Beethoven\, and Brahms\nRSVP closed. Thank you for your interest.\n*Performer*: Andreas König\n*Event Categories*: Music\, Performing Arts
+URL:https://bangaloreinternationalcentre.org/event/the-german-musical-legacy/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Music,Performing Arts
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_GML.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261129T203948
+CREATED:20261122T080624Z
+LAST-MODIFIED:20261126T165654Z
+UID:98235-1796342400-1796601599@bangaloreinternationalcentre.org
+SUMMARY:The Sacred and the Erotic in Indian Art
+DESCRIPTION:This lecture series considers the erotic as a creative power in visual and built art across India. The three lectures explore how artists connect that power to the sacred and the human. What then becomes possible? \nThe erotic is a resource\, and artists have used it to charge their work. Drawing on images\, sculptures\, architecture\, and literature\, the lectures raise questions about histories\, bodies\, and emotions. Each session begins with an hour-long presentation\, followed by an audience Q&A. \nDec 4 | 6:30 pm – 8 pm | The Connecting Gaze or Touching without Touching\nRani Rupmati and Baz Bahadur\, Radha and Krishna\, a Setupati and his consort\, a Maharana and his friend\, a poet and the gods who receive his devotion and art: all have been painted with their eyes locked. How may we think about these charged acts of gazing into the eyes of another? What is transformed\, exchanged or created? \nDec 5 | 11:30 am – 1 pm | Whose Erotic? The Artist’s\, the Patron’s or the Viewer’s?\nArtists created erotic images for patrons that were meant for them initially but also circulated among other viewers. The image could be of the gods or of a king and a courtesan whose relationship is sacralized through the artistic object. Whose erotic was being shown through the artist’s knowledge and skill? How were these images received \nDec 6 | 11:30 am – 1 pm | The Secular Erotic is the National Sacred\nAfter Independence\, magazine covers\, stamps\, novels\, advertisements\, and films carried images of female dancers and dancing couples. From temple sculptures to Ajanta murals\, Rajput paintings to high modern art\, these cutouts evoke a past where sexuality\, pleasure and the religious were closely tied. How did these joyous dancers sacralise the nation\, and who decided eroticism should promote libidinal investment in it? \nThis series is made possible with the library collections of Art\, Resource and Teaching Trust. \nIn collaboration with: \n \nVenue: Gallery\n\n\nDesire\, Divinity and Art\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSeYajKQZvOpFRPBXMCK7sfLpuDBezZBwX1johBASt_Mc-_P9w/viewform?usp=publish-editor)\n4 Dec · 6:30PM – 8:00PM | 5 & 6 Dec · 11:30AM – 1:00PM\n*Speaker*: Annapurna Garimella\n*Event Categories*: Culture\, Heritage\, Society
+URL:https://bangaloreinternationalcentre.org/event/the-erotic-the-sacred-and-art-in-india/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Culture,Heritage,Society
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail-27.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261129T203948
+CREATED:20261124T084033Z
+LAST-MODIFIED:20261129T112357Z
+UID:98334-1796342400-1797206399@bangaloreinternationalcentre.org
+SUMMARY:Bengaluru Jatre 2026
+DESCRIPTION:Bengaluru Jatre is a Government of Karnataka initiative\, led by the Chief Minister and spearheaded by Bengaluru Development Minister Shri Krishna Byre Gowda\, with support from city government agencies. \nMany People. Multiple Cultures. One City. \nAcross Karnataka\, every village and town has its Oora Habba or Jatre\, a joyous celebration that brings people of all ages and backgrounds together around life\, culture\, food\, traditions and community. Even when everyday life is full of challenges\, a Jatre creates an opportunity to pause\, celebrate\, connect and find joy together. Bengaluru Jatre brings this spirit to our city. It is envisioned as an annual\, city-wide celebration through which Bengaluru comes together to celebrate itself\, its people\, neighbourhoods\, cultures\, food\, institutions\, creativity\, history and shared civic identity. \nBIC is happy to be part of the Bengaluru Jatre. \nSchedule \nThe Sacred and the Erotic in India Art | Annapurna Garimella\nDec 4-6 | Lectures\nThe erotic is a resource and artists in India have used it to charge their work with power. Over the course of 3 lectures\, art historian Annapurna Garimella will explore how the erotic is creative power in visual and built art\, how artists connect it to the sacred and what this connection has made possible. The lectures will be given in English with some Telugu and Hindi poetry included. Each lecture will be approximately a 1 hour presentation with 30 minutes for Q & A.\nRSVP here \nMast Mahila Mandali | Shilpi Gulati\, Anjum Shaikh & Sheetal Nawle\nDec 5 | 11:30AM | Screening\nTen women from the eastern suburbs of Mumbai sign up for a filmmaking workshop. Not even knowing where the record button is\, they plunge into a messy\, immersive process of making a film together. Stealing time away from family responsibilities and daily chores\, they turn the camera on themselves. They capture life of the city’s working-class\, while talking about husbands\, murders\, toilets\, and everything in between. Evolved from an 18-month process in co-creation\, Mast Mahila Mandali is a riotous\, plotless\, genre-bending documentary about how women labour\, love\, and claim joy in everyday life.\nRSVP here \nCradle to Grave: Welfare in India | Reetika Khera & Aakar Patel\nDec 5 | 6:30PM | Discussion\nBased on the book Freebies or Rights\, this discussion examines how social policy actually shapes everyday life: from school meals and the Public Distribution System to maternity benefits and the rural employment guarantee. Is state-provided support simply a set of “freebies” or is it the right that makes a dignified life possible?\nRSVP here \nCultivating Organisational Longevity | Subramanian Kalpathi\, Pranay Jivrajka\, Vishal Talreja & Aruna Gopakumar\nDec 6 | 6:00PM | Discussion\nModern workplaces pursue growth\, agility and performance\, yet many unintentionally create conditions that exhaust their people and weaken their capacity to endure. Burnout\, toxic cultures\, unsustainable ways of working\, outdated work models and depleted leaders can reinforce one another\, gradually shortening an organisation’s healthy lifespan. This event will examine what current research reveals about burnout\, workplace culture and sustainable performance.\nRSVP here \nRemaking the Indian Citizen | Yamini Aiyar\nDec 6 | 6:30PM | Lecture\nThis lecture examines how the democratic boundaries of citizenship in India are shifting\, from voting to welfare delivery\, asking what the changes mean for the constitutional promise of equal citizenship. It makes the case that routine bureaucratic processes are being used to create a new hierarchy of citizenship\, reshaping what it means to be an Indian citizen. Who counts as a citizen? Who decides?\nRSVP here \nSmart Machines\, Wise Leaders | Swati Apte\, Garima Deveshwar Bahl & Shrikant Karwa\nDec 7 | 6:30PM | Discussion\nBased on the book The Unartificial Leader\, this discussion asks what humans must hold onto as machines grow more capable. Drawing on interviews with CEOs\, founders\, and next-generation leaders\, the authors argue that intelligence and wisdom are not the same thing.\nRSVP here \nBangalore at a Crossroads | Supriya Baily\nDec 8 | 6:30PM | Lecture\nIn this talk\, Supriya Baily explores one of India’s most dynamic cities\, Bangalore\, through the eyes of a group of women who grew up and went to school together in the late 1980s and early 1990s. Through the stories of school girls in what used to be one of India’s most progressive city\, Bangalore Girls reveals how the freedom women once enjoyed has been eroded by the rising tide of right-wing nationalism\, misogyny\, and religious fundamentalism.\nRSVP here \nArt\, Madness and Memory | Maitreyee B. Chowdhury & Shamya Dasgupta\nDec 9 | 6:30PM | Discussion\nAn epistolary novel set in 1969\, takes into account the fact that two geniuses\, film maker Ritwik Ghatak and Poet Binoy Majumdar find themselves within the same mental asylum. As they discuss their lives\, secrets are revealed\, dark truths brought to light\, and a play is performed. What happens next?\nRSVP here \nSix Degrees of Infatuation | Geeta Chandran\nDec 10 | 7:00PM | Performance\nSix Degrees of Infatuation\, a solo performance by Geeta Chandran\, explores the varied dimensions of infatuation\, love and adoration that spans the realms of both the divine and the human\, drawing from sources as varied as Sanskrit poetry\, Vernacular verses\, the Ramayana and the vast cornucopia of Indian devotional poetry.\nRSVP here \nIn collaboration with: \n \n\n\nMany People. Multiple Cultures. One City\n*Event Categories*: Bangalore\, Culture
+URL:https://bangaloreinternationalcentre.org/event/bengaluru-jatre-2026/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Bangalore,Culture
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnailjatre.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261205T113000
+DTEND;TZID=Asia/Kolkata:20261205T133000
+DTSTAMP:20261129T203948
+CREATED:20261124T130605Z
+LAST-MODIFIED:20261125T123443Z
+UID:98233-1796470200-1796477400@bangaloreinternationalcentre.org
+SUMMARY:Mast Mahila Mandali | Cool Ladies Club
+DESCRIPTION:72 min | Marathi & Hindi\, with English subtitles | 2026 \nA riotous\, genre-bending documentary\, this film is about how women labour\, love\, and claim joy in everyday life. Ten women from the eastern suburbs of Mumbai sign up for a filmmaking workshop\, plunging into a messy\, immersive\, eighteen-month process of making a film together. \nStealing time away from family responsibilities and daily chores\, they turn the camera on themselves. They capture the life of the city’s working class\, while talking about husbands\, murders\, toilets\, and everything in between. When joy is a radical act\, it can only thrive in community. \nCredits:\nDirectors: Shilpi Gulati\, Anjum Shaikh\, Darshana Mayekar\, Gauri Rane\, Kavita Ghuge\, Kavita Khomne\, Nazneen Siddiqui\, Rehana Sheikh\, Rohini Kadam\, Sheetal Navle\, Vaishali Mane\nProducer: CORO India \nIn collaboration with: \n      \nVenue: Seminar Halls\n\n\n\nTen Women. Five Smartphones. One Film.\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSf8oG8hQDwZbmvQu8xmoylZJtvzAgrADEF3oz-hDbe8IK2yug/viewform?usp=publish-editor)\n*Speakers*: Shilpi Gulati\, Anjum Shaikh\, Sheetal Navle\n*Event Categories*: Cities\, Film\, Gender\, Society
+URL:https://bangaloreinternationalcentre.org/event/mast-mahila-mandali/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Cities,Film,Gender,Society
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_MMM.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261205T183000
+DTEND;TZID=Asia/Kolkata:20261205T200000
+DTSTAMP:20261129T203948
+CREATED:20261124T050229Z
+LAST-MODIFIED:20261124T050229Z
+UID:98057-1796495400-1796500800@bangaloreinternationalcentre.org
+SUMMARY:Cradle to Grave: Welfare in India
+DESCRIPTION:Based on the book Freebies or Rights\, this discussion examines how social policy actually shapes everyday life: from school meals and the Public Distribution System to maternity benefits and the rural employment guarantee. Is state-provided support simply a set of “freebies” or is it the right that makes a dignified life possible? \nDrawing on over two decades of field research across rural India\, the book moves beyond political rhetoric through stories from villages\, classrooms\, and government offices\, raising the question of why protections treated as essentials in many countries are so often dismissed as handouts in India. It asks whether welfare programmes create dependency or expand freedom and opportunity\, presenting social protection not as charity but as a foundation for dignity\, justice\, and democratic life. \nVenue: Gallery\n\n\nHow Social Policies Shape Lives\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSd47eO5Ph6LPLCEeri7khZdycKQe_nBDcLAflXTQPUoRjIc1Q/viewform?usp=publish-editor)\n*Speakers*: Reetika Khera\, Aakar Patel\n*Event Categories*: Policy & Regulation\, Politics\, Public Health\, Society
+URL:https://bangaloreinternationalcentre.org/event/cradle-to-grave-welfare-in-india/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Policy & Regulation,Politics,Public Health,Society
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_CtG.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261206T110000
+DTEND;TZID=Asia/Kolkata:20261206T123000
+DTSTAMP:20261129T203948
+CREATED:20261127T091431Z
+LAST-MODIFIED:20261128T063225Z
+UID:98470-1796554800-1796560200@bangaloreinternationalcentre.org
+SUMMARY:Khorhrhrh…phsheew...
+DESCRIPTION:Celebrating twenty years of the beloved picture book\, Snoring Shanmugam\, this interactive reading with the author brings plenty of laughs and surprises. When Shanmugam snores\, you simply cannot stay quiet! \nShanmugam the gentle lion does three things in a day. He eats\, he sleeps\, and he snores. When a new lion threatens the jungle\, all the animals search for their king… but he is sleeping! What will they do? \nAround the World in 50 Sundays is a journey that begins\, not with a ticket\, but with opening a book. In a city like Bangalore where families are always in motion\, the BIC Library hopes to offer stillness and a quiet\, welcoming space for both parents and children where reading becomes a shared experience. Every Sunday\, we open our doors to invite you into a library that listens; building a rhythm of return\, a habit of joy and a new community bound not just by books\, but by the weekly ritual of reading together.  \nWe welcome your ideas and input. If you have suggestions for children’s events or activities that align with this vision\, we’d love to hear from you. Please reach out to us at library@bangaloreinternationalcentre.org \nSupported by:\n \n\n\nSnore with Shanmugam\nFor Ages 3-6\nRSVPs will open Mon\, Nov 30 at 12pm.\n*Facilitator*: Radhika Chadha\n*Event Categories*: Around the World in 50 Sundays
+URL:https://bangaloreinternationalcentre.org/event/khorhrhrhphsheew/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Around the World in 50 Sundays
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_WSOC-1-1.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261206T180000
+DTEND;TZID=Asia/Kolkata:20261206T193000
+DTSTAMP:20261129T203948
+CREATED:20261124T160418Z
+LAST-MODIFIED:20261125T073908Z
+UID:98161-1796580000-1796585400@bangaloreinternationalcentre.org
+SUMMARY:Cultivating Organisational Longevity
+DESCRIPTION:This panel discussion looks at what keeps an organisation\, and the people within it\, healthy\, relevant\, and effective over time. Modern workplaces pursue growth\, agility\, and performance\, yet burnout\, toxic cultures\, and unsustainable ways of working can quietly shorten an organisation’s life. Can ambition coexist with care? \nThe event begins with an overview of current research on burnout\, workplace culture\, and sustainable performance\, followed by an introduction to the book Heal the Workplace and its RENEW framework for building healthier organisations. The panel consists of practitioners from organisational development\, psychotherapy\, social entrepreneurship\, healthcare innovation\, and business-building. They will consider how leaders can support recovery and honest conversation\, and how organisations can grow while caring for their people. \nVenue: Gallery\n\n\nBuilding Workplaces That Thrive and Endure\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSdQlGKzDPAVkGg2EeltMOh-AmT31WRU1lmXD9q7eNaaZuvzjA/viewform?usp=pp_url)\n*Speakers*: Subramanian Kalpathi\, Pranay Jivrajka\, Vishal Talreja\, Aruna Gopakumar\n*Event Categories*: Books\, Business\, Management
+URL:https://bangaloreinternationalcentre.org/event/cultivating-organisational-longevity/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Books,Business,Management
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_COL.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261206T183000
+DTEND;TZID=Asia/Kolkata:20261206T200000
+DTSTAMP:20261129T203948
+CREATED:20261127T120200Z
+LAST-MODIFIED:20261127T120200Z
+UID:98090-1796581800-1796587200@bangaloreinternationalcentre.org
+SUMMARY:Remaking the Indian Citizen
+DESCRIPTION:\nThis lecture examines how the democratic boundaries of citizenship in India are shifting\, from voting to welfare delivery\, asking what the changes mean for the constitutional promise of equal citizenship. It makes the case that routine bureaucratic processes are being used to create a new hierarchy of citizenship\, reshaping what it means to be an Indian citizen. Who counts as a citizen? Who decides? \n\n\nIn collaboration with: \n \n\nVenue: Seminar halls\n\n\nFifteenth Annual DAKSH Constitution Day Lecture\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSfnRTvRdsExB_bfuNZgGQqWyeDo18p-C1ykxufKqkGoKkpFcQ/viewform?usp=publish-editor)\n*Speaker*: Yamini Aiyar\n*Event Categories*: Law\, Politics\, Society
+URL:https://bangaloreinternationalcentre.org/event/remaking-the-indian-citizen/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Law,Politics,Society
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/ThumbnailRTC.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261207T183000
+DTEND;TZID=Asia/Kolkata:20261207T200000
+DTSTAMP:20261129T203948
+CREATED:20261124T050735Z
+LAST-MODIFIED:20261125T125821Z
+UID:98089-1796668200-1796673600@bangaloreinternationalcentre.org
+SUMMARY:Smart Machines\, Wise Leaders
+DESCRIPTION:Based on the book The Unartificial Leader\, this discussion asks what humans must hold onto as machines grow more capable. Drawing on interviews with CEOs\, founders\, and next-generation leaders\, the authors argue that intelligence and wisdom are not the same thing. \nThe book offers six imperatives\, from adaptive resilience to moral judgement\, as a framework for leading with clarity in an AI-augmented world: not a rejection of technology\, but an argument for deepening human maturity alongside it. Where does your agency sit as you embrace AI? \nVenue: Seminar Halls\n\n\nSix Imperatives for an AI-Augmented World\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSdbYONvK8y92Jm5TajFX5KzKvuJ3zVEJVZW57Ev7hRacQlFog/viewform?usp=pp_url)\n*Speakers*: Swati Apte & Garima Deveshwar Bahl\, Shrikant Karwa\n*Event Categories*: Books\, Management\, Nonfiction\, Society\, Technology
+URL:https://bangaloreinternationalcentre.org/event/smart-machines-wise-leaders/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Books,Management,Nonfiction,Society,Technology
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnailsmwl.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261208T183000
+DTEND;TZID=Asia/Kolkata:20261208T200000
+DTSTAMP:20261129T203948
+CREATED:20261127T120743Z
+LAST-MODIFIED:20261127T120743Z
+UID:98257-1796754600-1796760000@bangaloreinternationalcentre.org
+SUMMARY:Bangalore at a Crossroads
+DESCRIPTION:This talk examines how local experiences shape global upheavals. What can the lives of women who grew up together in one of India’s most progressive cities tell us about how freedoms shift with the socio-political climate? \nThe session is based on the book\, Bangalore Girls\, which follows classmates through the late 1980s and early 1990s. As they enjoyed the trappings of a growing middle class\, they also watched the country shift politically and socially after the demolition of the Babri Masjid in 1992 and the violence that followed. Their accounts range from personal safety and their families’ educational prospects to nationalism\, religious fundamentalism\, anti-intellectualism\, and the dangers of independent thinking. The author argues that understanding this wave of socio-political change\, and its threat to women’s rights and human rights\, has never been more urgent. \nVenue: Library\n\n\nWitnessing the Rise of Nationalism in a Progressive City\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSc5_L_acsp9j6uSaj11zhx4vFsHYqxph1So8FwjanT1clY5Wg/viewform?usp=publish-editor)\n*Speaker*: Supriya Baily\n*Event Categories*: Bangalore\, Books\, Cities\, History\, Society
+URL:https://bangaloreinternationalcentre.org/event/bangalore-at-a-crossroads/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Bangalore,Books,Cities,History,Society
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnailbatc.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261209T183000
+DTEND;TZID=Asia/Kolkata:20261209T200000
+DTSTAMP:20261129T203948
+CREATED:20261129T075949Z
+LAST-MODIFIED:20261129T075949Z
+UID:98245-1796841000-1796846400@bangaloreinternationalcentre.org
+SUMMARY:Art\, Madness and Memory
+DESCRIPTION:\nThis interactive book discussion invites participants to read from an epistolary novel set in 1969\, in which two geniuses find themselves in the same mental asylum. The discussion explores filmmaking\, poetry\, madness\, revolution\, caste bias\, and mental health. How far will an artist go to protect their art? \nThe exchanges between filmmaker Ritwik Ghatak and poet Binoy Majumdar reveal the creative lives behind their work. As they write and talk through their lives\, secrets surface\, dark truths come to light\, and a play is performed. The session draws on readings from personal letters and anecdotes to provide a glimpse of the wild 1960s. \n\n\nVenue: Gallery\n\n\n\nConversations between Ritwik Ghatak and Binoy Majumdar\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSf4-sEWGqxnwQuUM-YV6BZxor_011319zBeCocz551MeOzmdg/viewform?usp=publish-editor)\n*Speakers*: Maitreyee B Chowdhury\, Shamya Dasgupta\n*Event Categories*: Books\, Film
+URL:https://bangaloreinternationalcentre.org/event/art-madness-and-memory/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Books,Film
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_AMM.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261210T190000
+DTEND;TZID=Asia/Kolkata:20261210T203000
+DTSTAMP:20261129T203948
+CREATED:20261129T081402Z
+LAST-MODIFIED:20261129T081402Z
+UID:98175-1796929200-1796934600@bangaloreinternationalcentre.org
+SUMMARY:Six Degrees of Infatuation
+DESCRIPTION:This solo Bharatanatyam performance illustrates the varied dimensions of infatuation\, love\, and adoration\, from the human to the divine. It draws on Sanskrit poetry\, vernacular verse\, the Ramayana\, and the wider body of Indian devotional poetry. \nSix portraits of love unfold across five languages\, each drawn from a distinct poetic voice: a goddess stunned by Shiva in a Tamil composition by Gangamutthu Nattuvanar\, Cupid besotted by his consort in Sanskrit verses from Damodara Gupta and Kalidasa\, and Ravana mesmerised by every aspect of his captive Seeta in Sanskrit verses from the Valmiki Ramayan. A married gopi’s illicit love for Krishna is voiced in a traditional Telugu padam by Kshetrayya\, while Radha’s torment of mistaken love comes from the Mythili poet Vidyapati. The evening closes with Mirabai’s feverish devotion to Krishna\, in her own Brajbhasha verse. \nSupported by: \n \nVenue: Auditorium\n\n\nA Solo Exploration in Bharatanatyam\nRSVP here (https://docs.google.com/forms/d/e/1FAIpQLSdeWNr0MyytQIPXiCgkK4xKsqU0UxkAyjJXQQSw6MKsSbklUw/viewform?usp=pp_url)\n*Performer*: Geeta Chandran\n*Event Categories*: Dance\, Performing Arts
+URL:https://bangaloreinternationalcentre.org/event/six-degrees-of-infatuation/
+LOCATION:Bangalore International Centre\, 7\, 4th Main Road\, Domlur II Stage\, Bangalore\, Karnataka\, 560071\, India
+CATEGORIES:Dance,Performing Arts
+ATTACH;FMTTYPE=image/jpeg:https://bangaloreinternationalcentre.org/wp-content/uploads/2026/11/Thumbnail_SDOI.jpg
+END:VEVENT
+END:VCALENDAR
