@@ -149,6 +149,7 @@ jobs:
       env:
         OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         BRIGHT_DATA_API_KEY: ${{ secrets.BRIGHT_DATA_API_KEY }}
+        INSTAGRAM_POSTERS: gemma
       run: |
         # Keep the newest pages from this disk and the restored copy; each branch reads only its own
         branch="${GITHUB_REF_NAME//\//-}"
