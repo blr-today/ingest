@@ -1,19 +1,440 @@
 [
   {
     "@context": "https://schema.org",
+    "@type": "LiteraryEvent",
+    "@id": "3703-1796896800-1796907600@iiwc.in",
+    "name": "Book Release Program",
+    "startDate": "2026-12-10T10:00:00+05:30",
+    "endDate": "2026-12-10T13:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/book-release-program-7/",
+    "keywords": [
+      "Book Release"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
-    "@id": "3516-1795456800-1795464000@iiwc.in",
-    "name": "Lecture Program",
-    "startDate": "2026-11-23T18:00:00+05:30",
-    "endDate": "2026-11-23T20:00:00+05:30",
-    "description": "(In Collaboration with The Mythic Society) \nTopic : Uncovering India’s Deep Past \nSpeaker : Dr. Raj Vedam",
-    "url": "https://iiwc.in/event/lecture-program-3/",
+    "@id": "3679-1796927400-1796932800@iiwc.in",
+    "name": "Lecture on Contemporary Spanish Cinema and History by Dr. Jaime López Díez",
+    "startDate": "2026-12-10T18:30:00+05:30",
+    "endDate": "2026-12-10T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/lecture-on-contemporary-spanish-cinema-and-history-by-dr-jaime-lopez-diez/",
     "keywords": [
       "Lecture"
     ],
     "location": {
       "@type": "Place",
       "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/10Dec-FilmFestival.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3720-1797703200-1797710400@iiwc.in",
+    "name": "“Sahitya Sahavasa”  Cultural  Program by Azim Premji University",
+    "startDate": "2026-12-19T18:00:00+05:30",
+    "endDate": "2026-12-19T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/sahitya-sahavasa-cultural-program-by-azim-premji-university-5/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3736-1798394400-1798401600@iiwc.in",
+    "name": "Karaoke Music Program",
+    "startDate": "2026-12-27T18:00:00+05:30",
+    "endDate": "2026-12-27T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/karaoke-music-program-8/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "TheaterEvent",
+    "@id": "3683-1797530400-1797537600@iiwc.in",
+    "name": "French Film Screening : La Haine",
+    "startDate": "2026-12-17T18:00:00+05:30",
+    "endDate": "2026-12-17T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/french-film-screening-la-haine/",
+    "keywords": [
+      "Theatre-Play"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/17Dec-FilmFestival.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3728-1798192800-1798228800@iiwc.in",
+    "name": "Shruthi Sindhoora Music Program",
+    "startDate": "2026-12-25T10:00:00+05:30",
+    "endDate": "2026-12-25T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/shruthi-sindhoora-music-program/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3687-1797616800-1797624000@iiwc.in",
+    "name": "Poetry, Music and Dance  -  \"Wedding Night – Beyond the Veil\"",
+    "startDate": "2026-12-18T18:00:00+05:30",
+    "endDate": "2026-12-18T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/poetry-music-and-dance-wedding-night-beyond-the-veil/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/18Dec-Music.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3712-1797098400-1797105600@iiwc.in",
+    "name": "Sri Prasthuti Trust's  Karaoke Music Program",
+    "startDate": "2026-12-12T18:00:00+05:30",
+    "endDate": "2026-12-12T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/sri-prasthuti-trusts-karaoke-music-program/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "@id": "3675-1796169600-1797206399@iiwc.in",
+    "name": "The Silent Interplay - Exhibition of Paintings and Drawings",
+    "startDate": "2026-12-02T05:30:00+05:30",
+    "endDate": "2026-12-14T05:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/the-silent-interplay-exhibition-of-paintings-and-drawings/",
+    "keywords": [
+      "Art Gallery"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Art Gallery, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/2-13Dec-ArtGallery.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3691-1797183000-1797192000@iiwc.in",
+    "name": "Sapthak Presents – Hindustani Vocal Concert",
+    "startDate": "2026-12-13T17:30:00+05:30",
+    "endDate": "2026-12-13T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/sapthak-presents-hindustani-vocal-concert-5/",
+    "keywords": [
+      "Hindusthani Classical"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/13Dec-Music.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "@id": "3740-1797897600-1798761599@iiwc.in",
+    "name": "Gallery - Solo Show by Sri Raghavendra Hegde",
+    "startDate": "2026-12-22T05:30:00+05:30",
+    "endDate": "2027-01-01T05:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/gallery-solo-show-by-sri-raghavendra-hegde/",
+    "keywords": [
+      "Art Gallery"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Art Gallery, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3707-1797012000-1797019200@iiwc.in",
+    "name": "Carnatic Music and Felicitation Program",
+    "startDate": "2026-12-11T18:00:00+05:30",
+    "endDate": "2026-12-11T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/carnatic-music-and-felicitation-program/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "@id": "3716-1797156000-1797166800@iiwc.in",
+    "name": "“Vedanta Shravana” Aham Brahmaasmi foundation",
+    "startDate": "2026-12-13T10:00:00+05:30",
+    "endDate": "2026-12-13T13:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/vedanta-shravana-aham-brahmaasmi-foundation-4/",
+    "keywords": [
+      "Lecture"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "LiteraryEvent",
+    "@id": "3724-1797760800-1797771600@iiwc.in",
+    "name": "Ankita Pustaka - Book Release Program",
+    "startDate": "2026-12-20T10:00:00+05:30",
+    "endDate": "2026-12-20T13:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/ankita-pustaka-book-release-program-6/",
+    "keywords": [
+      "Book Release"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "DanceEvent",
+    "@id": "3695-1798653600-1798660800@iiwc.in",
+    "name": "Bharatanatyam Dance Recital",
+    "startDate": "2026-12-30T18:00:00+05:30",
+    "endDate": "2026-12-30T20:00:00+05:30",
+    "description": "Sri G. Vengaiah Setty & Smt. Kusumamba And Smt. Shantha Rao Memorial Program \nBharatanatyam Dance Recital \nBy : Kum. Svasthi Kumar",
+    "url": "https://iiwc.in/event/bharatanatyam-dance-recital-4/",
+    "keywords": [
+      "Bharata Natyam"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3732-1798308000-1798315200@iiwc.in",
+    "name": "Bollywood Songs – Music Program",
+    "startDate": "2026-12-26T18:00:00+05:30",
+    "endDate": "2026-12-26T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/bollywood-songs-music-program/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "LiteraryEvent",
+    "@id": "3699-1796320800-1796328000@iiwc.in",
+    "name": "Book Release Program",
+    "startDate": "2026-12-03T18:00:00+05:30",
+    "endDate": "2026-12-03T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/book-release-program-6/",
+    "keywords": [
+      "Book Release"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka, Indian Institute of World Culture, Basavanagudi, Bengaluru",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",

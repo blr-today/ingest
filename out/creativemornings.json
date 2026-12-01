@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "CreativeMornings: Two Creative Minds and a Heart_Jijo & Aniket Das",
+    "startDate": "2026-12-13T04:30:00Z",
+    "endDate": "2026-12-13T06:30:00Z",
+    "image": "https://creativemornings.com/images/rainbow-logo.png",
+    "offers": [
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "price": 0,
+        "priceCurrency": "USD",
+        "validFrom": "2026-12-01T03:30:00Z",
+        "url": "https://creativemornings.com/talks/jijo-aniket-das?utm_source=google_events"
+      }
+    ],
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Jijo Das",
+        "sameAs": [
+          "https://artofmyoptimus.com/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Aniket Das",
+        "sameAs": [
+          "https://in.linkedin.com/in/dasaniket"
+        ]
+      }
+    ],
+    "description": "Also known as @ArtofMyOptimus, Jijo is an internationally curated, award-winning photographer, illustrator and artist from Bangalore, India. He is also an avid drummer!\n\nHe is 28 and is India's first motorsport photographer with Down Syndrome. Winning the official World Down Syndrome Day Design Competition, the ‘My Perspective Judges Choice Award’ in photography from Nikon, and being inducted into 'IBW People' by India's biggest motorcycle festival - India Bike Week -- Jijo is truly a superhero with an extra chromosome! His story also features in the recently launched Extra-Ordinary Book 1 by the Australian writer &amp; photographer - Angela Rivas.\n\nBut that’s not all. Being a prolific illustrator and artist too, he finds his home in both traditional and digital media, and dreams of being a concept artist in studios like Disney-Pixar someday.\n\nFrom dreaming of racing the Dakar Rally someday to being one of the designers of the 2018 KTM 450 Rally, Aniket (also known as @DosmotoDesign) left no stone unturned for his niche vision since childhood. Design for racing, in all its forms became his core skill and his work showed up in the most demanding off-road races from the Baja 1000 to the Dakar Rally. He currently works with Ultraviolette Automotive on their F99 division, and has been the design lead of \"The Fastest Indian\" that broke multiple speed records.\n\nBeyond design for racing, he used innovative teaching methods to help his brother Jijo learn everything that he wanted to in design, to pursue his dream of being a concept artist &amp; illustrator.",
+    "location": {
+      "@type": "Place",
+      "name": "Samagata Foundation",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4th floor, Church Street Social building, Haridevpur, Shanthala Nagar, Ashok Nagar",
+        "addressLocality": "Bangalore",
+        "postalCode": "560001",
+        "addressRegion": "Karnataka",
+        "addressCountry": "India"
+      },
+      "sameAs": "https://samagata.org/",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9756453,
+        "longitude": 77.60267999999999
+      }
+    },
+    "url": "https://creativemornings.com/talks/jijo-aniket-das"
+  }
+]
