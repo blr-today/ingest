@@ -20,6 +20,7 @@ import requests
 import yaml
 from typesafe_sdk import Noul, TypeSafeError
 
+from src.common import gemma
 from src.common.jev import (
     MIN_CONFIDENCE,
     ask as ask_jev,
@@ -538,6 +539,12 @@ def judge(client, session, post):
     except TypeSafeError as e:
         log(f"jev failed for {post['shortcode']}: {e}")
         return None
+    if os.environ.get("INSTAGRAM_POSTERS") == "gemma" and not enough(nouls, picks, post):
+        try:
+            return posters(session, post) or {"nouls": nouls, "picks": picks, "images": 0}
+        except gemma.GemmaError as e:
+            log(f"gemma failed for {post['shortcode']}: {e}")
+            return None
     used = 0
     # Captions often say little, so read the post's images until one gives a date
     for url in post["photos"][:MAX_IMAGES]:
@@ -551,6 +558,14 @@ def judge(client, session, post):
         except TypeSafeError as e:
             log(f"jev image failed for {post['shortcode']}: {e}")
     return {"nouls": nouls, "picks": picks, "images": used}
+
+
+def posters(session, post):
+    images = [i for u in post["photos"][:MAX_IMAGES] if (i := image_asset(session, u))]
+    if not images:
+        return None
+    answer = gemma.read(session, state(post), images)
+    return gemma.as_answers(answer) | {"images": len(images), "model": gemma.MODEL}
 
 
 def answered(db):

@@ -398,3 +398,55 @@ def test_clef_questions_go_in_batches_of_64():
     questions = {f"q{i}": object() for i in range(95)}
     response = jev.answer(jev_client, {"x": 1}, questions)
     assert len(jev_client.calls) == 2 and len(response.nouls) == 95
+
+
+class FakeGemma(FakeImages):
+    def __init__(self, answer=None, status_code=200):
+        super().__init__()
+        self.answer, self.status_code, self.bodies = answer, status_code, []
+
+    def post(self, url, headers, json, timeout):
+        assert url == instagram.gemma.URL
+        self.bodies.append(json)
+        message = {"content": instagram.json.dumps(self.answer)}
+        return FakeResponse({"choices": [{"message": message}]}, self.status_code)
+
+
+POSTER = {
+    "event": True, "several": False, "elsewhere": False, "name": "Jazz Night",
+    "date": "2026-10-18", "start_time": "19:30", "end_time": "21:00",
+}
+
+
+def test_gemma_reads_all_posters_in_one_call(monkeypatch):
+    monkeypatch.setenv("INSTAGRAM_POSTERS", "gemma")
+    jev, session = FakeJev(UNDATED), FakeGemma(POSTER)
+    result = instagram.judge(jev, session, post())
+    assert len(jev.calls) == 1 and len(session.bodies) == 1
+    body = session.bodies[0]
+    assert body["model"] == "google/gemma-4-26b-a4b-it"
+    assert [p["type"] for p in body["messages"][0]["content"]] == ["text", "image_url", "image_url"]
+    assert result["images"] == 2
+    event = instagram.to_event(post(), json.loads(json.dumps(result)), NOW)
+    assert event["name"] == "Jazz Night"
+    assert event["startDate"] == "2026-10-18T19:30:00+05:30"
+    assert event["endDate"] == "2026-10-18T21:00:00+05:30"
+
+
+def test_gemma_is_skipped_when_the_caption_is_enough(monkeypatch):
+    monkeypatch.setenv("INSTAGRAM_POSTERS", "gemma")
+    session = FakeGemma(POSTER)
+    assert instagram.judge(FakeJev(DATED), session, post())["images"] == 0
+    assert session.bodies == []
+
+
+def test_gemma_failure_leaves_the_post_unanswered(monkeypatch):
+    monkeypatch.setenv("INSTAGRAM_POSTERS", "gemma")
+    assert instagram.judge(FakeJev(UNDATED), FakeGemma(POSTER, 402), post()) is None
+
+
+def test_gemma_answers_drop_bad_dates_and_times():
+    answer = POSTER | {"name": "  ", "date": "18 Oct", "start_time": "25:00", "end_time": None}
+    result = instagram.gemma.as_answers(answer)
+    assert result["picks"] == {}
+    assert result["nouls"] == {"event": 1.0, "several": 0.0, "elsewhere": 0.0, "has_end": 0.0}
