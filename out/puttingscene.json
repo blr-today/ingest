@@ -1,6 +1,40 @@
 [
   {
     "@type": "Event",
+    "name": "Dessert Soirée: Ecosystems of India",
+    "url": "https://puttingscene.com/events/Z289HL",
+    "description": "An evening of desserts by the graduating batch at Lavonne Academy, where the students step out of the classroom and into a live service kitchen.\n\nAn eight-course tasting across India's landscapes, where regional flavours meet modern pastry through layered textures, refined pairings and plated compositions designed for a true fine dining experience.",
+    "image": "https://cdn.puttingscene.com/base/image/mhOagtRyTVCRmW23jzFW-A.jpg",
+    "location": {
+      "name": "Lavonne Café",
+      "address": "Lavonne Café, Depot18, Jayamahal Main Rd, opposite Jayamahal Palace, Jayamahal, Bengaluru, Karnataka 560006, India",
+      "url": "https://maps.google.com/?cid=3306482657631281409",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9958791,
+        "longitude": 77.5954552
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Lavonne Hospitality Private Limited Organization"
+    },
+    "startDate": "2026-12-01T19:00:00+05:30",
+    "endDate": "2026-12-03T21:00:00+05:30",
+    "maximumAttendeeCapacity": 32,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Dessert Soirée: Ecosystems of India",
+        "price": "2940.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 31
+      }
+    ]
+  },
+  {
+    "@type": "Event",
     "name": "Bharatnatyam Recital",
     "url": "https://puttingscene.com/events/H44X55",
     "description": "🌺 **Grace in Every Step: An Evening of Bharatnatyam** 🌺\n\nSurrounded by the colours of the season, experience the timeless elegance of **Bharatnatyam** performed by **Sumukhashree Kalaa Kuteera** at the Cubbon Park Bandstand.\n\nThrough intricate rhythmic patterns, sculptural poses, and soulful expressions, this evening recital celebrates the deep-rooted beauty of Indian classical heritage in the heart of Bengaluru's green lung. Come unwind after a walk through the blooms and share in the joy of community and art!\n\nPresented by Heritage Beku in association with the Department of Horticulture, Government of Karnataka.\n\n🗓️ **Wednesday, 2 December 2026 | 4:00 – 5:00 PM**\n\n📍 **Cubbon Park Bandstand, Bengaluru**\n\nAll are welcome! 🌸❤️",
@@ -23,6 +57,65 @@
     "endDate": "2026-12-02T17:00:00+05:30",
     "maximumAttendeeCapacity": 50,
     "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "In Search of the Snow Leopard",
+    "url": "https://puttingscene.com/events/ATPYFS",
+    "description": "Wildlife researcher Munib Khanyari and artist Nirupa Rao discuss their new book, *The Lost Snow Leopard: A Himalayan Adventure*, in conversation with conservationist and scientist Charudutt (Charu) Mishra, who brings with him three decades of experience in the field, across High Asia.\n\nThe book commemorates the first ever estimation of snow leopards in Jammu & Kashmir led by Munib, Kulbhushansingh Suryawanshi and their colleagues from the Nature Conservation Foundation, in collaboration with the J&K Wildlife Department. The survey helped ‘find’ the region’s snow leopards; decades of regional conflict had made them exceptionally difficult to study, and effectively ‘lost’ to science. Playing on this allusion, *The Lost Snow Leopard* celebrates Munib’s landmark research, transforming it into an illustrated work of narrative fiction that can be shared with a wider audience of all age groups.\n\nMunib and Charu share fascinating, firsthand experience of tracking and conserving snow leopards in some of the world’s most challenging terrains, while Nirupa gives us a behind-the-scenes look into combining science and storytelling in the making of the book, and her artistic process.",
+    "image": "https://cdn.puttingscene.com/base/image/wlKcrxZiR6yvxY-4mYvxbw.jpg",
+    "location": {
+      "name": "Bangalore International Centre",
+      "address": "Bangalore International Centre, 7, 4th Main Rd, 2 Stage, Domlur, Bengaluru, Karnataka 560071, India",
+      "url": "https://maps.app.goo.gl/zoQXeWrppsEjyNA78",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.966694,
+        "longitude": 77.63542369999999
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "BIC (Bangalore International Centre) Organization"
+    },
+    "startDate": "2026-12-02T18:30:00+05:30",
+    "endDate": "2026-12-02T20:00:00+05:30",
+    "maximumAttendeeCapacity": 30,
+    "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "Intro to 3D Printing Workshop!",
+    "url": "https://puttingscene.com/events/3SDR7C",
+    "description": "Dive into the exciting world of 3D printing in this beginner-friendly workshop! Discover how 3D printers work, explore the software needed to design 3D models, and watch the magic of 3D printing in action.\n\n✨ What You’ll Do:\n\n- Learn the basics of 3D printing technology and how it works.\n- Explore the software tools used to create and prepare 3D models.\n- Watch a 3D printer in action as it brings designs to life.\n- Take home a sample print as a keepsake!\n\nNo prior experience is necessary. Whether you’re curious about 3D printing or looking to get started, this workshop is perfect for you!",
+    "image": "https://cdn.puttingscene.com/base/image/DDC2a4NhR2uLLcrBmHCV1Q.jpg",
+    "location": {
+      "name": "Paper Crane Lab",
+      "address": "Paper Crane Lab, 835 6th cross, 10th, main Water tank road, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://maps.app.goo.gl/Ewg6tjqKcEg8N1Vh8",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.975982,
+        "longitude": 77.6384154
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Paper Crane Lab Organization"
+    },
+    "startDate": "2026-12-02T19:00:00+05:30",
+    "endDate": "2026-12-02T21:00:00+05:30",
+    "maximumAttendeeCapacity": 10,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "General",
+        "price": "400.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 8
+      }
+    ]
   },
   {
     "@type": "Event",
@@ -60,9 +153,43 @@
   },
   {
     "@type": "Event",
+    "name": "Origami: Xmas Edition!",
+    "url": "https://puttingscene.com/events/U4A3HM",
+    "description": "Join us for a beginner-friendly origami workshop, featuring simple tessellation folds that turn into cute christmas trees!\n\nIn this two hour workshop, you’ll learn the basics of origami including folding, creasing, and explore an area of origami called tessellations.\n\nNo prior experience needed, all materials will be provided.",
+    "image": "https://cdn.puttingscene.com/base/image/zsw__EDOTW2a4gaA3hRaMw.jpg",
+    "location": {
+      "name": "Paper Crane Lab",
+      "address": "Paper Crane Lab, 835 6th cross, 10th, main Water tank road, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://maps.app.goo.gl/Ewg6tjqKcEg8N1Vh8",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.975982,
+        "longitude": 77.6384154
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Paper Crane Lab Organization"
+    },
+    "startDate": "2026-12-04T19:00:00+05:30",
+    "endDate": "2026-12-04T21:00:00+05:30",
+    "maximumAttendeeCapacity": 9,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "General",
+        "price": "400.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 9
+      }
+    ]
+  },
+  {
+    "@type": "Event",
     "name": "Live Urban Sketching Bootcamp - Workshop Series",
     "url": "https://puttingscene.com/events/UYRE39",
-    "description": "*Learn how to draw on location and maintain a sketchbook with this 4 part live drawing bootcamp! Each session will begin with an instructional segment, learning an aspect of life drawing and building skills, followed by a live location demo and a practice session for participants. Instructional session will be conducted at Atta Galatta, Indiranagar, followed by the demo and drawing session at a different location in the area each week.*\n\n*Each week we tackle something different -*\n\n*Session 1 : Drawing Nature and Organic shapes.*\n\n*Session 2 : Understanding Perspective and architecture.*\n\n*Session 3: Drawing people.*\n\n*Session 4: Capturing Light and Colour.*\n\n*Dates : Saturdays, 9AM-12PM (3hrs) on 14th Nov, 21st Nov, 28th Nov & 5th December.*\n\nJoin us for the entire bootcamp or for a single session!",
+    "description": "*Learn how to draw on location and maintain a sketchbook with this 4 part live drawing bootcamp! Each session will begin with an instructional segment, learning an aspect of life drawing and building skills, followed by a live location demo and a practice session for participants. Instructional session will be conducted at Atta Galatta, Indiranagar, followed by the demo and drawing session at a different location in the area each week.*\n\n*Each week we tackle something different -*\n\n*Session 1 : Drawing Nature and Organic shapes.*\n\n*Session 2 : Understanding Perspective and architecture.*\n\n*Session 3: Drawing people.*\n\n*Session 4: Capturing Light and Colour.*\n\n*Dates : Saturdays, 9AM-12PM (3hrs) on 21st Nov, 28th Nov, 5th December and 26th December.*\n\nJoin us for the entire bootcamp or for a single session!",
     "image": "https://cdn.puttingscene.com/base/image/TPzO8kfoSHCc2Z467_LH6A.jpg",
     "location": {
       "name": "Atta Galatta",
@@ -91,6 +218,31 @@
         "remainingAttendeeCapacity": 10
       }
     ]
+  },
+  {
+    "@type": "Event",
+    "name": "Art is Life 2026 - MAP's Annual Art Festival",
+    "url": "https://puttingscene.com/events/XOG19M",
+    "description": "**Image Beyond the Frame**\n\nImages shape how we understand history, identity, culture and the everyday life. From archives and family albums to museums, mobile phones and digital worlds, they shape how we see, remember and imagine. Art is Life 2026: *Image Beyond the Frame* invites you to explore these encounters to look at the image as memory, object, performance, and everything in between and beyond.",
+    "image": "https://cdn.puttingscene.com/base/image/snE5uK9sSPaoj1dNAXltbQ.jpg",
+    "location": {
+      "name": "Museum of Art & Photography (MAP)",
+      "address": "XHFW+RP8 Museum of Art & Photography (MAP), 22, Kasturba Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+      "url": "https://maps.google.com/?cid=9228804832244306612",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9746026,
+        "longitude": 77.5967537
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Museum of Art and Photography Organization"
+    },
+    "startDate": "2026-12-05T10:00:00+05:30",
+    "endDate": "2026-12-05T19:00:00+05:30",
+    "maximumAttendeeCapacity": 5000,
+    "isAccessibleForFree": true
   },
   {
     "@type": "Event",
@@ -123,6 +275,470 @@
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock",
         "remainingAttendeeCapacity": 10
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Pint of View Lecture Over Drinks: India’s GDP is Up. But is India Doing Better?",
+    "url": "https://puttingscene.com/events/UZSUNU",
+    "description": "**About the event**\n\nWelcome to Pint of View – Bangalore's first-ever community where classroom-styled lectures meet drinks in pubs and bars.\n\nIndia is one of the world's largest and fastest-growing economies. Yet, behind its impressive GDP numbers lie persistent inequalities, insecure jobs, stagnant wages, poor public services and widening gaps between regions. While household incomes have risen, much of this growth has come from more family members entering the workforce rather than earning better wages.\n\nSo, how well is India really doing? This lecture looks beyond GDP to examine what economic growth fails to capture: the quality of jobs, access to healthcare and education, inequality of opportunity, public infrastructure and the everyday conditions that shape people's lives.\n\nDrawing on two decades of research into India's economy, its vast informal sector, industrial clusters and economic policies, the lecture asks a bigger question: what should economic progress actually look like, and can India build an economy that delivers a dignified, good life for its people?\n\n**About the Speaker**\n\nDr. Amit Basole is Professor of Economics, *Azim Premji University* and from 2018 to 2023 he was the lead author of the *State of Working India* report.\n\nAmit has taught at *Bucknell University* and the *University of Massachusetts, Boston*.\n\nHe has a PhD in Economics from the *University of Massachusetts*, *Amherst* as well as a PhD in Neuroscience from *Duke University*.\n\nPrior to that, he attended the University of Mumbai for a bachelor’s in Microbiology and the *Tata Institute of Fundamental Research (TIFR), Mumbai* for a master’s in Molecular Biology.\n\nAmit’s interest areas are labour, employment and structural change with a special interest in artisanal economies. He has served on several government committees for economic statistics and is a member of the Economic Affairs Council of the *Confederation of Indian Industry (CII)*.\n\n**Event Details**\n\n- Saturday, 5 December\n- 2 pm to 4 pm\n- Watson's, 100 ft road, Indiranagar, Bengaluru\n\n**What your ticket includes**\n\n- Rs. 200 fully redeemable voucher on the menu\n\nSeating will be on first-come, first-served basis.\n\n**What to Expect:**\n\n- A 60-minute lecture\n- 30–45 minutes of interactive Q&A\n- Social mixer and personal Q&As with the lecturer\n\n**About SAHI**\n\nWe're delighted to have SAHI on board as our partner for this session on India's economy and markets.\n\nSAHI is a new-age, technology-first stockbroker building the next generation of trading and investing experiences in India. Featured on the Forbes Asia 100 to Watch 2026 list, SAHI is reimagining how individuals engage with financial markets through cutting-edge technology, powerful tools and accessible financial education.\n\nBeyond technology, SAHI believes that financial literacy begins with curiosity, open conversations and the exchange of ideas. The team actively champions initiatives across campuses and communities that encourage individuals to ask questions, challenge conventional thinking and develop a deeper understanding of finance, economics and markets.\n\nWe thank SAHI for supporting this session and helping create spaces for meaningful conversations around India's evolving financial landscape.",
+    "image": "https://cdn.puttingscene.com/base/image/SHQJaM8JRcOlEuQOtVBr-A.jpg",
+    "location": {
+      "name": "Watson's Indiranagar",
+      "address": "2nd Floor, Watson's Indiranagar, 777/I, 100 Feet Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India",
+      "url": "https://maps.google.com/?cid=1817612592418885986",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.967276,
+        "longitude": 77.6412768
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pint Of View Organization"
+    },
+    "startDate": "2026-12-05T14:00:00+05:30",
+    "endDate": "2026-12-05T16:00:00+05:30",
+    "maximumAttendeeCapacity": 20,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "General",
+        "price": "999.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 20
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "A footnote relay",
+    "url": "https://puttingscene.com/events/GQQ1QC",
+    "description": "What might it mean to live as an audience to the archive, to one another, and to the worlds we continually inhabit and remake?\n\nMoving through the Archives at NCBS , histories of knowledge-making and the exhibition, the talk follows a relay of documents, organisms, gestures and lives. It moves between laboratory surrounds deliberately composed to sustain life and improvised surrounds through which life continues to find room. Along the way appear technicians, field workers, annotations and speculative practitioners whose labours metabolise and remake the archive. These crowded arrangements bring together competing refusals and unequal affinities. Taking the scrub as a cue for looking sideways, the talk attends to what gathers around an artefact.",
+    "image": "https://cdn.puttingscene.com/base/image/01dm5pAbSM6iC5KKcjf68g.jpg",
+    "location": {
+      "name": "National Centre for Biological Sciences (NCBS)",
+      "address": "National Centre for Biological Sciences (NCBS), Bellary Rd, Rajiv Gandhi Nagar, Kodigehalli, Bengaluru, Karnataka 560065, India",
+      "url": "https://maps.google.com/?cid=7355375064512857773",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.0714323,
+        "longitude": 77.58021029999999
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Archives at NCBS Organization"
+    },
+    "startDate": "2026-12-05T15:00:00+05:30",
+    "endDate": "2026-12-05T16:00:00+05:30",
+    "maximumAttendeeCapacity": 75,
+    "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "Room to Grow : Sound Healing",
+    "url": "https://puttingscene.com/events/FMPLSV",
+    "description": "Let go of what no longer serves you. Manifest what you wish to welcome. Make space for growth🌱\n\nJoin us at Studio Oura for a deeply restorative sound healing experience, paired with an intentional seed paper ritual.\n\nThrough the soothing vibrations of sound, find a moment of stillness to reflect on what you’re ready to release and what you wish to manifest in your life.\n\nPut your thoughts and intentions onto seed paper, plant it, and nurture it as it grows into a living reminder of what you’ve chosen to let go of and what you’re making space for.\n\nA beautiful reminder that growth is as much about releasing the old as it is about welcoming the new🤍",
+    "image": "https://cdn.puttingscene.com/base/image/CYfy4kkqSCeb8ECsJ4q8Gw.jpg",
+    "location": {
+      "name": "Studio Oura",
+      "address": "Studio Oura, 1st Floor, 169, 9th Cross Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Studio%20Oura&query_place_id=ChIJdzkMw44XrjsRsgjFPRRntyg",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.980413,
+        "longitude": 77.6391675
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Studio Oura"
+    },
+    "startDate": "2026-12-05T17:00:00+05:30",
+    "endDate": "2026-12-05T18:30:00+05:30",
+    "maximumAttendeeCapacity": 12,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "General",
+        "price": "1783.95",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 12
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "PEAK: The Workout Launch + DJ Afterparty",
+    "url": "https://puttingscene.com/events/7LVG9U",
+    "description": "**PEAK -**\n\n**50 minutes. Multiple stations. One circuit- Rotate between stations and keep the energy going!!**\n\n**A little fun. A little challenge. A fun community & A new experience!**",
+    "image": "https://cdn.puttingscene.com/base/image/KyynO6GuQ6mCfi60ZHkqoA.jpg",
+    "location": {
+      "name": "Game Theory HSR Layout",
+      "address": "Game Theory HSR Layout, Bangalore",
+      "url": "https://share.google/fooNirJrE7p8hmigI"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Move Social Organization"
+    },
+    "startDate": "2026-12-06T10:00:00+05:30",
+    "endDate": "2026-12-06T12:00:00+05:30",
+    "maximumAttendeeCapacity": 20,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Early Bird Tickets at 499/-",
+        "price": "499.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 20
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Art is Life 2026 - MAP's Annual Art Festival",
+    "url": "https://puttingscene.com/events/XOG19M",
+    "description": "**Image Beyond the Frame**\n\nImages shape how we understand history, identity, culture and the everyday life. From archives and family albums to museums, mobile phones and digital worlds, they shape how we see, remember and imagine. Art is Life 2026: *Image Beyond the Frame* invites you to explore these encounters to look at the image as memory, object, performance, and everything in between and beyond.",
+    "image": "https://cdn.puttingscene.com/base/image/snE5uK9sSPaoj1dNAXltbQ.jpg",
+    "location": {
+      "name": "Museum of Art & Photography (MAP)",
+      "address": "XHFW+RP8 Museum of Art & Photography (MAP), 22, Kasturba Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+      "url": "https://maps.google.com/?cid=9228804832244306612",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9746026,
+        "longitude": 77.5967537
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Museum of Art and Photography Organization"
+    },
+    "startDate": "2026-12-06T10:00:00+05:30",
+    "endDate": "2026-12-06T19:00:00+05:30",
+    "maximumAttendeeCapacity": 5000,
+    "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "PEAK: The Workout Launch + DJ Afterparty",
+    "url": "https://puttingscene.com/events/7LVG9U",
+    "description": "**PEAK -**\n\n**50 minutes. Multiple stations. One circuit- Rotate between stations and keep the energy going!!**\n\n**A little fun. A little challenge. A fun community & A new experience!**",
+    "image": "https://cdn.puttingscene.com/base/image/KyynO6GuQ6mCfi60ZHkqoA.jpg",
+    "location": {
+      "name": "Game Theory HSR Layout",
+      "address": "Game Theory HSR Layout, Bangalore",
+      "url": "https://share.google/fooNirJrE7p8hmigI"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Move Social Organization"
+    },
+    "startDate": "2026-12-06T11:15:00+05:30",
+    "endDate": "2026-12-06T13:00:00+05:30",
+    "maximumAttendeeCapacity": 20,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Early Bird Tickets at 499/-",
+        "price": "499.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 20
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Crochet 101",
+    "url": "https://puttingscene.com/events/JDRU29",
+    "description": "Never picked up a crochet hook before? No problem :)\n\nThis hands-on workshop breaks crochet down into the basics. Here’s what you’ll learn:\n\n- How to choose the right yarn and hook\n- Essential crochet stitches\n- Crochet terminology\n- How to read a crochet pattern\n\nYou’ll also try your hand at simple projects like a worry worm, star, or flower. If you’ve got some crochet experience already, you can use the session to brush up on your skills or take on a granny square.\n\nCome learn the building blocks of crochet so you can pick up a hook and keep making things at home!\n\nAll materials will be provided. Feel free to bring your own hooks or yarn!",
+    "image": "https://cdn.puttingscene.com/base/image/TzHl37aWStyRD92Hsgcdpw.jpg",
+    "location": {
+      "name": "Paper Crane Lab",
+      "address": "Paper Crane Lab, 835 6th cross, 10th, main Water tank road, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://maps.app.goo.gl/Ewg6tjqKcEg8N1Vh8",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.975982,
+        "longitude": 77.6384154
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Paper Crane Lab Organization"
+    },
+    "startDate": "2026-12-06T11:30:00+05:30",
+    "endDate": "2026-12-06T14:00:00+05:30",
+    "maximumAttendeeCapacity": 4,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "General",
+        "price": "600.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 4
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "December Sunday Brunch at Grover Vineyard",
+    "url": "https://puttingscene.com/events/LWSYJP",
+    "description": "Escape the city for an afternoon at Grover Vineyards with Trippy Goat's Sunday Vineyard Brunch.\n\nSurrounded by rolling vineyards, enjoy a relaxed Sunday featuring a specially curated brunch, live barbecue, live music, and an easy-going atmosphere designed for long conversations and great company.\n\n**Your experience includes:**\n\n- Curated brunch buffet\n- Live barbecue\n- Live music\n- Inclusions: 6 starters, 2 Pizzas, 4 Buffet Main Course with accompaniments and 3 Desserts\n\nWhether you're planning a weekend outing with friends, a family brunch, or a leisurely date, this is your invitation to spend Sunday the way it should be.",
+    "image": "https://cdn.puttingscene.com/base/image/JDp9WNZOSpKzpaVHifYkCA.jpg",
+    "location": {
+      "name": "Grover Zampa Vineyards",
+      "address": "Grover Zampa Vineyards, Doddaballapur Rd, Raghunathapur, Bengaluru, Bashettihalli, Karnataka 562163, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Grover%20Zampa%20Vineyards&query_place_id=ChIJl7-DNcNvBREReuruZd7HhXs",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.286726,
+        "longitude": 77.5824616
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Trippy Goat Cafe Organization"
+    },
+    "startDate": "2026-12-06T12:30:00+05:30",
+    "endDate": "2026-12-06T15:30:00+05:30",
+    "maximumAttendeeCapacity": 60,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Vineyard Special",
+        "price": "1724.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 60
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Build your Superhero",
+    "url": "https://puttingscene.com/events/NWTH3U",
+    "description": "**Superheroes, assemble!**\n\nGather at Paper Crane Lab to build your own LEGO® brick superhero, one that can fly the skies and stop the forces of evil.\n\nDesign iconic LEGO® scenes from your favorite universes like Thor, Iron Man, Star Wars, and more, or invent a superhero of your own. Design the city you'll protect, build robotic transport, and invent gadgets to get you out of sticky situations. Once your creations are ready, participate in superhero-themed challenges before time runs out.",
+    "image": "https://cdn.puttingscene.com/base/image/4OVPefOiRz-t8oICWo5SNw.jpg",
+    "location": {
+      "name": "Paper Crane Lab",
+      "address": "Paper Crane Lab, 835 6th cross, 10th, main Water tank road, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://maps.app.goo.gl/Ewg6tjqKcEg8N1Vh8",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.975982,
+        "longitude": 77.6384154
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Paper Crane Lab Organization"
+    },
+    "startDate": "2026-12-06T15:00:00+05:30",
+    "endDate": "2026-12-06T17:00:00+05:30",
+    "maximumAttendeeCapacity": 20,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "General",
+        "price": "1500.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 20
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Remaking the Indian Citizen",
+    "url": "https://puttingscene.com/events/OCPWIA",
+    "description": "​The democratic boundaries of citizenship are undergoing a profound shift in ways that fundamentally upend the constitutional promise of equal citizenship. From voting to welfare delivery, this lecture will examine the underlying dynamics through which citizenship in India and the underlying dynamics that shape how citizens engage the state are shifting. It will make the case that routine bureaucratic processes are being weaponised to create a new hierarchy of citizenship and reshape what it means to be an Indian citizen.\n\nEvery year, DAKSH marks Constitution Day with its Annual Constitution Day Lecture, to talk about the Indian Constitution, the rule of law, and the rights and responsibilities of citizens and the State.\n\nThis year, DAKSH will host its 15th Annual Constitution Day Lecture on 6 December 2026, at 6:30 PM, at the Bangalore International Centre.\n\nThe lecture will be delivered by Yamini Aiyar, a public policy scholar, on \"Remaking the Indian Citizen\".",
+    "image": "https://cdn.puttingscene.com/base/image/4ThhbUeVTx2f9S5HjVq5uw.jpg",
+    "location": {
+      "name": "Bangalore International Centre",
+      "address": "Bangalore International Centre, 7, 4th Main Rd, 2 Stage, Domlur, Bengaluru, Karnataka 560071, India",
+      "url": "https://maps.google.com/?cid=7636058665186389813",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.966694,
+        "longitude": 77.63542369999999
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Harshita Kesarwani"
+    },
+    "startDate": "2026-12-06T18:30:00+05:30",
+    "endDate": "2026-12-06T20:00:00+05:30",
+    "maximumAttendeeCapacity": 140,
+    "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "Ruhbaru brings The Orchestral Qawwali Project to Bangalore",
+    "url": "https://puttingscene.com/events/LQR7KB",
+    "description": "**After its much-talked-about performances across the UK, The Orchestral Qawwali Project (OQP) is coming to India for the first time this December, with a four-city tour across Delhi, Bengaluru, Hyderabad and Mumbai.**\n\nPresented as the debut chapter of **Ruhbaru**, a new cultural IP created to bring distinctive artists, music and live experiences to audiences in India, OQP will bring internationally acclaimed composer **Rushil Ranjan** and vocalist **Abi Sampa** to the country for the first time, bringing together the spiritual intensity of qawwali with the scale and architecture of an orchestra.\n\nThe project explores the meeting point of **Qawwali, Western classical, South Asian and Indian classical traditions**, alongside classical dance and immersive live performance. Having previously performed at internationally recognised venues including the **Royal Albert Hall, Roundhouse, Barbican and Symphony Hall Birmingham**, OQP now brings its distinctive orchestral interpretation of qawwali home to India.",
+    "image": "https://cdn.puttingscene.com/base/image/U5xnqRNwRB2V836Bg_I-qQ.jpg",
+    "location": {
+      "name": "TERRAFORM ARENA",
+      "address": "Survey No - 147/15, TERRAFORM ARENA, Taluk, near Embassy Riding School, Jala Hobali, Yelahanka, Tharahunise, Bengaluru, Karnataka 562157, India",
+      "url": "https://maps.google.com/?cid=18038108025863825109",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.1741517,
+        "longitude": 77.59613949999999
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "ECRU PR Organization"
+    },
+    "startDate": "2026-12-06T19:00:00+05:30",
+    "endDate": "2026-12-06T22:00:00+05:30",
+    "maximumAttendeeCapacity": 50,
+    "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "December Sunday Brunch at Grover Vineyard",
+    "url": "https://puttingscene.com/events/LWSYJP",
+    "description": "Escape the city for an afternoon at Grover Vineyards with Trippy Goat's Sunday Vineyard Brunch.\n\nSurrounded by rolling vineyards, enjoy a relaxed Sunday featuring a specially curated brunch, live barbecue, live music, and an easy-going atmosphere designed for long conversations and great company.\n\n**Your experience includes:**\n\n- Curated brunch buffet\n- Live barbecue\n- Live music\n- Inclusions: 6 starters, 2 Pizzas, 4 Buffet Main Course with accompaniments and 3 Desserts\n\nWhether you're planning a weekend outing with friends, a family brunch, or a leisurely date, this is your invitation to spend Sunday the way it should be.",
+    "image": "https://cdn.puttingscene.com/base/image/JDp9WNZOSpKzpaVHifYkCA.jpg",
+    "location": {
+      "name": "Grover Zampa Vineyards",
+      "address": "Grover Zampa Vineyards, Doddaballapur Rd, Raghunathapur, Bengaluru, Bashettihalli, Karnataka 562163, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Grover%20Zampa%20Vineyards&query_place_id=ChIJl7-DNcNvBREReuruZd7HhXs",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.286726,
+        "longitude": 77.5824616
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Trippy Goat Cafe Organization"
+    },
+    "startDate": "2026-12-13T12:30:00+05:30",
+    "endDate": "2026-12-13T15:30:00+05:30",
+    "maximumAttendeeCapacity": 60,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Vineyard Special",
+        "price": "1724.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 60
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "December Sunday Brunch at Grover Vineyard",
+    "url": "https://puttingscene.com/events/LWSYJP",
+    "description": "Escape the city for an afternoon at Grover Vineyards with Trippy Goat's Sunday Vineyard Brunch.\n\nSurrounded by rolling vineyards, enjoy a relaxed Sunday featuring a specially curated brunch, live barbecue, live music, and an easy-going atmosphere designed for long conversations and great company.\n\n**Your experience includes:**\n\n- Curated brunch buffet\n- Live barbecue\n- Live music\n- Inclusions: 6 starters, 2 Pizzas, 4 Buffet Main Course with accompaniments and 3 Desserts\n\nWhether you're planning a weekend outing with friends, a family brunch, or a leisurely date, this is your invitation to spend Sunday the way it should be.",
+    "image": "https://cdn.puttingscene.com/base/image/JDp9WNZOSpKzpaVHifYkCA.jpg",
+    "location": {
+      "name": "Grover Zampa Vineyards",
+      "address": "Grover Zampa Vineyards, Doddaballapur Rd, Raghunathapur, Bengaluru, Bashettihalli, Karnataka 562163, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Grover%20Zampa%20Vineyards&query_place_id=ChIJl7-DNcNvBREReuruZd7HhXs",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.286726,
+        "longitude": 77.5824616
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Trippy Goat Cafe Organization"
+    },
+    "startDate": "2026-12-20T12:30:00+05:30",
+    "endDate": "2026-12-20T15:30:00+05:30",
+    "maximumAttendeeCapacity": 60,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Vineyard Special",
+        "price": "1724.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 60
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Live Urban Sketching Bootcamp - Workshop Series",
+    "url": "https://puttingscene.com/events/UYRE39",
+    "description": "*Learn how to draw on location and maintain a sketchbook with this 4 part live drawing bootcamp! Each session will begin with an instructional segment, learning an aspect of life drawing and building skills, followed by a live location demo and a practice session for participants. Instructional session will be conducted at Atta Galatta, Indiranagar, followed by the demo and drawing session at a different location in the area each week.*\n\n*Each week we tackle something different -*\n\n*Session 1 : Drawing Nature and Organic shapes.*\n\n*Session 2 : Understanding Perspective and architecture.*\n\n*Session 3: Drawing people.*\n\n*Session 4: Capturing Light and Colour.*\n\n*Dates : Saturdays, 9AM-12PM (3hrs) on 21st Nov, 28th Nov, 5th December and 26th December.*\n\nJoin us for the entire bootcamp or for a single session!",
+    "image": "https://cdn.puttingscene.com/base/image/TPzO8kfoSHCc2Z467_LH6A.jpg",
+    "location": {
+      "name": "Atta Galatta",
+      "address": "Atta Galatta, 178, 5th Main Rd, Binnamangala, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://maps.app.goo.gl/LoZruPAHJSS69oit8",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.980109,
+        "longitude": 77.6393497
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Jojo Rambles Organization"
+    },
+    "startDate": "2026-12-26T09:00:00+05:30",
+    "endDate": "2026-12-26T12:00:00+05:30",
+    "maximumAttendeeCapacity": 15,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Single Session Ticket",
+        "price": "1500.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 15
+      }
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "December Sunday Brunch at Grover Vineyard",
+    "url": "https://puttingscene.com/events/LWSYJP",
+    "description": "Escape the city for an afternoon at Grover Vineyards with Trippy Goat's Sunday Vineyard Brunch.\n\nSurrounded by rolling vineyards, enjoy a relaxed Sunday featuring a specially curated brunch, live barbecue, live music, and an easy-going atmosphere designed for long conversations and great company.\n\n**Your experience includes:**\n\n- Curated brunch buffet\n- Live barbecue\n- Live music\n- Inclusions: 6 starters, 2 Pizzas, 4 Buffet Main Course with accompaniments and 3 Desserts\n\nWhether you're planning a weekend outing with friends, a family brunch, or a leisurely date, this is your invitation to spend Sunday the way it should be.",
+    "image": "https://cdn.puttingscene.com/base/image/JDp9WNZOSpKzpaVHifYkCA.jpg",
+    "location": {
+      "name": "Grover Zampa Vineyards",
+      "address": "Grover Zampa Vineyards, Doddaballapur Rd, Raghunathapur, Bengaluru, Bashettihalli, Karnataka 562163, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Grover%20Zampa%20Vineyards&query_place_id=ChIJl7-DNcNvBREReuruZd7HhXs",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.286726,
+        "longitude": 77.5824616
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Trippy Goat Cafe Organization"
+    },
+    "startDate": "2026-12-27T12:30:00+05:30",
+    "endDate": "2026-12-27T15:30:00+05:30",
+    "maximumAttendeeCapacity": 60,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Vineyard Special",
+        "price": "1724.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 60
       }
     ]
   }
