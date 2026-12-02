@@ -866,45 +866,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Famagusta",
-    "image": "https://cdn-az.allevents.in/events6/banners/b2b5bd60-ea0f-11f1-a9c1-936d785209d3-rimg-w1200-h600-dc080808-gmir.jpg?v=1795748856",
-    "startDate": "2026-12-20T15:30:00+05:30",
-    "endDate": "2026-12-20T16:45:00+05:30",
-    "url": "https://allevents.in/bangalore/famagusta/3900030977183328",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Jagriti Theatre: Whitefield, Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ramagondanahalli, Varthur Road, Bengaluru, Karnataka 560066, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9576",
-        "longitude": "77.7408"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "An Artists' Amateur Guild Production, Famagusta is a play about the lines that we see all around but pay no attention to. It is the story of the lines that separate us and the lines that bind us. It is the story of two army men from across borders, and of borders formed overnight. Of their union and",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-05",
-        "availabilityEnds": "2026-12-20T16:45:00+05:30",
-        "validFrom": "2026-11-05",
-        "url": "https://allevents.in/bangalore/famagusta/3900030977183328"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "Bollywood Night Live with Arunita Kanjilal &amp; Nihal",
     "image": "https://cdn-az.allevents.in/events10/banners/ca86f200-d9b7-11f1-8ed8-ab03d89c84bc-rimg-w1200-h600-dc080808-gmir.jpg?v=1793951882",
@@ -1381,6 +1342,84 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Aadat Si Ho Gayi Thi",
+    "image": "https://cdn-az.allevents.in/events9/banners/abae19e0-e780-11f1-b308-e755fe884311-rimg-w1200-h600-dc080808-gmir.jpg?v=1795467524",
+    "startDate": "2026-12-18T15:30:00+05:30",
+    "endDate": "2026-12-18T17:30:00+05:30",
+    "url": "https://allevents.in/bangalore/aadat-si-ho-gayi-thi/3900031059016755",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Alliance Francaise: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "108, Thimmaiah Road, Vasanth Nagar, Opp.U.N.I. Building, Bengaluru, Karnataka 560052, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9914",
+        "longitude": "77.5969"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Aadat Si Ho Gayi Thi, is a psychlogical thriller in two acts. Every office has someone you've stopped seeing. Aman sits by the window column, arrives before everyone and leaves after everyone, and has spent four years becoming part of the furniture. He quotes Ghalib and Jaun Elia under his breath. N",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-16",
+        "availabilityEnds": "2026-12-18T17:30:00+05:30",
+        "validFrom": "2026-11-16",
+        "url": "https://allevents.in/bangalore/aadat-si-ho-gayi-thi/3900031059016755"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Kana Kona - A MalayalamPanel Charcha Show",
+    "image": "https://cdn-az.allevents.in/events3/banners/a26815b0-e83f-11f1-8094-e77f3f8c6b64-rimg-w1200-h600-dc582898-gmir.jpg?v=1795549549",
+    "startDate": "2026-12-11T20:00:00+05:30",
+    "endDate": "2026-12-11T21:30:00+05:30",
+    "url": "https://allevents.in/bangalore/kana-kona-a-malayalampanel-charcha-show/3900031065170457",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "The Laugh Junction: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No.17, 2nd floor, 9th main, 17th cross Road, Sector 7, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9122",
+        "longitude": "77.6357"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Book online tickets for Kana Kona - A MalayalamPanel Charcha Show in Kochi on BookMyShow which is a comedy-shows event",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-17",
+        "availabilityEnds": "2026-12-11T21:30:00+05:30",
+        "validFrom": "2026-11-17",
+        "url": "https://allevents.in/bangalore/kana-kona-a-malayalampanel-charcha-show/3900031065170457"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Gokarna New Year Eve Camping",
     "image": "https://cdn-az.allevents.in/events8/banners/84a219c0-e8fa-11f1-b658-c50265814e4f-rimg-w1200-h600-dc084858-gmir.jpg?v=1795629809",
     "startDate": "2026-12-30T19:00:00+05:30",
@@ -1531,45 +1570,6 @@
         "availabilityEnds": "2026-12-06T00:00:00+05:30",
         "validFrom": "2026-11-19",
         "url": "https://allevents.in/bangalore/blockbuster-holly-bolly-night-ft-dj-harsh-bhutani/3900031078952418"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Kids Winter Baking Camp",
-    "image": "https://cdn-az.allevents.in/events7/banners/15b8b1c0-e9c9-11f1-a886-57f4b1b0504a-rimg-w1200-h600-dcf8e8e8-gmir.jpg?v=1795718528",
-    "startDate": "2026-12-21T10:00:00+05:30",
-    "endDate": "2026-12-21T14:00:00+05:30",
-    "url": "https://allevents.in/bangalore/kids-winter-baking-camp/3900031078959956",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Doughpamine Lab: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "97, 3rd Class, AECS Layout - A Block, Brookefield, Bengaluru, Karnataka 560043, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9648",
-        "longitude": "77.7117"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Three days of baking, cooking and discovering the magic of the kitchen.This winter, give your child the chance to step into the kitchen, get hands on and discover what they can create.From Smores cookies and Hot Chocolate Bombs to a festive Christmas cake, fresh handmade pasta and lasagne, every day",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-19",
-        "availabilityEnds": "2026-12-21T14:00:00+05:30",
-        "validFrom": "2026-11-19",
-        "url": "https://allevents.in/bangalore/kids-winter-baking-camp/3900031078959956"
       }
     ]
   },
@@ -1966,6 +1966,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Pottery workshop",
+    "image": "https://cdn-az.allevents.in/events10/banners/9b81d510-ed80-11f1-97fc-47765fe4c15b-rimg-w1200-h600-dcd8b898-gmir.jpg?v=1796127204",
+    "startDate": "2026-12-05T15:00:00+05:30",
+    "endDate": "2026-12-05T16:30:00+05:30",
+    "url": "https://allevents.in/bangalore/pottery-workshop/3900031116288402",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Costa Coffee, AECS Layout: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ITPL Main Road, B Block, Phase 2, Brookefield, Bengaluru, Karnataka 560037, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9647",
+        "longitude": "77.7159"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "SERENOVA - HAND-BUILDING POTTERY WORKSHOPGet creative and experience the joy of hand-building pottery at Serenova! Join us for a fun and relaxing pottery workshop where you can create your very own ceramic piece from scratch.Whether you wish to make a personalised jewellery tray, a ceramic plate, a",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-24",
+        "availabilityEnds": "2026-12-05T16:30:00+05:30",
+        "validFrom": "2026-11-24",
+        "url": "https://allevents.in/bangalore/pottery-workshop/3900031116288402"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Harry Styles Live Experience ft. The Decembers",
     "image": "https://cdn-az.allevents.in/events1/banners/90fcd040-e7f4-11f1-8094-e77f3f8c6b64-rimg-w1200-h600-dcf8c858-gmir.jpg?v=1795517301",
     "startDate": "2026-12-26T21:00:00+05:30",
@@ -1999,6 +2038,45 @@
         "availabilityEnds": "2026-12-26T23:00:00+05:30",
         "validFrom": "2026-11-24",
         "url": "https://allevents.in/bangalore/harry-styles-live-experience-ft-the-decembers/3900031116299322"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "ZERO HOUR NYE SEASON 2",
+    "image": "https://cdn-az.allevents.in/events2/banners/91cc2820-e8fa-11f1-b658-c50265814e4f-rimg-w1200-h600-dc080808-gmir.jpg?v=1795629831",
+    "startDate": "2026-12-31T17:01:00+05:30",
+    "endDate": "2027-01-01T01:21:00+05:30",
+    "url": "https://allevents.in/bangalore/zero-hour-nye-season-2/3900031131536251",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "UrbanHop Mobility Parking: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Thubarahalli, Whitefield, Bengaluru, Karnataka 560066, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9476",
+        "longitude": "77.7183"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "VARAHI EVENTS NYE EVE PARTY 2027(Open Air  Under The Stars) Celebrate the final night of the year with Varahi Events at an unforgettable open-air New Year      Eve Party filled with music, performances, food, drinks, and high-energy celebrations.Date: 31st December 2026Time: 5:00 PM onwardsVenue: Th",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-25",
+        "availabilityEnds": "2027-01-01T01:21:00+05:30",
+        "validFrom": "2026-11-25",
+        "url": "https://allevents.in/bangalore/zero-hour-nye-season-2/3900031131536251"
       }
     ]
   },
@@ -2323,6 +2401,318 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "India Art Festival",
+    "image": "https://cdn-az.allevents.in/events5/banners/f1b799d0-ea54-11f1-a9c1-936d785209d3-rimg-w1200-h600-dcf8e8f8-gmir.jpg?v=1795778597",
+    "startDate": "2026-12-11T11:00:00+05:30",
+    "endDate": "2026-12-11T20:00:00+05:30",
+    "url": "https://allevents.in/bangalore/india-art-festival/3900031150651518",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Palace Grounds, Gate No.5: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bellary Road, Jayamahal, Bengaluru, Karnataka 560080, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0078",
+        "longitude": "77.5853"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "The India Art Festival is a vibrant celebration of art and creativity, showcasing the paintings and sculptural work of 300 artists in diverse artistic styles across 100 booths. The art festival promises to be a feast for the senses with 3000 paintings and sculptures on display.Here are some key deta",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-27",
+        "availabilityEnds": "2026-12-11T20:00:00+05:30",
+        "validFrom": "2026-11-27",
+        "url": "https://allevents.in/bangalore/india-art-festival/3900031150651518"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": "Saturday Sufi Qawwali Night Ft. MEHFIL E NAYAB",
+    "image": "https://cdn-az.allevents.in/events7/banners/f7f18a10-ea93-11f1-8898-3b7c8bfcfa28-rimg-w1200-h600-dc381818-gmir.jpg?v=1795805666",
+    "startDate": "2026-12-05T20:00:00+05:30",
+    "endDate": "2026-12-05T23:00:00+05:30",
+    "url": "https://allevents.in/bangalore/saturday-sufi-qawwali-night-ft-mehfil-e-nayab/3900031154376827",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "ICB Indian Craft Brewery: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sy no 90/3, K, 572/90, Outer Ring Road, Manayata Tech Park, Nagawara, Beside Manpo Convention Center, DadaMastan Layout,Bengaluru, Karnataka 560077, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0419",
+        "longitude": "77.6161"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "MEHFIL-E-NAYAB - A SUFI & QAWWALI NIGHTSome nights are meant to be experienced, not just attended.This Saturday, step into MEHFIL-E-NAYAB at Indian Craft Brewery, an evening where soulful Sufi melodies, powerful Qawwali rhythms, and heartfelt poetry come together for a musical experience that stays",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-27",
+        "availabilityEnds": "2026-12-05T23:00:00+05:30",
+        "validFrom": "2026-11-27",
+        "url": "https://allevents.in/bangalore/saturday-sufi-qawwali-night-ft-mehfil-e-nayab/3900031154376827"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": "Kannada DJ Night - Kalaluha X NKM",
+    "image": "https://cdn-az.allevents.in/events6/banners/4f5ee440-ec25-11f1-8327-ff1fab342f7a-rimg-w1200-h600-dc880808-gmir.jpg?v=1795978041",
+    "startDate": "2026-12-12T19:00:00+05:30",
+    "endDate": "2026-12-13T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/kannada-dj-night-kalaluha-x-nkm/3900031169389222",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Boche & Shakesbierre - Brewpub & Club: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Level 5, Eva Mall, Near ShakesBierre- Brewpub and Kitchen, Brigade Road, Ashok Nagar, Bengaluru, Karnataka 560025, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9709",
+        "longitude": "77.6073"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "KANNADA DJ NIGHT - RETRO TO METROOne language. Generations of music. One unforgettable night!Kalaluha & Namma Karnataka Memes proudly present Kannada DJ Night - Retro to Metro, an electrifying celebration of Kannada music, cinema, culture and nostalgia.Get ready to experience an extraordinary musica",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-29",
+        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "validFrom": "2026-11-29",
+        "url": "https://allevents.in/bangalore/kannada-dj-night-kalaluha-x-nkm/3900031169389222"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "LADIES NIGHT: Bollywood Wednesday ft DJ Dhruv",
+    "image": "https://cdn-az.allevents.in/events10/banners/c57face0-ec25-11f1-8327-ff1fab342f7a-rimg-w1200-h600-dc080808-gmir.jpg?v=1795978239",
+    "startDate": "2026-12-02T19:30:00+05:30",
+    "endDate": "2026-12-03T01:20:00+05:30",
+    "url": "https://allevents.in/bangalore/ladies-night-bollywood-wednesday-ft-dj-dhruv/3900031169402940",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Toca: Koramangala",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "122/A, 105, 1st A Cross Road, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.935",
+        "longitude": "77.616"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready for the ultimate Ladies Night at TOCA Koramangala!This Wednesday, we are turning up the energy with free drinks for all the ladies, free entry for couples and ladies, and a power-packed music lineup featuring DJ Dhruv.Step into stunning neon vibes, sip on refreshing cocktails, and dance th",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-29",
+        "availabilityEnds": "2026-12-03T01:20:00+05:30",
+        "validFrom": "2026-11-29",
+        "url": "https://allevents.in/bangalore/ladies-night-bollywood-wednesday-ft-dj-dhruv/3900031169402940"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "ASCEND 2027 - NYE at The Golden Circle, Sarjapur",
+    "image": "https://cdn-az.allevents.in/events6/banners/1981dfc0-ecdf-11f1-97fc-47765fe4c15b-rimg-w1200-h600-dce8f8e8-gmir.jpg?v=1796057837",
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T00:30:00+05:30",
+    "url": "https://allevents.in/bangalore/ascend-2027-nye-at-the-golden-circle-sarjapur/3900031176113017",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "The Golden Circle Brewery: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sy. No. 41/9, BBMP No. 154/41/9, Doddakanneli, Sarjapur Main Road, Carmelram, Bengaluru, Karnataka 560035, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9085",
+        "longitude": "77.6902"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Rare, refined and made to shine, just like an emerald. ASCEND 2027 is a premium New Year's Eve party in Bangalore where each deck takes the night a level higher. The Golden Circle Brewery and DesiClans bring you unlimited food and drinks, high-energy DJ sets and a final midnight countdown. Ring in 2",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-01-01T00:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "url": "https://allevents.in/bangalore/ascend-2027-nye-at-the-golden-circle-sarjapur/3900031176113017"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "LADIES NIGHT THURSDAY: Bollywood DJ ft DJ Mark",
+    "image": "https://cdn-az.allevents.in/events7/banners/bf564440-ecdf-11f1-97fc-47765fe4c15b-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796058115",
+    "startDate": "2026-12-03T19:30:00+05:30",
+    "endDate": "2026-12-04T02:10:00+05:30",
+    "url": "https://allevents.in/bangalore/ladies-night-thursday-bollywood-dj-ft-dj-mark/3900031176136756",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "TOCA Brigade and Terrace: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3rd and 4th floor, 25, Brigade Road, above Levis showroom, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9738",
+        "longitude": "77.6077"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Step into the ultimate Bollywood Ladies Night every Thursday at Toca Brigade featuring Mark and electrifying beats by Resident DJ Firex. Enjoy a glamorous night filled with the best Bollywood music, stylish vibes, and a lively dance floor. Ladies enjoy free drinks all night while couples and ladies",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2026-12-04T02:10:00+05:30",
+        "validFrom": "2026-11-30",
+        "url": "https://allevents.in/bangalore/ladies-night-thursday-bollywood-dj-ft-dj-mark/3900031176136756"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Christmas Evening ft. Moksha All Stars",
+    "image": "https://cdn-az.allevents.in/events10/banners/370514c0-ed81-11f1-97fc-47765fe4c15b-rimg-w1200-h600-dc280808-gmir.jpg?v=1796127465",
+    "startDate": "2026-12-24T21:00:00+05:30",
+    "endDate": "2026-12-24T23:00:00+05:30",
+    "url": "https://allevents.in/bangalore/christmas-evening-ft-moksha-all-stars/3900031183245346",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Hard Rock Cafe: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "40 St Marks Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9759",
+        "longitude": "77.6016"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get into the festive spirit with a magical Christmas Evening featuring Moksha All Stars!Celebrate the most wonderful time of the year with an evening packed with live music, infectious energy and holiday cheer. Moksha All Stars take the stage with an exciting performance featuring crowd favourites,",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2026-12-24T23:00:00+05:30",
+        "validFrom": "2026-12-01",
+        "url": "https://allevents.in/bangalore/christmas-evening-ft-moksha-all-stars/3900031183245346"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "ZAMROODH BANGALORE DANCE WORKSHOP",
+    "image": "https://cdn-az.allevents.in/events7/banners/71277c80-edb6-11f1-97fc-47765fe4c15b-rimg-w1200-h600-dc281838-gmir.jpg?v=1796150326",
+    "startDate": "2026-12-06T16:00:00+05:30",
+    "endDate": "2026-12-06T19:00:00+05:30",
+    "url": "https://allevents.in/bangalore/zamroodh-bangalore-dance-workshop/3900031185726746",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Glad Studio: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "507, Chinmaya Mission Hospital Road, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9782",
+        "longitude": "77.644"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Zamroodh, known from the reality show India's Best Dancer, is coming to Glad Studio for a 3-hour dance workshop. He'll take you through his choreography to \"Titli\" step by step, so you walk out knowing the full routine.WORKSHOP DETAILSDate: Sunday, 6 December 2026Time: 4:00 PM TO 7:00 PMSong: TitliV",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2026-12-06T19:00:00+05:30",
+        "validFrom": "2026-12-01",
+        "url": "https://allevents.in/bangalore/zamroodh-bangalore-dance-workshop/3900031185726746"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "Sonu Nigam - The Revolution India Tour",
     "image": "https://cdn-az.allevents.in/events7/banners/dab88ed0-d869-11f1-a198-17b8412ad614-rimg-w1200-h656-dcf8f8f8-gmir.png?v=1793808457",
@@ -2501,8 +2891,8 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.971598625183105",
-        "longitude": "77.59456634521484"
+        "latitude": "12.9923169",
+        "longitude": "77.5999535"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -2512,6 +2902,855 @@
         "@type": "Organization",
         "name": "National Mental Health Festival",
         "url": "https://allevents.in/org/national-mental-health-festival/28429316"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Paramotoring in Bangalore",
+    "image": "https://cdn2.allevents.in/thumbs/thumb693392b4709e2.jpg",
+    "startDate": "2026-12-01T06:00:00+05:30",
+    "endDate": "2027-03-31T16:30:00+05:30",
+    "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Devanahalli",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Devanahalli, Southegowdanahalli, Karnataka 562110, India",
+        "postalCode": "562110",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.2437197",
+        "longitude": "77.7172413"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Fly high in the sky with scenic valley views Bangalore during the adventurous Paragliding activity. You get a chance to enjoy the 360-degree view from a height of more than 1000 feet above ground level. Feel like a carefree bird while you are assisted by trained professionals with all the safety gea",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "lowPrice": "700.00",
+        "highPrice": "5500.00",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "3700.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "TANDEM RIDE "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-01",
+        "availabilityEnds": "2027-03-31T16:30:00+05:30",
+        "validFrom": "2026-12-01",
+        "price": "5500.00",
+        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
+        "availability": "https://schema.org/InStock",
+        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "My Hikes INDIA",
+        "url": "https://allevents.in/org/my-hikes-india/10715105",
+        "description": "MYHIKES is an Outdoor Trekking / Hiking / Camping community to make your Holidays an Adventurous time by Exploring all levels of Challenging terrains at different Landscapes. \n\nCome DISCOVER YOURSELF...Finding yourself is a journey not a destination"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Human Library Bengaluru",
+    "image": "https://cdn2.allevents.in/thumbs/thumb686c9e4ebd3e5.jpg",
+    "startDate": "2026-12-06T16:00:00+05:30",
+    "endDate": "2026-12-06T17:00:00+05:30",
+    "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80003819979348",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "away.center-coworking spaces (koramangla)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3rd Floor, Eterna, 80 Feet Rd, KHB Colony, Industrial Area, Properties,#9, Koramangala, Bengaluru, Karnataka 560095, India",
+        "postalCode": "560095",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9355566",
+        "longitude": "77.61528640000002"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Welcome to the Human Library: Where Every Story MattersThe Human Library is a safe guided space designed for meaningful non-judgmental conversations. Through thoughtful prompts we invite you to explore diverse perspectives life stories and personal memories in an open and respectful setting.Note: Th",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2026-12-06T17:00:00+05:30",
+        "validFrom": "2026-11-30",
+        "lowPrice": "400.00",
+        "highPrice": "400.00",
+        "price": "400.00",
+        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80003819979348"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2026-12-06T17:00:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "400.00",
+        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80003819979348",
+        "availability": "https://schema.org/InStock",
+        "name": "Early Bird Female"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2026-12-06T17:00:00+05:30",
+        "validFrom": "2026-11-30",
+        "price": "400.00",
+        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80003819979348",
+        "availability": "https://schema.org/InStock",
+        "name": "Early Bird Male"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Human Library Bengaluru",
+        "url": "https://allevents.in/org/human-library-bengaluru/25067310"
       }
     ]
   },
@@ -2574,6 +3813,101 @@
         "name": "Atomy Enterprise India Pvt Ltd",
         "url": "https://allevents.in/org/atomy-enterprise-india-pvt-ltd/18881660",
         "description": "The Basic Theory of Economy is Straightforward\r\nDistribution is Key!\r\nEffective Strategy where Quality meets Value\r\n\r\nAtomy's MASSTIGE strategy is to provide\r\nAbsolute Quality products at an Absolute Price."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Founders X Investors Pitch | 5th Dec | Bangalore",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b01894ccbe17.jpg",
+    "startDate": "2026-12-05T16:00:00+05:30",
+    "endDate": "2026-12-05T20:00:00+05:30",
+    "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-5th-dec-bangalore-tickets/80006174166323",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Fortius Origin",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7, 80 Feet Rd, Koramangala 1A Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "postalCode": "560034",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9280807",
+        "longitude": "77.6328344"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "The Founders X Investors Pitch | 5th December 2026 | BangaloreFounders X Investors – Flagship Pitch SeriesBangalore, we're bringing the next room of founders and investors to you.We're back with another edition of our flagship Founders X Investors Pitch Series — bringing together ambitious startups,",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-21",
+        "availabilityEnds": "2026-12-05T20:00:00+05:30",
+        "validFrom": "2026-11-21",
+        "lowPrice": "699.00",
+        "highPrice": "14999.00",
+        "price": "699.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-5th-dec-bangalore-tickets/80006174166323"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-21",
+        "availabilityEnds": "2026-12-05T20:00:00+05:30",
+        "validFrom": "2026-11-21",
+        "price": "699.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-5th-dec-bangalore-tickets/80006174166323",
+        "availability": "https://schema.org/InStock",
+        "name": "Startup Attendee "
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-21",
+        "availabilityEnds": "2026-12-05T20:00:00+05:30",
+        "validFrom": "2026-11-21",
+        "price": "1299.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-5th-dec-bangalore-tickets/80006174166323",
+        "availability": "https://schema.org/InStock",
+        "name": "Investor Panel"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-21",
+        "availabilityEnds": "2026-12-05T20:00:00+05:30",
+        "validFrom": "2026-11-21",
+        "price": "2999.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-5th-dec-bangalore-tickets/80006174166323",
+        "availability": "https://schema.org/InStock",
+        "name": "Startup Pitch Slot"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-21",
+        "availabilityEnds": "2026-12-05T20:00:00+05:30",
+        "validFrom": "2026-11-21",
+        "price": "14999.00",
+        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-5th-dec-bangalore-tickets/80006174166323",
+        "availability": "https://schema.org/InStock",
+        "name": "Accelerate Slot"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "The Founders",
+        "url": "https://allevents.in/org/the-founders/25499127",
+        "description": "The Founders is a community built for and by entrepreneurs, innovators, and investors who believe in collaboration over competition. Whether you're launching your first startup, scaling your business, or investing in groundbreaking ideas, this is the place where you’ll find the right people, real opportunities, and powerful conversations that fuel growth.\n"
       }
     ]
   },
@@ -2746,11 +4080,73 @@
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
         "availabilityStarts": "2026-11-10",
-        "availabilityEnds": "",
+        "availabilityEnds": null,
         "validFrom": "2026-11-10",
         "url": "https://allevents.in/bengaluru/south-bengaluru-startups-meetup-by-cedat/100002004471566414",
         "price": 0,
         "name": "South Bengaluru Startups Meetup by CEDAT"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "CEDAT",
+        "url": "https://allevents.in/org/cedat/25486355",
+        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Namma Bengaluru Startups Meetup by CEDAT",
+    "image": "https://cdn-az.allevents.in/events2/banners/f7da21aa7680e168af0408faaa7570a2675a2ee874048e3ddcbb7bf36b114e26-rimg-w1200-h900-dcf8f8f8-gmir.jpg?v=1794271635",
+    "startDate": "2026-12-16T16:00:00+05:30",
+    "endDate": "2026-12-16T18:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/namma-bengaluru-startups-meetup-by-cedat/100002004569479274",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka Digital Economy Mission (KDEM)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "27th Main Road",
+        "postalCode": "560102",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9201546",
+        "longitude": "77.65109369999999"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Namma Bengaluru Startups Circle is a gathering for people who are creating, building, and growing businesses.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-10",
+        "availabilityEnds": "2026-12-16T18:00:00+05:30",
+        "validFrom": "2026-11-10",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/namma-bengaluru-startups-meetup-by-cedat/100002004569479274"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-10",
+        "availabilityEnds": null,
+        "validFrom": "2026-11-10",
+        "url": "https://allevents.in/bengaluru/namma-bengaluru-startups-meetup-by-cedat/100002004569479274",
+        "price": 0,
+        "name": "Namma Bengaluru Startups Meetup by CEDAT"
       }
     ],
     "organizer": [
@@ -2808,7 +4204,7 @@
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
         "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "",
+        "availabilityEnds": null,
         "validFrom": "2026-11-26",
         "url": "https://allevents.in/bengaluru/education-worldwide-india-fair-bangalore-4th-december-2026-entry-free/100002005493087812",
         "price": 0,
@@ -2820,6 +4216,67 @@
         "@type": "Organization",
         "name": "Global Events & Expositions Private Limited",
         "url": "https://allevents.in/org/global-events-and-expositions-private-limited/20809547"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "⚽ Game On at Terrace -Mohun Bagan vs Bengaluru FC",
+    "image": "https://cdn-az.allevents.in/events2/banners/792bd53966502a00772bc43cb91654f7858dbeec39a04dfcc27d413e43c19638-rimg-w1200-h600-dc080808-gmir.jpg?v=1796170569",
+    "startDate": "2026-12-09T19:30:00+05:30",
+    "endDate": "2026-12-09T22:30:00+05:30",
+    "url": "https://allevents.in/bengaluru/game-on-at-terrace-mohun-bagan-vs-bengaluru-fc/100002005693400954",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Terrace Bar & Kitchen",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 1, (old 141/37), Rooftop, 24th Main, Marenahalli Rd, 2nd Phase,",
+        "postalCode": "560041",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9010493",
+        "longitude": "77.5857832"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Catch all the live ISL action on big screens at Terrace Bar & Kitchen as Mohun Bagan take on Bengaluru FC. Get ready for thrilling football,",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-02",
+        "availabilityEnds": "2026-12-09T22:30:00+05:30",
+        "validFrom": "2026-12-02",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/game-on-at-terrace-mohun-bagan-vs-bengaluru-fc/100002005693400954"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-02",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-02",
+        "url": "https://allevents.in/bengaluru/game-on-at-terrace-mohun-bagan-vs-bengaluru-fc/100002005693400954",
+        "price": 0,
+        "name": "Game On at Terrace – Mohun Bagan vs Bengaluru FC"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Jupiter Hospitality",
+        "url": "https://allevents.in/org/jupiter-hospitality/28534762"
       }
     ]
   },
@@ -2906,34 +4363,6 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "One day. Many cities. One global community.\n\nOn the 10th of December 2026, Voice AI people in cities around the world meet each other in person. Same evening, local time all across the globe.\n\nThe Voice AI Day (VAD) is back for Edition #2, bringing the community together in:\n\n🇦🇺 Melbourne\n\n🇮🇳 Bengal"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "A Women in Automation Meet: Learn, Delegate, Lead [Bengaluru]",
-    "image": "https://cdn-az.allevents.in/events10/banners/3155d520-e5eb-11f1-b8a0-65efcc089f98-rimg-w1200-h1200-dc08a8b8-gmir.png?v=1795293373",
-    "startDate": "2026-12-05T10:30:00+00:00",
-    "endDate": "2026-12-05T14:00:00+00:00",
-    "url": "https://allevents.in/bengaluru/a-women-in-automation-meet-learn-delegate-lead-bengaluru/4700031093966613",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "UiPath PE onyx",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "UiPath PE onyx",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9309116",
-        "longitude": "77.6878305"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Hello, hello to all the queens reading this- we're excited to invite you to the first ever exclusive in-person experience designed for the women, by the women in the history of UiPath Community, Bengaluru😁\n\n\n\nWe’re thrilled to invite you to the first-ever women-centric, in-person meetup of UiPath Co"
   },
   {
     "@context": "https://schema.org",
@@ -3078,34 +4507,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Drawing Minds: Comics, Care, and Conversations | Workshop",
-    "image": "https://cdn-az.allevents.in/events4/banners/b9bf8e10-e5eb-11f1-b8a0-65efcc089f98-rimg-w1080-h1080-dc188858-gmir.png?v=1795293606",
-    "startDate": "2026-12-06T12:00:00+00:00",
-    "endDate": "2026-12-06T13:30:00+00:00",
-    "url": "https://allevents.in/bengaluru/drawing-minds-comics-care-and-conversations-workshop/4700031093994406",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Venue: Big Tent",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jayamahal Palace Hotel",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9972",
-        "longitude": "77.5979361"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Each pass admits one individual only. Kindly get additional passes for children of all ages accompanying you.\n\nWhat does a racing mind look like? How do you draw overwhelm? This workshop introduces Graphic Medicine, the field that uses comics to explore health, illness, neurodiversity and care, then"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Blow Your Own Trumpet: Find Your Genius. Build Your Authority. Monetize Your Visibility.",
     "image": "https://cdn-az.allevents.in/events6/banners/c85dc5e0-e5eb-11f1-b8a0-65efcc089f98-rimg-w1200-h1200-dcf8f8e8-gmir.png?v=1795293626",
     "startDate": "2026-12-05T14:00:00+00:00",
@@ -3214,5 +4615,117 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "Bring Your Own Keyboard.\n\nA one-day, hands-on summit for engineers shipping AI.Each Hack Hour is a team that built a product, working a real problem with you on your own machine. No keynotes.\n\n⌨️ 20 Hack Hours\n\nHands-on. One hard task, your laptop, and the team that built the product beside you. Eig"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The AI Traffic Jam: Building Open Scale-Up and Scale-Out Networks",
+    "image": "https://cdn-az.allevents.in/events3/banners/10152320-ea50-11f1-a9c1-936d785209d3-rimg-w1024-h1024-dce8e8d8-gmir.png?v=1795776501",
+    "startDate": "2026-12-06T17:00:00+00:00",
+    "endDate": "2026-12-06T20:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/the-ai-traffic-jam-building-open-scale-up-and-scale-out-networks/4700031150321221",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "OJone",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "OJone",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9699531",
+        "longitude": "77.7008379"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "This isn't another \"more GPUs solve everything\" talk. It's a look at the real bottleneck. When an AI cluster stalls, it rarely fails because of a shortage of compute. It fails when the network becomes a traffic jam.\n\nEveryone talks about massive model sizes and FLOPs. You throw thousands of accelera"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": "Classical Fusion Recital",
+    "image": "https://cdn-az.allevents.in/events8/banners/1482dd80-ea50-11f1-a9c1-936d785209d3-rimg-w1080-h1350-dcf8e8c8-gmir.jpg?v=1795776508",
+    "startDate": "2026-12-06T16:00:00+00:00",
+    "endDate": "2026-12-06T17:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/classical-fusion-recital/4700031150322328",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Cubbon Bandstand",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cubbon Bandstand",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9767034",
+        "longitude": "77.5939414"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "🎶 Where Tradition Meets Rhythm: Classical Fusion Recital 🎶\n\nSpend your Sunday evening surrounded by flowers, music, and movement! As part of Flower Festival 2026, Div n Dee Dance Company presents a special Classical Fusion Recital at the Cubbon Park Bandstand.\n\nBlending timeless classical foundation"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Vibe Jibe",
+    "image": "https://cdn-az.allevents.in/events4/banners/0c5d64e0-eb59-11f1-ae7e-31c56c87bd9f-rimg-w1200-h1500-dcf8f8f8-gmir.png?v=1795890311",
+    "startDate": "2026-12-02T18:00:00+00:00",
+    "endDate": "2026-12-02T21:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/vibe-jibe/4700031161295312",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.928880221198",
+        "longitude": "77.634933294448"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "the algorithm can’t gatekeep you when AI is your co-pilot Meet at Vibe Jibe, a live product showcase built for Gen Z CREATORS who are just getting started. Think an AI that writes your hook, sharpens your edit and helps you grow on Meta, minus the boring panels and the corporate cringe. No gatekeepi"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Terac Studios: Design Hackathon",
+    "image": "https://cdn-az.allevents.in/events1/banners/5dc84440-ec84-11f1-8327-ff1fab342f7a-rimg-w1200-h1200-dcf8f8f8-gmir.jpg?v=1796018867",
+    "startDate": "2026-12-06T14:00:00+00:00",
+    "endDate": "2026-12-06T20:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/terac-studios-design-hackathon/4700031172692948",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.933664141593",
+        "longitude": "77.631093224862"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Terac is one of San Francisco's fastest-growing startups, backed by Emergence, SignalFire, Audacious, SV Angel and Z Fellows. We're building our design team, and we'd rather meet designers through what they make than through a CV.\n\nTerac Studios is an invite-only, one-day design hackathon in Bengalu"
   }
 ]
