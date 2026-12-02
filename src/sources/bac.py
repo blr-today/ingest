@@ -20,6 +20,11 @@ OUTSIDE_BLR_KEYWORDS = (
     "mysore", "mysuru", "chikmagalur", "chikkamagaluru", "skandagiri",
 )
 
+IN_BLR_KEYWORDS = ("bangalore", "bengaluru")
+PRIVATE_RE = re.compile(
+    r"private (group )?event|not open (for|to) (all|everyone|the public|public)", re.I
+)
+
 
 def strip_html(raw):
     return BeautifulSoup(html.unescape(raw or ""), "html.parser").get_text().strip()
@@ -40,7 +45,10 @@ def is_outside_blr(venue):
     text = " ".join(
         str(venue.get(k) or "") for k in ("venue", "address", "city", "stateprovince")
     ).lower()
-    return any(kw in text for kw in OUTSIDE_BLR_KEYWORDS)
+    if any(kw in text for kw in OUTSIDE_BLR_KEYWORDS):
+        return True
+    # Trips to Goa or Kutch never name the city, so only a named one stays
+    return bool(text.strip()) and not any(kw in text for kw in IN_BLR_KEYWORDS)
 
 
 def make_location(venue):
@@ -87,6 +95,8 @@ def make_event(session, e, now):
     end_dt = parse_ist(e["end_date"])
     venue = e.get("venue") or {}
     url = e["url"]
+    if PRIVATE_RE.search(f"{e['title']} {strip_html(e['description'])}"):
+        return None
 
     event = {
         "@context": "https://schema.org",

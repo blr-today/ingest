@@ -132,3 +132,21 @@ def test_events_are_upcoming(monkeypatch):
     monkeypatch.setattr(bac, "get_cached_session", FakeSession)
     [event] = bac.events()
     assert event["url"] == EXHIBITION
+
+
+def test_trips_without_a_city_are_outside():
+    assert is_outside_blr({"venue": "5 Star Resort, GOA"})
+    assert is_outside_blr({"venue": "Rann of Kutch, Gujarat, India"})
+    assert not is_outside_blr({"venue": "Jawaharlal Nehru Planetarium", "city": "Bengaluru"})
+    assert not is_outside_blr({})
+
+
+def test_private_events_are_dropped():
+    raw = dict(
+        raw_events()[1],
+        title="CELESTIAL ESCAPE &#8211; GOA (Private Group Event)",
+        description="<p>It’s a Private Group Event, Not open for all.</p>",
+    )
+    assert make_event(FakeSession(), raw, NOW) is None
+    raw = dict(raw_events()[1], description="<p>Not open for all. Members only.</p>")
+    assert make_event(FakeSession(), raw, NOW) is None
