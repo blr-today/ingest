@@ -450,6 +450,62 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Akari Lamp Making Workshop",
+    "description": "Some things are best made slowly, by hand.Join us for an exclusive Akari paper lamp workshop with Pinball, inspired by the Japanese tradition of handmade paper ",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/1169104598ef0bf8060bc3a30b186df4.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/3c470b9b146935a7aa9e6b57daef4e23.heic",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/8b41d143380b042ce28000db8f6de675.png",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/77ce287351585e34d450dbde4f8dbae9.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/4f6a7859d2f7698054c8239fc002bd39.heic",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/509a49e8736fadeeff5531a0bce80425.heic",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/dc12d310f1e133220adb6122872bb042.heic"
+    ],
+    "startDate": "2026-12-13T16:00:00+05:30",
+    "endDate": "2026-12-13T19:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Pinball",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "524, 16th Main Rd, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.929482,
+        "longitude": 77.62466
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pinball labs",
+      "url": "https://www.highape.com/bangalore/organisers/pinball"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "1690",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/akari-lamp-making-workshop-qrpqyfza09",
+      "validFrom": "2026-12-03T09:10:05.513Z"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Sanskruti Landage",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/a6285458/y7t72wpew2igpzuxuklc.jpg",
+        "url": "https://www.highape.com/bangalore/artists/sanskruti-landage-lavwqgkolg"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/akari-lamp-making-workshop-qrpqyfza09"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "All Hands On Decks | Saket & Percussive live at HOD Club",
     "description": "HighlightsSaket &amp; Percussive live at HOD CLUBAn immersive night of dynamic rhythms and captivating soundsElevated nightlife experience in KoramangalaFriday ",
     "image": [
@@ -4956,6 +5012,108 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Live Music with Pramod",
+    "description": "HighlightsExperience an engaging live music performance by Pramod Solo.Enjoy soulful vocals, captivating melodies and feel-good music.An intimate live music exp",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/60e6990d15f59807ec5914cf0f428020.png"
+    ],
+    "startDate": "2026-12-06T19:30:00+05:30",
+    "endDate": "2026-12-06T21:30:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Native Bar and Coastal kitchen",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "421Q, Shri Krishna Temple Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.97923,
+        "longitude": 77.642378
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "TUC Events",
+      "url": "https://www.highape.com/bangalore/organisers/tuc-events-moxld"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "199",
+      "highPrice": "299",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/live-music-with-pramod-6r4rth1shu",
+      "validFrom": "2026-12-03T10:08:32.940Z"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Pramod Music",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://www.highape.com/bangalore/artists/pramod-music-lavwqgkolg"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/live-music-with-pramod-6r4rth1shu"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Live Music with Pramod",
+    "description": "HighlightsExperience an enchanting live acoustic performance by Pramod.Enjoy soulful vocals accompanied by soothing acoustic guitar melodies.A perfect blend of ",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/1c7eb077147aaa1416ee59e65c6304c7.png"
+    ],
+    "startDate": "2026-12-03T20:00:00+05:30",
+    "endDate": "2026-12-03T22:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Boho",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "105, 1st A Cross Rd, 5th Block, Koramangala, Bengaluru, Karnataka 560066, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.934527,
+        "longitude": 77.616048
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "TUC Events",
+      "url": "https://www.highape.com/bangalore/organisers/tuc-events-moxld"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "199",
+      "highPrice": "299",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/live-music-with-pramod-89rvxu06g6",
+      "validFrom": "2026-12-03T10:08:34.377Z"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Pramod Music",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://www.highape.com/bangalore/artists/pramod-music-lavwqgkolg"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/live-music-with-pramod-89rvxu06g6"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Lunch With Strangers",
     "description": "HighlightsMeet new people over a relaxed lunchSocial dining experience with strangersGreat conversations over food and drinksConnect, mingle and make new friend",
     "image": [
@@ -6606,6 +6764,60 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "NOVALAND 2027 – Web of Wonder | Bangalore's Biggest New Year",
+    "description": "HighlightsBangalore's biggest New Year's Eve celebrationIndia's first-ever web-themed open-air New Year concert10,000+ expected partygoersCelebrity DJs and elec",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/31a6023f69a55b35dbe277dc999d9c36.png",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/f36cc527012a1a54ba7fc8b13670bda0.png",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/202e715a9de5da158abac95c8c095fdf.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/ef8c9ef53d87c0ccbe562c75cebeb132.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/6f89945f66bedb7565d4c1ec2a8ee220.jpg"
+    ],
+    "startDate": "2026-12-31T18:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Manpho Convention Centre",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "95, Veerannapalya Main Rd, DadaMastan Layout, Manayata Tech Park, Nagavara, Bengaluru, Karnataka 560045, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.042797,
+        "longitude": 77.616879
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "SM EVENTS",
+      "url": "https://www.highape.com/bangalore/organisers/sm-events-ec99dd0bbd"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "799",
+      "highPrice": "149000",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/novaland-2027-web-of-wonder-bangalore-s-biggest-new-year-2j45t3glcq",
+      "validFrom": "2026-12-03T09:35:20.578Z"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "SM EVENTS",
+        "url": "https://www.highape.com/bangalore/organisers/sm-events-ec99dd0bbd"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/novaland-2027-web-of-wonder-bangalore-s-biggest-new-year-2j45t3glcq"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "NRI Homecoming Meetup",
     "description": "HighlightsAn exclusive homecoming meetup for NRIs and returning IndiansConnect with 40 like-minded global IndiansMeet founders, C-suite leaders and professional",
     "image": [
@@ -7165,6 +7377,56 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Pink Radios – Live Rock Band",
+    "description": "HighlightsExperience an electrifying live performance by Pink Radios.Enjoy powerful vocals, energetic guitar riffs and dynamic live percussion.Groove to an exci",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/2b8058e8835adf312735882c9513bbeb.png"
+    ],
+    "startDate": "2026-12-04T21:00:00+05:30",
+    "endDate": "2026-12-05T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "HOD - House Of Dopamine Brewery LLP",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "36, 4th B Cross, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.933648,
+        "longitude": 77.614883
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "TUC Events",
+      "url": "https://www.highape.com/bangalore/organisers/tuc-events-moxld"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "199",
+      "highPrice": "299",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/pink-radios-live-rock-band-0dc557ougy",
+      "validFrom": "2026-12-03T09:35:16.657Z"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "TUC Events",
+        "url": "https://www.highape.com/bangalore/organisers/tuc-events-moxld"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/pink-radios-live-rock-band-0dc557ougy"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Plan-B Tuesday Commercial & Hip-Hop Nights Ft DJ Nikz",
     "description": "HighlightsMake your Tuesday plans memorable with a fun-filled evening at Plan-B House of Wings, Koramangala.Enjoy Commercial and Hip-Hop music all night with a ",
     "image": [
@@ -7579,6 +7841,56 @@
       }
     ],
     "url": "https://www.highape.com/bangalore/events/reveal-new-year-s-eve-2027-dn3mkyg9wy"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Rio Carnival NYE 2027 at BLAH BLAH X Mall of Asia",
+    "description": "HighlightsCelebrate New Year's Eve with a spectacular Rio Carnival-themed celebration.Experience electrifying performances by celebrity DJs.Neon-themed party se",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/1cfdd9324dc4b78d2331e97a9eb9a787.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T00:30:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "BLAH BLA X",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Phoenix Mall Of Asia, 2nd Floor, Byatarayanapura, Yelahanka, Hobli, Bellary Rd, Indra Nagar, Park View Layout, Yelahanka, Bengaluru, Karnataka 560092, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.070609,
+        "longitude": 77.591425
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "AE Food & Beverages Pvt Ltd",
+      "url": "https://www.highape.com/bangalore/organisers/ae-food-beverages-pvt-ltd-tgqgi"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "999",
+      "highPrice": "4999",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/rio-carnival-nye-2027-at-blah-blah-x-mall-of-asia-k57867wdjl",
+      "validFrom": "2026-12-03T08:20:51.548Z"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "AE Food & Beverages Pvt Ltd",
+        "url": "https://www.highape.com/bangalore/organisers/ae-food-beverages-pvt-ltd-tgqgi"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/rio-carnival-nye-2027-at-blah-blah-x-mall-of-asia-k57867wdjl"
   },
   {
     "@context": "https://schema.org",
@@ -8513,6 +8825,56 @@
       }
     ],
     "url": "https://www.highape.com/bangalore/events/skandagiri-sunrise-trek-by-e2e-kc5el2f5v6"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Skyland 2027 – Bengaluru’s Biggest Open-Air Rooftop New Year",
+    "description": "HighlightsCelebrate New Year’s Eve at SKYLAND 2027, a grand open-air rooftop party presented by TYD.Enjoy panoramic city skyline views and a premium rooftop amb",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/d98f24f3609360f87f4818ee4fbeaaa2.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T00:30:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "TYD",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "34/1, K Narayanapura Main Rd, Geddalahalli, Rammana Layout, Hennur Gardens, Bengaluru, Karnataka 560077, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.054372,
+        "longitude": 77.646414
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "AE Food & Beverages Pvt Ltd",
+      "url": "https://www.highape.com/bangalore/organisers/ae-food-beverages-pvt-ltd-tgqgi"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "999",
+      "highPrice": "4999",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.highape.com/bangalore/events/skyland-2027-bengaluru-s-biggest-open-air-rooftop-new-year-4s8w3lrz4l",
+      "validFrom": "2026-12-03T10:08:36.054Z"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "AE Food & Beverages Pvt Ltd",
+        "url": "https://www.highape.com/bangalore/organisers/ae-food-beverages-pvt-ltd-tgqgi"
+      }
+    ],
+    "url": "https://www.highape.com/bangalore/events/skyland-2027-bengaluru-s-biggest-open-air-rooftop-new-year-4s8w3lrz4l"
   },
   {
     "@context": "https://schema.org",
