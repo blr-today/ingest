@@ -1908,7 +1908,7 @@ SET event_json = json_replace(
 )
 WHERE event_json -> '$.keywords' LIKE '%"BMS-ATTRACTION"%';
 
--- Curate one English show a week, on a weekday picked by the calendar week so it stays put
+-- Curate one English show a week (the 4:30pm one), on a weekday picked by the calendar week so it stays put
 -- Week 0 is Monday, week 1 is Tuesday, and so on, wrapping after Friday
 UPDATE events
 SET
@@ -1920,6 +1920,7 @@ SET
 WHERE
   url LIKE 'https://in.bookmyshow.com/%-english/%'
   AND event_json -> '$.keywords' LIKE '%"PLANETARIUM"%'
+  AND substr(event_json ->> '$.startDate', 12, 5) = '16:30'
   AND CAST(strftime('%w', substr(event_json ->> '$.startDate', 1, 10)) AS INTEGER)
     = CAST(strftime('%W', substr(event_json ->> '$.startDate', 1, 10)) AS INTEGER) % 5 + 1;
 

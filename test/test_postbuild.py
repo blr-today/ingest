@@ -244,9 +244,10 @@ def test_bms_attractions_keep_the_planetarium_and_museum(tmp_path):
         return [
             {
                 "url": f"{base}/{slug}", "name": slug, "location": {"name": venue},
-                "startDate": f"{today + datetime.timedelta(d)}T12:30:00+05:30", "keywords": ["BMS-ATTRACTION"],
+                "startDate": f"{today + datetime.timedelta(d)}T{hour}:30:00+05:30", "keywords": ["BMS-ATTRACTION"],
             }
             for d in range(days)
+            for hour in (("12", "16") if "planetarium" in slug else ("12",))
         ]
 
     pn = "Jawaharlal Nehru Planetarium: Bengaluru"
@@ -259,7 +260,7 @@ def test_bms_attractions_keep_the_planetarium_and_museum(tmp_path):
     )
     with sqlite3.connect(tmp_path / "events.db") as conn:
         events = [json.loads(r[0]) for r in conn.execute("SELECT event_json FROM events")]
-    assert len(events) == 31 and not any("snow-city" in e["url"] for e in events)
+    assert len(events) == 59 and not any("snow-city" in e["url"] for e in events)
     museum = [e for e in events if "indian-music" in e["url"]]
     assert [e["keywords"] for e in museum] == [["IME"]] * 3
     planetarium = [e for e in events if "planetarium" in e["url"]]
@@ -268,4 +269,5 @@ def test_bms_attractions_keep_the_planetarium_and_museum(tmp_path):
     assert curated and all("-english/" in e["url"] for e in curated)
     weeks = [datetime.date.fromisoformat(e["startDate"][:10]).isocalendar()[:2] for e in curated]
     assert len(weeks) == len(set(weeks))
+    assert all(e["startDate"][11:16] == "16:30" for e in curated)
     assert all(datetime.date.fromisoformat(e["startDate"][:10]).weekday() < 5 for e in curated)
