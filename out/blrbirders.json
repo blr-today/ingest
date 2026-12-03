@@ -2,72 +2,6 @@
   {
     "@context": "http://schema.org",
     "@type": "Event",
-    "@id": "com.blrbirders:event_666_25",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "name": "First Sunday Bird Walk",
-    "url": "https://blrbirders.com/events/first-sunday-bird-walk",
-    "startDate": "2026-11-01T07:00:00+05:30",
-    "endDate": "2026-11-01T09:30:00+05:30",
-    "image": "https://blrbirders.com/wp-content/uploads/importedmedia/event-139.jpg",
-    "description": "First Sunday Outing — Sowl Kere (Saul Kere)Time: Meet at 6:45 AM | Walk begins at 7:00 AMMeeting Point: Google Map(Near Adarsh Gem and Ecospace back gate; Parking available.)   Walk details:• Duration: Till around 9:45 AM (lake gates close at 10 AM)• Terrain: Level, approximately 2 km around the lake• Suitable for all ages—you may leave whenever you wish.   What to wear:• Dull-coloured clothes• Hats/caps• Comfortable walking shoes (avoid slippers or thin-soled sandals—the path is unpaved)•⁠ ⁠Rainwear or warm clothing, depending on the weather forecast   What to bring:• Binoculars, bird books/apps• Camera• Notebook/sketchpad and pencil (optional)• Drinking water and snacks   Nearby facilities:Restaurants and washrooms are available at• The Bay, EcoSpace Food Court: https://maps.app.goo.gl/aycdV3gUcrkpRmt18?g_st=ipc (Paid parking)• The Marketplace, Adarsh Palm Retreat (approx. 500 m from the lake, paid valet parking available): Google Map   This walk is free and open to all.\nWe look forward to meeting you on Sunday.\nBlrBirders",
-    "location": {
-      "name": "Saul Kere [Savala Kere] East Entrance",
-      "@type": "Place",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.919584",
-        "longitude": "77.682765"
-      }
-    }
-  },
-  {
-    "@context": "http://schema.org",
-    "@type": "Event",
-    "@id": "com.blrbirders:event_664_26",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "name": "Fourth Sunday Bird Walk",
-    "url": "https://blrbirders.com/events/fourth-sunday-bird-walk",
-    "startDate": "2026-11-22T06:30:00+05:30",
-    "endDate": "2026-11-22T10:00:00+05:30",
-    "image": "https://blrbirders.com/wp-content/uploads/2024/09/Common-Hawk-Cuckoo.jpg",
-    "description": "Where: Valley School\nMeeting time: 6:30 am (walk ends by 9:30 am)   Registrations open at 8 pm on the fourth Thursday of every month.   Registration is needed to participate in this walk, registrations open on the 4th THURSDAY Night at 8 pm and runs out very soon. Maximum 30 registrations allowed.    ** Note: The App allows registering ONE adult at a time with an email/phone **    Click here to register    Meeting point: https://maps.google.com/?cid=1444929533645339597&entry=gps   Nearest Public Transport: Catch going towards Kanakapura and get down at the Valley School Cross Bus Stop. Walk about 2 kms to reach the place. The nearest Metro is Silk Institute. Catch an auto to Valley School.   Wear: Dull-coloured clothes, hats/caps, comfortable walking shoes, rain gear if there is rain forecast.   Bring: Notebook, pen/pencil and water.   Optional: Bird books/apps, binoculars, cameras, and snacks that you may need.   Post-outing breakfast restaurant (Road-side parking available):Rajatagiri Palace: https://maps.app.goo.gl/onMmdCgWzKfz9n9C8   We look forward to meeting you on Sunday!   BlrBirders",
-    "location": {
-      "name": "Valley School, KFI, Bangalore",
-      "@type": "Place",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.854365",
-        "longitude": "77.509975"
-      }
-    }
-  },
-  {
-    "@context": "http://schema.org",
-    "@type": "Event",
-    "@id": "com.blrbirders:event_782_2",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "name": "Fifth Sunday Bird Walk - Lalbagh Botanical Gardens",
-    "url": "https://blrbirders.com/events/fifth-sunday-walk",
-    "startDate": "2026-11-29T06:30:00+05:30",
-    "endDate": "2026-11-29T09:45:00+05:30",
-    "image": "https://blrbirders.com/wp-content/uploads/2024/09/Common-Hawk-Cuckoo.jpg",
-    "description": "Time:Walk begins at 6:45 AMMeeting point:\nLalbagh westgate (near the fountain)    Walk details:• Duration: Till around 9:45 AM• Terrain: Paved path• Suitable for all ages What to wear:• Dull-coloured clothes• Hats/caps• Comfortable walking shoes (avoid slippers or thin-soled sandals)• Rain-gear or warm clothing depending on the weather forecast   What to bring: • Binoculars, bird books/apps (recommended)• Cameras are NOT ALLOWED• Notebook/sketchpad and pencil (optional)• Drinking water and snacks (recommended) — please arrange to take back your waste     This Walk is free and open to all.   Thank you!BlrBirders Volunteers",
-    "location": {
-      "name": "Lalbagh Botanical Gardens",
-      "@type": "Place",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.907937",
-        "longitude": "77.711687"
-      }
-    }
-  },
-  {
-    "@context": "http://schema.org",
-    "@type": "Event",
     "@id": "com.blrbirders:event_666_26",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -140,6 +74,72 @@
         "@type": "GeoCoordinates",
         "latitude": "12.854365",
         "longitude": "77.509975"
+      }
+    }
+  },
+  {
+    "@context": "http://schema.org",
+    "@type": "Event",
+    "@id": "com.blrbirders:event_666_27",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "name": "First Sunday Bird Walk",
+    "url": "https://blrbirders.com/events/first-sunday-bird-walk",
+    "startDate": "2027-01-03T07:00:00+05:30",
+    "endDate": "2027-01-03T09:30:00+05:30",
+    "image": "https://blrbirders.com/wp-content/uploads/importedmedia/event-139.jpg",
+    "description": "First Sunday Outing — Sowl Kere (Saul Kere)Time: Meet at 6:45 AM | Walk begins at 7:00 AMMeeting Point: Google Map(Near Adarsh Gem and Ecospace back gate; Parking available.)   Walk details:• Duration: Till around 9:45 AM (lake gates close at 10 AM)• Terrain: Level, approximately 2 km around the lake• Suitable for all ages—you may leave whenever you wish.   What to wear:• Dull-coloured clothes• Hats/caps• Comfortable walking shoes (avoid slippers or thin-soled sandals—the path is unpaved)•⁠ ⁠Rainwear or warm clothing, depending on the weather forecast   What to bring:• Binoculars, bird books/apps• Camera• Notebook/sketchpad and pencil (optional)• Drinking water and snacks   Nearby facilities:Restaurants and washrooms are available at• The Bay, EcoSpace Food Court: https://maps.app.goo.gl/aycdV3gUcrkpRmt18?g_st=ipc (Paid parking)• The Marketplace, Adarsh Palm Retreat (approx. 500 m from the lake, paid valet parking available): Google Map   This walk is free and open to all.\nWe look forward to meeting you on Sunday.\nBlrBirders",
+    "location": {
+      "name": "Saul Kere [Savala Kere] East Entrance",
+      "@type": "Place",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.919584",
+        "longitude": "77.682765"
+      }
+    }
+  },
+  {
+    "@context": "http://schema.org",
+    "@type": "Event",
+    "@id": "com.blrbirders:event_664_28",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "name": "Fourth Sunday Bird Walk",
+    "url": "https://blrbirders.com/events/fourth-sunday-bird-walk",
+    "startDate": "2027-01-24T06:30:00+05:30",
+    "endDate": "2027-01-24T10:00:00+05:30",
+    "image": "https://blrbirders.com/wp-content/uploads/2024/09/Common-Hawk-Cuckoo.jpg",
+    "description": "Where: Valley School\nMeeting time: 6:30 am (walk ends by 9:30 am)   Registrations open at 8 pm on the fourth Thursday of every month.   Registration is needed to participate in this walk, registrations open on the 4th THURSDAY Night at 8 pm and runs out very soon. Maximum 30 registrations allowed.    ** Note: The App allows registering ONE adult at a time with an email/phone **    Click here to register    Meeting point: https://maps.google.com/?cid=1444929533645339597&entry=gps   Nearest Public Transport: Catch going towards Kanakapura and get down at the Valley School Cross Bus Stop. Walk about 2 kms to reach the place. The nearest Metro is Silk Institute. Catch an auto to Valley School.   Wear: Dull-coloured clothes, hats/caps, comfortable walking shoes, rain gear if there is rain forecast.   Bring: Notebook, pen/pencil and water.   Optional: Bird books/apps, binoculars, cameras, and snacks that you may need.   Post-outing breakfast restaurant (Road-side parking available):Rajatagiri Palace: https://maps.app.goo.gl/onMmdCgWzKfz9n9C8   We look forward to meeting you on Sunday!   BlrBirders",
+    "location": {
+      "name": "Valley School, KFI, Bangalore",
+      "@type": "Place",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.854365",
+        "longitude": "77.509975"
+      }
+    }
+  },
+  {
+    "@context": "http://schema.org",
+    "@type": "Event",
+    "@id": "com.blrbirders:event_782_3",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "name": "Fifth Sunday Bird Walk - Lalbagh Botanical Gardens",
+    "url": "https://blrbirders.com/events/fifth-sunday-walk",
+    "startDate": "2027-01-31T06:30:00+05:30",
+    "endDate": "2027-01-31T09:45:00+05:30",
+    "image": "https://blrbirders.com/wp-content/uploads/2024/09/Common-Hawk-Cuckoo.jpg",
+    "description": "Time:Walk begins at 6:45 AMMeeting point:\nLalbagh westgate (near the fountain)    Walk details:• Duration: Till around 9:45 AM• Terrain: Paved path• Suitable for all ages What to wear:• Dull-coloured clothes• Hats/caps• Comfortable walking shoes (avoid slippers or thin-soled sandals)• Rain-gear or warm clothing depending on the weather forecast   What to bring: • Binoculars, bird books/apps (recommended)• Cameras are NOT ALLOWED• Notebook/sketchpad and pencil (optional)• Drinking water and snacks (recommended) — please arrange to take back your waste     This Walk is free and open to all.   Thank you!BlrBirders Volunteers",
+    "location": {
+      "name": "Lalbagh Botanical Gardens",
+      "@type": "Place",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.907937",
+        "longitude": "77.711687"
       }
     }
   }

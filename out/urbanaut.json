@@ -226,7 +226,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -263,7 +263,8 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/0FEEFE800A42484793A0B3CB7F20C1A4_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/512AA666CE6241DC900062E0A718D2D7_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/70FBBDCDB6DD4713A07710028802BBFF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CE64297218674054AAF228DB4026A97F_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/CE64297218674054AAF228DB4026A97F_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/753F55B2C9264936B2CB302102D2FCE5_converted_webp.webp"
     ],
     "startDate": "2026-12-05T12:30:00+05:30",
     "endDate": "2026-12-05T14:30:00+05:30",
@@ -828,7 +829,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 15,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -949,60 +950,6 @@
       "Virtual",
       "Workshop",
       "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Italian Cooking Workshop",
-    "description": "*VEGETARIAN FRIENDLY**PARTLY HANDS-ON*Step into a relaxed, home-style Italian cooking workshop where Chef Natasha Celmi shares recipes passed down through her family. This workshop focuses on simple, comforting dishes — from classic appetisers to slow-cooked mains and a traditional dessert.Learn how to build flavour the Italian way, working with fresh ingredients and everyday techniques that can be easily recreated at home. From learning about a rich, signature tomato sauce to assembling baked dishes and finishing with a classic tiramisu, the session is designed to be approachable and rooted in authentic home cooking. Lunch is included.Menu:Crusted cheese logMarinated olivesSpinach & Ricotta CrostiniPasta with red pepper sauce & fetaRoast Pumpkin & Walnut RisottoChef's Signature Tiramisu",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4F1B55F21064418F91BE1C0982E2277A_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9A8AD7222D6A423E931693C86111F6DC_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/117F7EAA32ED4CE4BDF637B6A92D1EF0_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4EF1A55C7860418CB58F244AE9C9FEAB_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/79DA2E977CA54069AF224A4AC777A525_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7F9AB5B34D474E33A617B8C9CE4056FB_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/8D933976997C42A19FACF1FD45EDAD00_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D542AE3324704C37824148C464798A9E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7FC712C973F0455AB836CBAE9DA42EEF_converted_webp.webp"
-    ],
-    "startDate": "2026-12-03T11:00:00+05:30",
-    "endDate": "2026-12-03T13:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Canella Studio",
-      "address": "2292, 14th Main Rd, behind new horizon school, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672959,
-        "longitude": 77.642634
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 15,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Canella Studio",
-      "description": "Canella Studio is a vibrant culinary space in Bangalore led by Chef Natasha Celmi. We offer hands-on, joyful cooking experiences focused on simple, flavorful dishes that nourish body and soul. Join us to learn, laugh, and create memories around food and community.",
-      "url": "https://urbanaut.app/partner/canellastudio",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/1FBD5053D12748808C8A88FD68DBA308_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/italianworkshop",
-    "keywords": [
-      "Leisure",
-      "Premium",
-      "Workshop",
       "URBANAUT"
     ]
   },
@@ -1137,7 +1084,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1931,
+    "remainingAttendeeCapacity": 1922,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1193,7 +1140,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1919,
+    "remainingAttendeeCapacity": 1914,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1291,7 +1238,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 70,
-    "remainingAttendeeCapacity": 69,
+    "remainingAttendeeCapacity": 68,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1431,7 +1378,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 170,
-    "remainingAttendeeCapacity": 83,
+    "remainingAttendeeCapacity": 79,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1987,53 +1934,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Between Two Worlds: A Heritage Walk in Chamrajpet",
-    "description": "There was a time when Chamrajpet was considered the outskirts — too far, people said, from the life of the city. Within a few decades it had become a centre of education, culture, and faith. The institutions that shaped public life for a generation evolved within a few streets of each other — some built by the state, some by the community, and some by one woman who decided the world around her needed to change. Join us for a Parichay to Chamarajpet and find out how a \"layout\" became a place!  ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/20AAD9E0AC914BBDA8F307896A9CC12B_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T07:30:00+05:30",
-    "endDate": "2026-12-05T09:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Chamrajpet, Bengaluru, Karnataka, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9569869,
-        "longitude": 77.5621397
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 1,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 354.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Intach Parichay",
-      "description": null,
-      "url": "https://urbanaut.app/partner/intach-parichay",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/68E4C473325941CBAE53D38A175365B6_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/between-two-worlds-a-heritage-walk-in-chamrajpet",
-    "keywords": [
-      "Local",
-      "Walking Tour",
-      "History & heritage",
-      "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Remembering Green, Reconnecting with Nature",
     "description": "Nature journalling encourages you to observe the natural world with greater attention to detail. You begin to notice the shape of a leaf, the behaviour of animals, the patterns in a landscape. And that leads to a greater connection with the natural world. ",
     "image": [
@@ -2054,7 +1954,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 19,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2195,7 +2095,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 984,
+    "remainingAttendeeCapacity": 983,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2378,7 +2278,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 17,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2426,7 +2326,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 28,
+    "remainingAttendeeCapacity": 25,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -2517,7 +2417,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 70,
-    "remainingAttendeeCapacity": 67,
+    "remainingAttendeeCapacity": 62,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2535,51 +2435,6 @@
     "url": "https://urbanaut.app/spot/the-edge-effect-18288",
     "keywords": [
       "Leisure",
-      "Live GIG",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "BLEND - Antarnaad Se Sam",
-    "description": "Antarnaad Se SamEvery dancer carries a rhythm within, one that plays long before the music begins and long after the applause fades. Antarnaad Se Sam is a Kathak dance drama that listens to that inner sound and follows it on a journey to the beat where everything finds its home. Join us for an evening of rhythm, story and reflection.Presented by Aangan at Shoonya In collaboration with Vidushi Ashka Desai (Director Founder of Udbhava Tarangini Art Foundation).",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D47A97662F9E4E83B314DCF19D9EABD8_converted_webp.webp"
-    ],
-    "startDate": "2026-12-19T19:30:00+05:30",
-    "endDate": "2026-12-19T20:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "4th Floor, B Block, Brahmananda Court, 37, Lal Bagh Main Rd, K.S. Garden, Raja Ram Mohanroy Extension, Sudhama Nagar, Bengaluru, Karnataka 560027, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9596437,
-        "longitude": 77.5873823
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 45,
-    "remainingAttendeeCapacity": 45,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 375.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Shoonya - Centre for Art and Somatic Practices",
-      "description": "An independent arts space in Bengaluru bringing together artists, communities and curious minds through performance, movement, music, conversations and experimentation. Whether it's a performance, a workshop or simply an encounter with something new, there's always something to discover at Shoonya.",
-      "url": "https://urbanaut.app/partner/shoonya-centre-for-art-and-somatic-practices",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DF4BAB3BA37F42D2855042AA499FFABF_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/antarnaad-se-sam",
-    "keywords": [
       "Live GIG",
       "Art & culture",
       "URBANAUT"
@@ -2794,7 +2649,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 75,
-    "remainingAttendeeCapacity": 54,
+    "remainingAttendeeCapacity": 40,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2821,7 +2676,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Pitch a Book: Queer Edition!",
-    "description": "Pitch a book: Queer Edition.A large part of being queer is understanding how you fit in an otherwise heteronormative, cisgender-centric world. A part of this understanding can come through reading. Sometimes a book puts into words an undefinable feeling, or changes your perspective about ideas that seem given. Another way of understanding your queerness is through community. Come tell us what text is your field guide to queerness, and why it matters to you. Listen to other people tell you why a book, or short story matters to them.You can make a PPT or just pitch a book without one. The event is open to queer people and allies, but we'd prefer for our allies to be a part of the audience. Bring a friend!Pitch a book: Queer Edition.A large part of being queer is understanding how you fit in an otherwise heteronormative, cisgender-centric world. A part of this understanding can come through reading. Sometimes a book puts into words an undefinable feeling, or changes your perspective about ideas that seem given. Another way of understanding your queerness is through community. Come tell us what text is your field guide to queerness, and why it matters to you. Listen to other people tell you why a book, or short story matters to them.You can make a PPT or just pitch a book without one. The event is open to queer people and allies, but we'd prefer for our allies to be a part of the audience. Bring a friend!Happening on 5th December at 7 pm.⚠️ Disclaimer: This event is only accessible by stairs. By signing up and attending this event, you consent to being photographed and/or filmed. Photos and videos may be used for event documentation, promotional materials, marketing, social media, and other communications related to this event. If you do not wish to be photographed/filmed, please inform the coordinator on-site.",
+    "description": "Pitch a book: Queer Edition.A large part of being queer is understanding how you fit in an otherwise heteronormative, cisgender-centric world. A part of this understanding can come through reading. Sometimes a book puts into words an undefinable feeling, or changes your perspective about ideas that seem given. Another way of understanding your queerness is through community. Come tell us what text is your field guide to queerness, and why it matters to you. Listen to other people tell you why a book, or short story matters to them.You can make a PPT or just pitch a book without one. The event is open to queer people and allies, but we'd prefer for our allies to be a part of the audience. Bring a friend!Pitch a book: Queer Edition.A large part of being queer is understanding how you fit in an otherwise heteronormative, cisgender-centric world. A part of this understanding can come through reading. Sometimes a book puts into words an undefinable feeling, or changes your perspective about ideas that seem given. Another way of understanding your queerness is through community. Come tell us what text is your field guide to queerness, and why it matters to you. Listen to other people tell you why a book, or short story matters to them.You can make a PPT or just pitch a book without one. The event is open to queer people and allies, but we'd prefer for our allies to be a part of the audience. Bring a friend!Happening on 5th December at 7 pm.",
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/214F44788701405286ADCC4529658F2B_converted_webp.webp"
     ],
@@ -2840,7 +2695,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2944,7 +2799,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 46,
+    "remainingAttendeeCapacity": 45,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3011,59 +2866,6 @@
       "Food & drink",
       "Active",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Thanksgiving Chapter at Serious Slice",
-    "description": "The Thanksgiving Chapter at Serious Slice, Indiranagar brings the generosity of Thanksgiving to an Italian table, celebrating the pleasure of gathering, sharing and appreciating the people around us. Inspired by Italian harvest flavours, our special à la carte menu brings together handmade pasta, thoughtfully crafted pizzas and the comfort of a Thanksgiving meal.📅 26 November–6 December 2026📍 Serious Slice, IndiranagarWhether it’s a family meal or a long-overdue catch-up with friends, settle in for good food and familiar company. Pass the plates around, stay for dessert and take a little more time around the table.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/AC93C61D0C6B4CE49BE84DA928C35521_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/715BBA30D86B48958F1AF4E248AE8D59_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C25D6250303B450682526CE78FA8ADD6_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/04A437E86D844D738FD79B0EE5D341FF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/956D0DA9614241DE8071219BD0181CE8_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2CFAEEAB5CA8484D8E0F25E41153EA3C_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4D513F732B464460A45D1CB4D9C28B91_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6EA073101327448DA4D26815F9451DEC_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CA0822B06A514067ADB45481AEE3BE7C_converted_webp.webp"
-    ],
-    "startDate": "2026-12-02T12:00:00+05:30",
-    "endDate": "2026-12-02T23:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "1st Floor, 598/1, 12th Main Rd, 7th Cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9704984,
-        "longitude": 77.6433917
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 100,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Serious Slice",
-      "description": null,
-      "url": "https://urbanaut.app/partner/serious-slice",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/959DEA7E6AF24E67AB83FE363F1AF043_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-thanksgiving-chapter-at-serious-slice#2026-12-02T1200",
-    "keywords": [
-      "Leisure",
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -3494,7 +3296,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 9,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -3539,7 +3341,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 77,
+    "remainingAttendeeCapacity": 75,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3753,7 +3555,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 332,
+    "remainingAttendeeCapacity": 316,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3803,7 +3605,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 332,
+    "remainingAttendeeCapacity": 316,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3849,12 +3651,12 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 1,
+    "maximumAttendeeCapacity": 67,
+    "remainingAttendeeCapacity": 45,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": 500.0,
+      "price": 700.0,
       "availability": "LimitedAvailability",
       "priceCurrency": "INR"
     },
@@ -3899,12 +3701,12 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 70,
-    "remainingAttendeeCapacity": 45,
+    "maximumAttendeeCapacity": 77,
+    "remainingAttendeeCapacity": 44,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": 500.0,
+      "price": 700.0,
       "availability": "LimitedAvailability",
       "priceCurrency": "INR"
     },
@@ -3921,52 +3723,6 @@
       "Wellness",
       "Eco Friendly",
       "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Bharatnatyam Recital | Heritage Beku",
-    "description": "🌺 Grace in Every Step: An Evening of Bharatnatyam 🌺Surrounded by the colours of the season, experience the timeless elegance of Bharatnatyam performed by Sumukhashree Kalaa Kuteera at the Cubbon Park Bandstand.   Through intricate rhythmic patterns, sculptural poses, and soulful expressions, this evening recital celebrates the deep-rooted beauty of Indian classical heritage in the heart of Bengaluru's green lung. Come unwind after a walk through the blooms and share in the joy of community and art!   Presented by Heritage Beku in association with the Department of Horticulture, Government of Karnataka.🗓️ Wednesday, 2 December 2026 | 4:00 – 5:00 PM📍 Cubbon Park Bandstand, BengaluruAll are welcome! 🌸❤️",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/00C9931B51314C0E98B51CF5ACD60310_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2F846D4F1C394A7189878A8331EA5CB0_converted_webp.webp"
-    ],
-    "startDate": "2026-12-02T16:00:00+05:30",
-    "endDate": "2026-12-02T17:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Band stand, Cubbon Park Rd, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9767034,
-        "longitude": 77.59394139999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 49,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Cubbon Park Bandstand | Heritage Beku",
-      "description": "https://www.heritagebeku.com/",
-      "url": "https://urbanaut.app/partner/cubbon-park-bandstand-heritage-beku",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0FA8AED134194217AFCBBF46464FD68B_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/bharatnatyamrecital",
-    "keywords": [
-      "History & heritage",
-      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -3994,7 +3750,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 48,
+    "remainingAttendeeCapacity": 47,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4388,7 +4144,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4588,7 +4344,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 19,
+    "remainingAttendeeCapacity": 17,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -4911,16 +4667,15 @@
     "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Design Thinking Bootcamp",
-    "description": "About the eventA 2-day, 14-hour immersive Design Thinking Bootcamp led by Vishal Mimani, designed for anyone who wants to become better at understanding problems, generating ideas and creating human-centered solutions.Forget passive learning. Over two action-packed days working on real-world challenges and learning through hands-on activities, collaboration and experimentation. You will discover how to move beyond assumptions, ask better questions, uncover real user needs and turn insights into solutions that actually matter.Agenda: Day 1:Welcome & Icebreaker activitySection 1: Design is more than you think (Design is not decoration...It is problem-solving)Section 2: Design Begins before the object (Before the solution,there is a problem)Section 3: Cleverness against constraint (Do constraints killcreativity or trigger it?)Section 4: The architecture of Scale (Can a good ideawork at scale?)Section 5: When design starts designing us (The invisibleinfluence of design)Section 6: Connecting the dots (A moment to reflect)Section 7: Application ChallengeAgenda: Day 2:Review of Day 1Section 8: Design Thinking - A way of thinkingSection 9: The methodology - Empathize, Define, Ideate, Prototype, Test (Double Diamond Design Process)Section 10: Design Thinking ExamplesSection 11: Case StudyPresentations & closureBy the end of two days, you will think about problems differently. You will learn to set aside assumptions, ask sharper questions and uncover what people really need, then turn those insights into ideas and solutions that matter. Through hands-on challenges, teamwork and experimentation, you will practise the full Design Thinking process of Empathize, Define, Ideate, Prototype and Test, so you can reuse it at work, in your business or in everyday life. You will leave with a clear method, a workbook and learning resources to keep applying it, and no prior experience is needed.Takeaways:1. The Design Thinker`s Learning Resources + Workbook2. Certificate of Participation3. Choice to join our exclusive Design Thinking WhatsApp communityIncludes: Lunch, Light Snacks, BeveragesOrganised by: Vantage Point 78 by Primate Advisory",
+    "description": "A 2-day, 14-hour immersive Design Thinking Bootcamp led by Vishal Mimani, designed for anyone who wants to become better at understanding problems, generating ideas and creating human-centered solutions.Forget passive learning. Over two action-packed days working on real-world challenges and learning through hands-on activities, collaboration and experimentation. You will discover how to move beyond assumptions, ask better questions, uncover real user needs and turn insights into solutions that actually matter.Agenda: Day 1:-Welcome & Icebreaker activitySection 1: Design is more than you think: Design is not decoration...It is problem-solvingSection 2: Before the solution, there is a problemSection 3: Do constraints kill creativity or trigger it?Section 4: Can a good idea work at scale?Section 5: When design starts designing us: The invisibleinfluence of designSection 6: Connecting the dots: A moment to reflectSection 7: Application ChallengeAgenda: Day 2:-Review of Day 1Section 8: Design Thinking: A way of thinkingSection 9: The methodology: Double Diamond Design ProcessSection 10: Examples: How Design Thinking was turned into strategy for successSection 11: Case Study: For a hands-on expereince-Presentations & closureBy the end of two days, you will think about problems differently. You will learn to set aside assumptions, ask sharper questions and uncover what people really need, then turn those insights into ideas and solutions that matter. Through hands-on challenges, teamwork and experimentation, you will practise the full Design Thinking process of Empathize, Define, Ideate, Prototype and Test, so you can reuse it at work, in your business or in everyday life. You will leave with a clear method, a workbook and learning resources to keep applying it, and no prior experience is needed.Takeaways:1. The Design Thinker`s Learning Resources + Workbook2. Certificate of Participation3. Choice to join our exclusive Design Thinking WhatsApp communityIncludes: Lunch, Light Snacks, BeveragesOrganised by: Vantage Point 78 by Primate Advisory",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/E71E693DE467491EBB4B54DB7143EED3_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6D706AD507004DA88741FD2B9DA18098_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4B39F1C2D9424C13A86DD6E896D216BD_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/B856FAA395504AFDA80D8095D1193D4F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BE1F562E87F8415AB3CC78046BD8A299_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/9764C071A57B4181B171E62F8AA3207D_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8494CF96A4C7405996FAE237043613A4_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/BD2C2948E52C41F78E5B3A0093B097AE_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/773CA84ACBF0439F89D04C00F7F1C2FA_converted_webp.webp"
     ],
-    "startDate": "2026-12-05T10:30:00+05:30",
-    "endDate": "2026-12-05T17:30:00+05:30",
+    "startDate": "2027-01-09T10:30:00+05:30",
+    "endDate": "2027-01-09T17:30:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -4933,8 +4688,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 7,
-    "remainingAttendeeCapacity": 7,
+    "maximumAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 20,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -4949,7 +4704,7 @@
       "url": "https://urbanaut.app/partner/primateadvisory",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5AB16B8D6CA4457C86E07CEC29D276D3_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/design-thinking-bootcamp#2026-12-05T1030",
+    "url": "https://urbanaut.app/spot/design-thinking-bootcamp#2027-01-09T1030",
     "keywords": [
       "Workshop",
       "URBANAUT"
@@ -4959,16 +4714,15 @@
     "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Design Thinking Bootcamp",
-    "description": "About the eventA 2-day, 14-hour immersive Design Thinking Bootcamp led by Vishal Mimani, designed for anyone who wants to become better at understanding problems, generating ideas and creating human-centered solutions.Forget passive learning. Over two action-packed days working on real-world challenges and learning through hands-on activities, collaboration and experimentation. You will discover how to move beyond assumptions, ask better questions, uncover real user needs and turn insights into solutions that actually matter.Agenda: Day 1:Welcome & Icebreaker activitySection 1: Design is more than you think (Design is not decoration...It is problem-solving)Section 2: Design Begins before the object (Before the solution,there is a problem)Section 3: Cleverness against constraint (Do constraints killcreativity or trigger it?)Section 4: The architecture of Scale (Can a good ideawork at scale?)Section 5: When design starts designing us (The invisibleinfluence of design)Section 6: Connecting the dots (A moment to reflect)Section 7: Application ChallengeAgenda: Day 2:Review of Day 1Section 8: Design Thinking - A way of thinkingSection 9: The methodology - Empathize, Define, Ideate, Prototype, Test (Double Diamond Design Process)Section 10: Design Thinking ExamplesSection 11: Case StudyPresentations & closureBy the end of two days, you will think about problems differently. You will learn to set aside assumptions, ask sharper questions and uncover what people really need, then turn those insights into ideas and solutions that matter. Through hands-on challenges, teamwork and experimentation, you will practise the full Design Thinking process of Empathize, Define, Ideate, Prototype and Test, so you can reuse it at work, in your business or in everyday life. You will leave with a clear method, a workbook and learning resources to keep applying it, and no prior experience is needed.Takeaways:1. The Design Thinker`s Learning Resources + Workbook2. Certificate of Participation3. Choice to join our exclusive Design Thinking WhatsApp communityIncludes: Lunch, Light Snacks, BeveragesOrganised by: Vantage Point 78 by Primate Advisory",
+    "description": "A 2-day, 14-hour immersive Design Thinking Bootcamp led by Vishal Mimani, designed for anyone who wants to become better at understanding problems, generating ideas and creating human-centered solutions.Forget passive learning. Over two action-packed days working on real-world challenges and learning through hands-on activities, collaboration and experimentation. You will discover how to move beyond assumptions, ask better questions, uncover real user needs and turn insights into solutions that actually matter.Agenda: Day 1:-Welcome & Icebreaker activitySection 1: Design is more than you think: Design is not decoration...It is problem-solvingSection 2: Before the solution, there is a problemSection 3: Do constraints kill creativity or trigger it?Section 4: Can a good idea work at scale?Section 5: When design starts designing us: The invisibleinfluence of designSection 6: Connecting the dots: A moment to reflectSection 7: Application ChallengeAgenda: Day 2:-Review of Day 1Section 8: Design Thinking: A way of thinkingSection 9: The methodology: Double Diamond Design ProcessSection 10: Examples: How Design Thinking was turned into strategy for successSection 11: Case Study: For a hands-on expereince-Presentations & closureBy the end of two days, you will think about problems differently. You will learn to set aside assumptions, ask sharper questions and uncover what people really need, then turn those insights into ideas and solutions that matter. Through hands-on challenges, teamwork and experimentation, you will practise the full Design Thinking process of Empathize, Define, Ideate, Prototype and Test, so you can reuse it at work, in your business or in everyday life. You will leave with a clear method, a workbook and learning resources to keep applying it, and no prior experience is needed.Takeaways:1. The Design Thinker`s Learning Resources + Workbook2. Certificate of Participation3. Choice to join our exclusive Design Thinking WhatsApp communityIncludes: Lunch, Light Snacks, BeveragesOrganised by: Vantage Point 78 by Primate Advisory",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/E71E693DE467491EBB4B54DB7143EED3_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6D706AD507004DA88741FD2B9DA18098_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4B39F1C2D9424C13A86DD6E896D216BD_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/B856FAA395504AFDA80D8095D1193D4F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BE1F562E87F8415AB3CC78046BD8A299_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/9764C071A57B4181B171E62F8AA3207D_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8494CF96A4C7405996FAE237043613A4_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/BD2C2948E52C41F78E5B3A0093B097AE_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/773CA84ACBF0439F89D04C00F7F1C2FA_converted_webp.webp"
     ],
-    "startDate": "2026-12-06T10:30:00+05:30",
-    "endDate": "2026-12-06T17:30:00+05:30",
+    "startDate": "2027-01-10T10:30:00+05:30",
+    "endDate": "2027-01-10T17:30:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -4981,8 +4735,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 7,
-    "remainingAttendeeCapacity": 7,
+    "maximumAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 20,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -4997,7 +4751,7 @@
       "url": "https://urbanaut.app/partner/primateadvisory",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5AB16B8D6CA4457C86E07CEC29D276D3_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/design-thinking-bootcamp#2026-12-06T1030",
+    "url": "https://urbanaut.app/spot/design-thinking-bootcamp#2027-01-10T1030",
     "keywords": [
       "Workshop",
       "URBANAUT"
@@ -5299,9 +5053,97 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Amrito Sandhane",
+    "description": "Amrito Sandhane (In search of ultimate fulfillment)A  soul sits by the ocean- in search of knowledge, striving to understand the real meaning of life of a woman in this world. She listens to the waves, looks at the designs drawn on the sand as she knows, on earth, human beings have been connected by the oceans. Faint voices telling compelling stories coming from the shores of other seas, other bounds of the world , transcending the barriers of space and time. She is captivated by three lesser told tales , excavated out from ancient mythologies - showcasing great intellectual power, agency and entrepreneurship of three indomitable women - Oenone of Iliad; Ariadne, the supreme maiden of weaves and mazes; and Dido, the founder queen of Carthage. At the end, she reflects, rejoices at the glory and success of these great women, empathises with their tragedies and connects with their souls to find the true meaning of mortal life.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/CFD2887715B84E05802EEE9143435A74_converted_webp.webp"
+    ],
+    "startDate": "2027-02-28T15:30:00+05:30",
+    "endDate": "2027-02-28T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "262, Kamaraj Rd, Shivaji Nagar, Bengaluru, Karnataka 560042, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.983484,
+        "longitude": 77.61101699999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 35,
+    "remainingAttendeeCapacity": 35,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 300.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "ENaD",
+      "description": "ENaD - Ekti Natoker Dol. We are one of the most popular Bengali theatre group in Bengaluru, Karnataka. We operate under a Registered society called SEPAI (Society for Energizing Performing Arts among every Indian); We also started a branch in Kolkata",
+      "url": "https://urbanaut.app/partner/enad",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/8E9B56CC2C494B29A59712DACA03CEBB_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/amrito-sandhane#2027-02-28T1530",
+    "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Amrito Sandhane",
+    "description": "Amrito Sandhane (In search of ultimate fulfillment)A  soul sits by the ocean- in search of knowledge, striving to understand the real meaning of life of a woman in this world. She listens to the waves, looks at the designs drawn on the sand as she knows, on earth, human beings have been connected by the oceans. Faint voices telling compelling stories coming from the shores of other seas, other bounds of the world , transcending the barriers of space and time. She is captivated by three lesser told tales , excavated out from ancient mythologies - showcasing great intellectual power, agency and entrepreneurship of three indomitable women - Oenone of Iliad; Ariadne, the supreme maiden of weaves and mazes; and Dido, the founder queen of Carthage. At the end, she reflects, rejoices at the glory and success of these great women, empathises with their tragedies and connects with their souls to find the true meaning of mortal life.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/CFD2887715B84E05802EEE9143435A74_converted_webp.webp"
+    ],
+    "startDate": "2027-02-28T18:30:00+05:30",
+    "endDate": "2027-02-28T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "262, Kamaraj Rd, Shivaji Nagar, Bengaluru, Karnataka 560042, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.983484,
+        "longitude": 77.61101699999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 35,
+    "remainingAttendeeCapacity": 35,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 300.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "ENaD",
+      "description": "ENaD - Ekti Natoker Dol. We are one of the most popular Bengali theatre group in Bengaluru, Karnataka. We operate under a Registered society called SEPAI (Society for Energizing Performing Arts among every Indian); We also started a branch in Kolkata",
+      "url": "https://urbanaut.app/partner/enad",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/8E9B56CC2C494B29A59712DACA03CEBB_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/amrito-sandhane#2027-02-28T1830",
+    "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "GFT: December Edition in Bangalore",
-    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at NLSIU Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
+    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/FA7858A3066A4795B400F9C8F507AA22_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/EE8D9369F54245B8AC8048A0D31C9808_converted_webp.webp",
@@ -5348,7 +5190,7 @@
     "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "GFT: December Edition in Bangalore",
-    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at NLSIU Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
+    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/FA7858A3066A4795B400F9C8F507AA22_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/EE8D9369F54245B8AC8048A0D31C9808_converted_webp.webp",
@@ -5395,7 +5237,7 @@
     "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "GFT: December Edition in Bangalore",
-    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at NLSIU Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
+    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/FA7858A3066A4795B400F9C8F507AA22_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/EE8D9369F54245B8AC8048A0D31C9808_converted_webp.webp",
@@ -5461,7 +5303,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -6944,7 +6786,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7120,7 +6962,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 979,
+    "remainingAttendeeCapacity": 961,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7165,7 +7007,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 979,
+    "remainingAttendeeCapacity": 961,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7210,7 +7052,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 979,
+    "remainingAttendeeCapacity": 961,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7392,7 +7234,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
+    "remainingAttendeeCapacity": 49,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -7623,7 +7465,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 2000,
+    "remainingAttendeeCapacity": 1998,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7668,7 +7510,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 2000,
+    "remainingAttendeeCapacity": 1998,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7774,6 +7616,52 @@
     "url": "https://urbanaut.app/spot/the-year-end-edit",
     "keywords": [
       "Virtual",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Table No. 10: Christmas Brunch",
+    "description": "Ten strangers. One table. A soundtrack of shared stories.Table No. 10 is coming to Whitefield! Hosted by The Drawing Room Club × The Locatr, it's a social dining experience bringing strangers together over good food and thoughtfully designed experiences.No networking. No awkward introductions. Just long-table dining over three courses and an unexpected way to meet people.This Edition: The Soundtrack of UsWhat if, instead of introducing ourselves through what we do, we introduced ourselves through the music we love?This Christmas, we're bringing together an intimate group of strangers at 33 & Brew for an afternoon of music, festive food and meaningful conversations.Explore a collection of vinyl records, from timeless classics to familiar favourites. Pick a record, share the memory behind a song, discover someone else's musical world and perhaps find a new favourite along the way.Between courses, we'll explore the role music plays in our lives through thoughtfully curated conversations and interactive experiences. From songs that take us back to our childhood to albums that have accompanied us through different chapters of life, every track has a story waiting to be told.We'll bring the afternoon to a close with a special Christmas wish exchange — a little something to carry home from a table that began with strangers.This Table Is for You If…You love discovering music beyond your usual playlist.You enjoy meeting people outside your usual circle and miss conversations that don't begin with “So, what do you do?”You simply want to celebrate Christmas a little differently this year.Come on your own or bring a friend. You don't have to be a vinyl enthusiast or a music expert to belong at this table.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/68422C67168B4E039783528DC419F579_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/20C9E24709B444CA8DF990F19BF04D19_converted_webp.webp"
+    ],
+    "startDate": "2026-12-13T12:00:00+05:30",
+    "endDate": "2026-12-13T15:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Prestige Technostar, Doddanakundi Industrial Area 2, Phase 1, Doddanekkundi, Bengaluru, Karnataka 560048, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJFxk0sjMRrjsRCHhkJ2G9Nzw",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9728271,
+        "longitude": 77.71116860000001
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 25,
+    "remainingAttendeeCapacity": 25,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1999.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Drawing Room",
+      "description": "Welcome to The Drawing Room, a delightful gathering of art lovers, travel enthusiasts and wellness seekers. Here, we share experiences and embark on journeys together.",
+      "url": "https://urbanaut.app/partner/thedrawingroom",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/3AB69D423A3741E4B6FEF64317072F8B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/tableno10",
+    "keywords": [
+      "Food & drink",
       "URBANAUT"
     ]
   }
