@@ -1953,11 +1953,13 @@ SET
   event_json = json_set(
     event_json,
     '$.keywords',
-    (
-      SELECT json_group_array(value)
-      FROM (
-        SELECT value FROM json_each(event_json, '$.keywords')
-        GROUP BY value ORDER BY min(key)
+    json(
+      (
+        SELECT json_group_array(value)
+        FROM (
+          SELECT value FROM json_each(event_json, '$.keywords')
+          GROUP BY value ORDER BY min(key)
+        )
       )
     )
   )
