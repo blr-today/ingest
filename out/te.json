@@ -432,5 +432,104 @@
     ],
     "startDate": "2026-12-19T20:00:00+05:30",
     "url": "https://www.total-environment.com/music-and-events/amritha-thankachy-live-hyd"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "description": "Featuring some of India’s accomplished jazz musicians, the ensemble captures\nthe spirit of Brazilian carnival through intricate arrangements, expressive\nsolos and captivating rhythmic interplay.  \n  \nThis New Year’s Eve, Sambucáda brings an exhilarating performance to the\nstage, where the warmth of Brazilian melodies meets the spontaneity of jazz.\nFrom breezy bossa nova to pulsating samba rhythms, the music invites you to\nmove, dance and immerse yourself in the celebration.",
+    "eventStatus": "EventScheduled",
+    "image": "https://totalenv.blob.core.windows.net/te-music-events/Images/sambucada_AC105.jpg",
+    "keywords": [
+      "Bossa Nova ",
+      "Brazilian Jazz",
+      "Samba ",
+      "WINDMILLS"
+    ],
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "India",
+        "addressLocality": "Whitefield",
+        "streetAddress": "Windmills, 6th Floor, 331, Road 5B, EPIP ZoneBangalore"
+      },
+      "name": "Windmills Craftworks"
+    },
+    "name": "Windmills Music Night - Sambucáda-BLR",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Standing",
+        "price": null,
+        "priceCurrency": "INR"
+      },
+      {
+        "@type": "Offer",
+        "name": "Seating",
+        "price": null,
+        "priceCurrency": "INR"
+      }
+    ],
+    "performer": [
+      {
+        "@type": "MusicGroup",
+        "description": "Inspired by the musical traditions of Brazil, Goa-based ensemble Sambucáda brings together the infectious rhythms of samba, the melodic elegance of bossa nova and the improvisational freedom of jazz.",
+        "image": "https://totalenv.blob.core.windows.net/te-music-event-artists/Images/sambucada_978D4.jpg",
+        "name": "Sambucáda",
+        "url": "https://www.youtube.com/watch?v=btvoyq7lSiw "
+      }
+    ],
+    "startDate": "2026-12-31T21:30:00+05:30",
+    "url": "https://www.total-environment.com/music-and-events/sambucada-blr"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "description": "Performing as a five-piece ensemble this New Year’s Eve, Pink Moss moves\neffortlessly between the mellow textures of neo-soul and the irresistible\ngrooves of funk, promising an evening of musical discovery, improvisation and\ninfectious energy.  \n  \nCelebrate New Year’s Eve at Windmills Craftworks with infectious grooves,\nspecially curated food and beverages, and an intimate live music experience.",
+    "eventStatus": "EventScheduled",
+    "image": "https://totalenv.blob.core.windows.net/te-music-events/Images/pink_moss_293BC.jpg",
+    "keywords": [
+      "Alternative R&B",
+      "Neo Soul ",
+      "Funk",
+      "Afro-Pop",
+      "WINDMILLS"
+    ],
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "India",
+        "addressLocality": "Raheja Commerzone",
+        "streetAddress": "Windmills Craftworks, Raheja Commerzone, Knowledge City, Rai Durg, Hyderabad - 500032Hyderabad"
+      },
+      "name": "Windmills Craftworks"
+    },
+    "name": "Windmills Music Night - Pink Moss - HYD",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Standing",
+        "price": null,
+        "priceCurrency": "INR"
+      },
+      {
+        "@type": "Offer",
+        "name": "Seating",
+        "price": null,
+        "priceCurrency": "INR"
+      }
+    ],
+    "performer": [
+      {
+        "@type": "MusicGroup",
+        "description": "Emerging from Goa’s vibrant independent music scene, Pink Moss brings together musicians from diverse musical backgrounds, creating a sound that blends soulful vocals, rich jazz harmonies, infectious basslines and dynamic rhythms. Through original compositions such as Kenigol, Xathor and Shapeshift, the band explores contemporary musical expressions, occasionally weaving Assamese lyricism into its repertoire.",
+        "image": "https://totalenv.blob.core.windows.net/te-music-event-artists/Images/pink_moss_A87E2.jpg",
+        "name": "Pink Moss",
+        "url": "https://www.youtube.com/watch?v=2Lbd4rLPzeY "
+      }
+    ],
+    "startDate": "2026-12-31T21:30:00+05:30",
+    "url": "https://www.total-environment.com/music-and-events/pink-moss-hyd"
   }
 ]
