@@ -70,7 +70,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -166,7 +166,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 14,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -240,62 +240,6 @@
       "Local",
       "Walking Tour",
       "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "NRI / Ex-NRI Homecoming Brunch & Meetup",
-    "description": "People ask me about this one all year.Every homecoming season, a room fills up in Bengaluru with people who know what it's like to live between two countries. The ones who moved back. The ones home for a few weeks, running between family lunches and old friends. For two hours over brunch, everyone at the table gets it: what worked abroad, what didn't, and what nobody warned you about coming home.It's back. Saturday, December 5, 12:30 to 2:30 PM, at the Oberoi. 40 seats.Who comesPast brunches have drawn about 40 people each time: founders and C-suite folks, and people from Google, Meta, JPMorgan, Apple, Deloitte, and places like them. All ages, from people who landed last month to people who came back in 2019 and are still figuring it out. People have made friends here. A few found co-founders. A few found jobs. Most people come alone.The afternoonIntros as you arrive then real conversation over a five-staover a five-star Oberoi brunch: life across borders, and the money questions nobody explains. Our sponsors, International Money Matters, get five minutes, no jargon, no selling. There's time to write down a few ideas, open networking, and one reflection moment you'll low-key love.The theme is Money, so dress UP. Saris, sequins, gowns. Go all out. How to get inYou apply, we read every application, and we keep the room at 40. Early bird is Rs 1,499 (UPI) or $17 (USD) until November 28, 11:59 PM. Your ticket covers the brunch (worth Rs 3,500 on its own), non-alcoholic beverages, and entry to the private WhatsApp community, which you can only join through these events.Registration closes a day before the event, or earlier if the seats fill. Tickets are non-refundable.Hosted by me, Nupur (@nupur.nri), ex-Googler, author and NRI transition consultant, with International Money Matters. Join us for a gathering of ex-NRIs and visiting NRIs -- people who lived in SF, NY, London, Singapore, and beyond. We had fantastic events in BLR and BOM, and now we’re bringing the magic to BLR again. Why you should come:IRL >>> URL these daysMeet VCs, Founders and high-impact global Indians. People have found friends and jobs in these meetups!Get access to an exclusive WhatsApp Community with high-impact NRIs and Ex-NRIs, founders and VC’sLunch >>> networking. Food & Beverages from Oberoi brings to you a curated set of dishes for lunch.You have to have had been an NRI or a current NRI to attend. Those who haven't lived abroad are welcome to attend the 'Move Abroad' sessions.Event Partner: International Money Matters https://www.immpl.com/",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2696C960557E475D98219F72C4D33CF7_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5ED700A1CB5842988B54A970010E797F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/653C8C8A55C145449FC128C3DBE4448A_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C49936EC2AA7435C818A5107EFF1857E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/DADD835F04B5496A9309168DAF650A48_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0FEEFE800A42484793A0B3CB7F20C1A4_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/512AA666CE6241DC900062E0A718D2D7_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/70FBBDCDB6DD4713A07710028802BBFF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CE64297218674054AAF228DB4026A97F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/753F55B2C9264936B2CB302102D2FCE5_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T12:30:00+05:30",
-    "endDate": "2026-12-05T14:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "37-39, Mahatma Gandhi Rd, Yellappa Garden, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560001, India",
-      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJGdo6XIMWrjsR27K3QpD1ZXA",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9736048,
-        "longitude": 77.6184025
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 10,
-    "remainingAttendeeCapacity": 10,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2499.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "NRI Compass",
-      "description": "Nupur has been helping NRIs and Indians make decisions on where to live and how to create a better life for themselves.",
-      "url": "https://urbanaut.app/partner/nupurnri",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/7C59A0F185EF4F9E8163A908341973F6_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/nri-and-ex-nri-homecoming-brunch",
-    "keywords": [
-      "Leisure",
-      "Premium",
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -443,56 +387,6 @@
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/37AE79BCF8024FBC96A8B8C985D59420_converted_webp.webp"
     },
     "url": "https://urbanaut.app/spot/malleshwaram-heritage-walk",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Warrior Sufi Saints",
-    "description": "\"This is a guided heritage walk focused on the warrior Sufi saints of Bengaluru.The walk explores how Sufi saints were not only spiritual figures, but also protectors of communities, mediators in conflicts, and active participants in the social life of the city.Through this trail, participants will:- Visit multiple historic dargahs in central Bengaluru- Learn who these saints were and why they mattered- Understand how faith, trade, bazaars, and daily city life were closely connected- See parts of Bengaluru that most people pass through but never truly noticeThe walk uses storytelling, history, and local context to explain how these Sufi spaces shaped neighbourhoods like Halasuru and KR Market.This is a historical and cultural exploration of the city through the lens of Sufi traditions.The trail is designed for people who are curious about Bengaluru’s layered past and want to understand the city beyond landmarks.\"",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A656BF20E5B245A6AE9F8BE0E85D34BB_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CEC4C7CBCE844695AB2A1353813A3F2E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7BEF4BBEC27740D0A89BDE4E2F7B9168_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BD300C2770084BA2904CD78640D3F505_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C5A98EDB0CB0402AA711C639714C8A87_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T11:00:00+05:30",
-    "endDate": "2026-12-05T14:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Nagarathpete, Bengaluru, Karnataka 560002, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9662107,
-        "longitude": 77.581944
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 15,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 900.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bengaluru Prayana",
-      "description": "Bengaluru Prayana was created to position Bengaluru as a cultural and heritage destination. Our mission is to highlight the city’s rich history, layered identity, and everyday diversity beyond its modern image.",
-      "url": "https://urbanaut.app/partner/bengaluru-prayana",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/37AE79BCF8024FBC96A8B8C985D59420_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/warrior-sufi-saints",
     "keywords": [
       "Walking Tour",
       "History & heritage",
@@ -660,7 +554,7 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/047E40A709B6493BB28CB75F1533EDF9_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/2948FD5E0D9244968D07EB6E11EC0DE6_converted_webp.webp"
     ],
-    "startDate": "2026-12-11T04:30:00+05:30",
+    "startDate": "2026-12-11T16:30:00+05:30",
     "endDate": "2026-12-11T19:00:00+05:30",
     "location": {
       "@type": "Place",
@@ -797,107 +691,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Fraser town heritage walk.",
-    "description": "WE'RE BACK! 🎉After a 3-year hiatus (thanks to BBMP for tearing up the roads and pavements! 😅), our much-loved Fraser Town Heritage Walk finally returns.Step into the leafy avenues of Bengaluru's historic Cantonment and discover a side of the city that often goes unnoticed. Wander through Frazer Town & Coles park as we uncover the stories of the remarkable people and institutions that helped shape modern Bengaluru.Along the way, we'll visit a historic church, a legendary bakery, a heritage school and a traditional mutt, each revealing a different chapter of the Cantonment's rich multicultural past. We'll also explore the enduring legacy of the Anglo-Indian community and their immense contributions to Bengaluru's food, education and heritage.There's far more to this neighbourhood than meets the eye—which is why this is just Part One. A second edition is already in the works!To round off the morning, enjoy a specially curated traditional breakfast prepared in a local Muslim home—a rare and delicious glimpse into the Cantonment's culinary heritage.Come walk the quieter, greener side of Bengaluru with us and discover stories hidden in plain sight.🎟️ Seats are limited. Book early to avoid disappointment!",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/104838B55B4E418FBE8FC260F0635756_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F65AD6D787BA41F1B9DB8926543BED4C_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6630BB680CC54ABCA82EFBBED98D2458_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/E2CA2B45A1D24E7C8EEEFA9C5CDBC45F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/24119747D69A4FDBA14E8E872D879D31_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C45D6954BC804DA68C18FF0A80B3027A_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T08:00:00+05:30",
-    "endDate": "2026-12-05T11:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.998681,
-        "longitude": 77.615444
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 15,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 750.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bengaluru by foot",
-      "description": "Heritage, food & architectural walks in Bangalore.",
-      "url": "https://urbanaut.app/partner/benbyfoot",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/27C2FC7D16BA498E8A60DB4BA010AC49_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/fraser",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Reflective Thinking in young children",
-    "description": "A Virtual interactive, fun, safe and reflective space for children between ages 8-12. Its a 2 days, 90 mins each session on Friday and saturday, 4th and 5th of Dec 2026In the world of doing and performing, children loose the skill to just BE and pause to think about themselves. Reflective spaces,  moments and experience with self, help build self esteem, confidence and the skill to pause and make meaningful decisions based on lived experiences. Give your child the gift of learning to reflect on self before the end of this year. You will see how your child will feel and learn better with the experience. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2273EFB3A8EB41C78F305C5560EF39F8_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/911D5CA372384935B21D4776ABDF6019_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C746B3CBE4244961AFC9323E259AEA83_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7BE170933FBC471FBBDF1A64E1EE7C1F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A66EE13D216D4EA7A1AC4A6BFBE4DF02_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/97E56A0D4E084F999231E13DA67EB59F_converted_webp.webp"
-    ],
-    "startDate": "2026-12-04T18:00:00+05:30",
-    "endDate": "2026-12-04T19:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Bengaluru, Karnataka, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9628957,
-        "longitude": 77.57754
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 1000.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The_okspace",
-      "description": null,
-      "url": "https://urbanaut.app/partner/the_okspace",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/7931DB1946024839971180E7F111FC52_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/reflective-thinking-in-young-children#2026-12-04T1800",
-    "keywords": [
-      "Virtual",
-      "Workshop",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Reflective Thinking in young children",
     "description": "A Virtual interactive, fun, safe and reflective space for children between ages 8-12. Its a 2 days, 90 mins each session on Friday and saturday, 4th and 5th of Dec 2026In the world of doing and performing, children loose the skill to just BE and pause to think about themselves. Reflective spaces,  moments and experience with self, help build self esteem, confidence and the skill to pause and make meaningful decisions based on lived experiences. Give your child the gift of learning to reflect on self before the end of this year. You will see how your child will feel and learn better with the experience. ",
@@ -939,7 +732,7 @@
       "url": "https://urbanaut.app/partner/the_okspace",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/7931DB1946024839971180E7F111FC52_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/reflective-thinking-in-young-children#2026-12-05T1800",
+    "url": "https://urbanaut.app/spot/reflective-thinking-in-young-children",
     "keywords": [
       "Virtual",
       "Workshop",
@@ -1078,7 +871,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1918,
+    "remainingAttendeeCapacity": 1916,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1372,7 +1165,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 170,
-    "remainingAttendeeCapacity": 66,
+    "remainingAttendeeCapacity": 60,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1978,51 +1771,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/A77A6B7AA6B341DF92514524C66A7B32_converted_webp.webp"
     ],
-    "startDate": "2026-12-04T21:30:00+05:30",
-    "endDate": "2026-12-04T23:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Windmills Craftworks",
-      "address": "6th Floor, Craftworks, 331, 5B Rd, Shivaji Nagar, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9825325,
-        "longitude": 77.7217732
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2358.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Windmills Craftworks",
-      "description": null,
-      "url": "https://urbanaut.app/partner/windmills-craftworks",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/F0E4EDFF616140FEB4A1A9CC729F1F5D_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/amritha-thankachy-live#2026-12-04T2130",
-    "keywords": [
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Amritha Thankachy Live!",
-    "description": "Amritha Thankachy is a versatile vocalist whose musical journey began at the age of six with Indian classical music. Trained under renowned gurus Smt. Ranjani and Gayathri, she later explored opera at A.R. Rahman’s KM Music Conservatoire in Chennai, broadening her vocal repertoire and artistic perspective. Rooted in Indian classical traditions while embracing contemporary influences, Amritha approaches music as a space for exploration and reinvention. Her debut single, Afterword (2020), brought together Bharathiyaar’s poetry and contemporary composition, reflecting her distinctive musical sensibility. Through her performances and collaborations, she continues to explore the intersections of tradition and modern expression, creating a sound that is both rooted and forward-looking. Amritha Thankachy – Vocals  Ananthanarayanan – Keyboard Vishnu – Percussions Addie – Guitar ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A77A6B7AA6B341DF92514524C66A7B32_converted_webp.webp"
-    ],
     "startDate": "2026-12-05T21:30:00+05:30",
     "endDate": "2026-12-05T23:00:00+05:30",
     "location": {
@@ -2053,7 +1801,7 @@
       "url": "https://urbanaut.app/partner/windmills-craftworks",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/F0E4EDFF616140FEB4A1A9CC729F1F5D_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/amritha-thankachy-live#2026-12-05T2130",
+    "url": "https://urbanaut.app/spot/amritha-thankachy-live",
     "keywords": [
       "Music",
       "Food & drink",
@@ -2089,7 +1837,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 977,
+    "remainingAttendeeCapacity": 975,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2320,7 +2068,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 11,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -2340,51 +2088,6 @@
       "Leisure",
       "Live GIG",
       "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Ready. Set. Record.",
-    "description": "Not at ease on camera? Let's change that.This hands-on workshop is an opportunity to explore what it feels like to be in front of the camera, with guided coaching, movement and body-awareness exercises, and message practice.Each participant will get to record their own video and take home an edited 20–30 second video with a practical recording checklist.Who can attend: beginners, founders, professionals, aspiring creators and anyone interested in being on cameraWhat to bring: your smartphoneRegistration: FREERegister here: https://docs.google.com/forms/d/e/1FAIpQLSeU4EEN97uaKkEd9qldTnT-zNc9DfXYIBkPin6JkK775PWtpQ/viewform?usp=header",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/92AABD920FB846DF99BFB533F301A635_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T11:00:00+05:30",
-    "endDate": "2026-12-05T12:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "1&2 1ST CROSS, Hosur Main Road, Arekempanahalli, Wilson Garden, Bengaluru, Karnataka 560027, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9477311,
-        "longitude": 77.59378459999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 10,
-    "remainingAttendeeCapacity": 7,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Singularity Project",
-      "description": null,
-      "url": "https://urbanaut.app/partner/the-singularity-project",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/48C1C6E546FE47719D5220C7E2CDD48B_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/ready-set-record",
-    "keywords": [
-      "Workshop",
-      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -2456,7 +2159,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 11,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -2574,6 +2277,57 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Richards Town Heritage Trail",
+    "description": "Richards Town is more than its tree-lined streets and old bungalows. It is a neighbourhood shaped by colonial-era planning, historic institutions and communities whose stories continue to define its character.Join Bengaluru Prayana for a heritage walk exploring the history, architecture and changing social fabric of this fascinating part of Bangalore. Discover the stories behind its streets, learn how the neighbourhood has evolved over the years, and experience its old-world character through local stories and heritage homes.We will conclude the walk at aPaulogy, connecting the history of Richards Town with the art and memories of old Bangalore.Our terms and conditions - https://bengaluruprayana.com/terms-conditions-walks/",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D4003A3E99AC44F1BDBA49D314AD9BD0_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/2402F730F9B046199F46486E9D6538F1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1711E73E39C44448B05591BEE56F60F5_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/0DCF9BA74F1944089E00347AC628C9F0_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D150317058A34C2BAF2C2132DBF28E47_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/118F25D63D074DEBBEDDD75A22C6B652_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/2BBA8A08B4534BD8A01EC5755CA5D139_converted_webp.webp"
+    ],
+    "startDate": "2026-12-19T16:00:00+05:30",
+    "endDate": "2026-12-19T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Richards Town, Bengaluru, Karnataka, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.0054545,
+        "longitude": 77.6161788
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 20,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 900.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bengaluru Prayana",
+      "description": "Bengaluru Prayana was created to position Bengaluru as a cultural and heritage destination. Our mission is to highlight the city’s rich history, layered identity, and everyday diversity beyond its modern image.",
+      "url": "https://urbanaut.app/partner/bengaluru-prayana",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/37AE79BCF8024FBC96A8B8C985D59420_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/richards-town-heritage-trail",
+    "keywords": [
+      "Walking Tour",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "The Creative Hour",
     "description": "Come take refuge under The Creative HourThis the space to bring your project to life.the portfolio, the music, the design, the creative you’ve been planning.How it worksWe meet every 2nd and 4th saturday IRL. Each time, you share where your thing is at, the wins and the wobbles, and leave knowing what you’ll bring next time. The group remembers, checks in, and has your back till it’s real.We’re betting on you making something cool. and when it’s ready, we want people to see it. We host a showcase every few sessions so you can exhibit what you have created to an audiencewhat to bringYour project or idea, at whatever stage it’s in. Bring it to showcase your journey and your goal and share what you are working on.About People GardenA community for the curious. We host events where you make things, try something new, and find your tribe along the way. We’re big on play, and on giving people’s ideas a place to be seen. Hosting spaces for play and conversation since october 2025 (first as Beyond Small Talk).About the HostJatin is a marketer turned community host, and a bread enthusiast. He’s been building events since 2025, experimenting with spaces where play meets purpose.",
     "image": [
@@ -2641,8 +2395,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 75,
-    "remainingAttendeeCapacity": 23,
+    "maximumAttendeeCapacity": 125,
+    "remainingAttendeeCapacity": 64,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2688,7 +2442,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 9,
+    "remainingAttendeeCapacity": 3,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2861,59 +2615,6 @@
       "Food & drink",
       "Active",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Thanksgiving Chapter at Serious Slice",
-    "description": "The Thanksgiving Chapter at Serious Slice, Indiranagar brings the generosity of Thanksgiving to an Italian table, celebrating the pleasure of gathering, sharing and appreciating the people around us. Inspired by Italian harvest flavours, our special à la carte menu brings together handmade pasta, thoughtfully crafted pizzas and the comfort of a Thanksgiving meal.📅 26 November–6 December 2026📍 Serious Slice, IndiranagarWhether it’s a family meal or a long-overdue catch-up with friends, settle in for good food and familiar company. Pass the plates around, stay for dessert and take a little more time around the table.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/AC93C61D0C6B4CE49BE84DA928C35521_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/715BBA30D86B48958F1AF4E248AE8D59_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C25D6250303B450682526CE78FA8ADD6_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/04A437E86D844D738FD79B0EE5D341FF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/956D0DA9614241DE8071219BD0181CE8_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2CFAEEAB5CA8484D8E0F25E41153EA3C_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4D513F732B464460A45D1CB4D9C28B91_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6EA073101327448DA4D26815F9451DEC_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CA0822B06A514067ADB45481AEE3BE7C_converted_webp.webp"
-    ],
-    "startDate": "2026-12-04T12:00:00+05:30",
-    "endDate": "2026-12-04T23:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "1st Floor, 598/1, 12th Main Rd, 7th Cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9704984,
-        "longitude": 77.6433917
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 100,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Serious Slice",
-      "description": null,
-      "url": "https://urbanaut.app/partner/serious-slice",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/959DEA7E6AF24E67AB83FE363F1AF043_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-thanksgiving-chapter-at-serious-slice#2026-12-04T1200",
-    "keywords": [
-      "Leisure",
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -3238,7 +2939,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 75,
+    "remainingAttendeeCapacity": 71,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3426,106 +3127,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "TROY  – Swalpa Build Maadi, Magic Maadi",
-    "description": "Swalpa Build Maadi, Magic Maadi!TROY Blocks at Bengaluru JatreStep into a world of creativity and imagination with TROY Blocks at Bengaluru Jatre, a 10 day celebration of culture, community and togetherness.TROY invites children and families to experience the joy of hands on wooden block building. Explore, imagine and create unique structures using open ended wooden blocks. There are no instructions or fixed designs. Just endless possibilities for creativity and fun. What to ExpectCreative Building ExperienceChildren of different ages can explore, experiment and build anything they imagine, from simple shapes to amazing structures.Screen Free PlayEnjoy meaningful, hands on play that encourages creativity, imagination, problem solving and teamwork.Fun for the Whole FamilyA welcoming space where children and parents can build, explore and enjoy creative moments together.Event DetailsBengaluru Jatre with free entryVenue: Kamaraj Rd, BengaluruDates: December 5 and 6Come along, pick up the blocks and create your own magic with TROY.Follow @troyblocks for updates.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C1CA3829CE204623801CE3A70C996E7D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D385FD3A82C84DC4AED85C71BC04CBA5_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C4AF33BE77F6405BBD40765B86497D3E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1C9994E18E774A3BB1D8FE76EE098A3D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4172377EDD5A4D43B3028C687D9674EF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/45A277C7C43C43BA900DC3C59BE9FC8C_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T12:00:00+05:30",
-    "endDate": "2026-12-05T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "319, Kamaraj Rd, FM Cariappa Colony, Sivanchetti Gardens, Bengaluru, Karnataka 560001, India",
-      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJC1ggOSYXrjsR4vmEvjnWqBY",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9752773,
-        "longitude": 77.60802869999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 199,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "TROY",
-      "description": "TROY creates mindful wooden toys that inspire creativity, imagination, and connection. Designed to be simple, natural, and enduring, they bring timeless joy to every generation.",
-      "url": "https://urbanaut.app/partner/troy",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/6FA4EB030B954F46AF59B4EBFBE13FD1_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/troy-swalpa-build-maadi-magic-maadi#2026-12-05T1200",
-    "keywords": [
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "TROY  – Swalpa Build Maadi, Magic Maadi",
-    "description": "Swalpa Build Maadi, Magic Maadi!TROY Blocks at Bengaluru JatreStep into a world of creativity and imagination with TROY Blocks at Bengaluru Jatre, a 10 day celebration of culture, community and togetherness.TROY invites children and families to experience the joy of hands on wooden block building. Explore, imagine and create unique structures using open ended wooden blocks. There are no instructions or fixed designs. Just endless possibilities for creativity and fun. What to ExpectCreative Building ExperienceChildren of different ages can explore, experiment and build anything they imagine, from simple shapes to amazing structures.Screen Free PlayEnjoy meaningful, hands on play that encourages creativity, imagination, problem solving and teamwork.Fun for the Whole FamilyA welcoming space where children and parents can build, explore and enjoy creative moments together.Event DetailsBengaluru Jatre with free entryVenue: Kamaraj Rd, BengaluruDates: December 5 and 6Come along, pick up the blocks and create your own magic with TROY.Follow @troyblocks for updates.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C1CA3829CE204623801CE3A70C996E7D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D385FD3A82C84DC4AED85C71BC04CBA5_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C4AF33BE77F6405BBD40765B86497D3E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1C9994E18E774A3BB1D8FE76EE098A3D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4172377EDD5A4D43B3028C687D9674EF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/45A277C7C43C43BA900DC3C59BE9FC8C_converted_webp.webp"
-    ],
-    "startDate": "2026-12-06T12:00:00+05:30",
-    "endDate": "2026-12-06T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "319, Kamaraj Rd, FM Cariappa Colony, Sivanchetti Gardens, Bengaluru, Karnataka 560001, India",
-      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJC1ggOSYXrjsR4vmEvjnWqBY",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9752773,
-        "longitude": 77.60802869999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 199,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "TROY",
-      "description": "TROY creates mindful wooden toys that inspire creativity, imagination, and connection. Designed to be simple, natural, and enduring, they bring timeless joy to every generation.",
-      "url": "https://urbanaut.app/partner/troy",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/6FA4EB030B954F46AF59B4EBFBE13FD1_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/troy-swalpa-build-maadi-magic-maadi#2026-12-06T1200",
-    "keywords": [
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "24k Tempo",
     "description": "Attention comrades! Fine tunes and java beans have taken over Gold’s Sarjapur to close out 2026. This December 5th, 24k Tempo is bringing together movement, music, and coffee.We kick off with a 45-minute Mobility Masterclass, before the decks go live for an hour-long morning Ateev is manning the booth, bringing the groove and funk of disco, soul, and French house to the Mecca. Expect vintage vocals rinsed with contemporary electronic—and a single house rule: everyone can, and everyone must, dance.Kink Coffee will be pouring specialty cold brews and matchas to fuel the floor, with Fiori Artisanal Cafe sorting the post-dance munchies.",
     "image": [
@@ -3564,57 +3165,7 @@
       "url": "https://urbanaut.app/partner/24k-tempo",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/BC48BCA73ED6409AA97FFD945A70D274_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/24k-tempo-rave#2026-12-05T0900",
-    "keywords": [
-      "Music",
-      "Wellness",
-      "Eco Friendly",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "24k Tempo",
-    "description": "Attention comrades! Fine tunes and java beans have taken over Gold’s Sarjapur to close out 2026. This December 5th, 24k Tempo is bringing together movement, music, and coffee.We kick off with a 45-minute Mobility Masterclass, before the decks go live for an hour-long morning Ateev is manning the booth, bringing the groove and funk of disco, soul, and French house to the Mecca. Expect vintage vocals rinsed with contemporary electronic—and a single house rule: everyone can, and everyone must, dance.Kink Coffee will be pouring specialty cold brews and matchas to fuel the floor, with Fiori Artisanal Cafe sorting the post-dance munchies.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2B7B044931384DA5A6BE27A6537244C3_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/81BA5899C13B4F01B75B52BF75F34FB0_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9071DFC41C984C1080F6EB08903C6C90_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/3A9E5D66F02B405A95EEF01843ED02BE_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T10:00:00+05:30",
-    "endDate": "2026-12-05T11:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2nd and 3rd floor, Bhoomi Plaza, Sarjapur Main Rd, opposite Mcdonalds, Kasavanahalli, Bengaluru, Karnataka 560035, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9121851,
-        "longitude": 77.6810119
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 77,
-    "remainingAttendeeCapacity": 39,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 700.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "24k Tempo",
-      "description": null,
-      "url": "https://urbanaut.app/partner/24k-tempo",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/BC48BCA73ED6409AA97FFD945A70D274_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/24k-tempo-rave#2026-12-05T1000",
+    "url": "https://urbanaut.app/spot/24k-tempo-rave",
     "keywords": [
       "Music",
       "Wellness",
@@ -4046,53 +3597,6 @@
     },
     "url": "https://urbanaut.app/spot/christmas-special-drama-lab-with-soooo-dramatic#2026-12-23T1630",
     "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Visualizing Oral Traditions",
-    "description": "Visualizing Oral Traditions is a hands-on drawing workshop in which participants explore and interpret the indigenous, oral, and intangible traditions of their own regions. Through a mix of lectures, guided activities, and group discussion, participants explore how traditional knowledge is held and passed on, with a focus on the intangible cultural heritage of their own communities or places of origin: oral traditions, social rituals, performing arts, knowledge of the natural world, and traditional craftsmanship.The workshop draws on Loksutr's approach to oral knowledge: not to archive it, but to transform it into living visual forms. By the end of the workshop, each participant will choose one aspect of their heritage, such as a folk tale, a song, a saying, or a family recipe, and translate it into a tangible, contemporary visual form (read an illustrative manuscript).This workshop offers an overview of the how, what, and why of indigenous knowledge transfer. It is open to anyone with an imagination eager to give visual form to the oral knowledge of India's living traditions. No prior drawing or design experience is required.FacilitatorsThe workshop is led by Achyut Siddu and Apoorva Mishra, founders of Loksutr.Learning ObjectivesBy the end of the workshop, participants will be able to:Approach cultural contexts with sensitivity and represent them respectfully in design.Describe India's indigenous oral traditions and explain their cultural significance.Interpret abstract ideas from oral traditions as visual and spatial design elements.OutcomeParticipants will interpret predominantly oral and intangible knowledge systems and produce contemporary, tangible visual expressions from them.About LoksutrLoksutr is a Madhya Pradesh–based design research practice founded by Achyut Siddu and Apoorva Mishra. The practice works at the intersection of indigenous knowledge systems, visual narratives, and publication design. Its work focuses on translating oral traditions, classical texts, and community-held memory into illustrated manuscripts, books, installations, workshops, and lectures.Since its founding in March 2023, Loksutr has developed collaborative frameworks in which research, storytelling, and artistic production evolve in continuous dialogue. Rather than treating oral knowledge as something to be archived, the practice facilitates its transformation into dynamic visual forms, from sequential manuscripts to large-scale painted works.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D7E119F5E3154C7FA9C6F5465B02B35C_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T11:00:00+05:30",
-    "endDate": "2026-12-05T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Atta Galatta",
-      "address": "178, 5th Main Rd, Binnamangala, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.980109,
-        "longitude": 77.6393497
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 37,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 599.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Atta Galatta",
-      "description": null,
-      "url": "https://urbanaut.app/partner/attagalatta",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/A0AE8E40BAEE4242B36C606889D8B0CA_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/visualizing-oral-traditions",
-    "keywords": [
-      "Local",
-      "Workshop",
-      "History & heritage",
-      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -4533,7 +4037,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 19,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5055,7 +4559,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 45,
-    "remainingAttendeeCapacity": 42,
+    "remainingAttendeeCapacity": 38,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -5794,49 +5298,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/9DDD39CE81B7401891AE75D1822E0321_converted_webp.webp"
     ],
-    "startDate": "2026-12-04T20:00:00+05:30",
-    "endDate": "2026-12-04T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9967759,
-        "longitude": 77.6198683
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 149.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Angala",
-      "description": "Angala, a community third space are the heart centres of human culture. We dreamt of a venue to bridge the gap between homes and workplaces to create Angala - where we engage in discourse, challenge and nourish our bodies, minds and souls.",
-      "url": "https://urbanaut.app/partner/angala",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/dance-improv#2026-12-04T2000",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "DANCE IMPROV",
-    "description": "Dance Improv – Move, Explore & Express!Ever wanted to dance without worrying about getting the steps right?Dance Improv is a space to explore movement, play with rhythm, follow your instincts and discover your own way of dancing.Whether you're a curious beginner or someone who simply loves to move, come experiment, let go of overthinking and enjoy the freedom of movement.Why join?- Explore movement without fixed choreography.- Connect with music and rhythm.- Express yourself freely.- Let go of overthinking and enjoy dancing.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9DDD39CE81B7401891AE75D1822E0321_converted_webp.webp"
-    ],
     "startDate": "2026-12-11T20:00:00+05:30",
     "endDate": "2026-12-11T22:00:00+05:30",
     "location": {
@@ -6263,49 +5724,6 @@
     "url": "https://urbanaut.app/spot/gentle-yoga#2026-12-29T0700",
     "keywords": [
       "Wellness",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "PLANT & PLAY",
-    "description": "Plant & Play – Get Your Hands Dirty & Grow Together! 🌱Love plants or simply looking for a fun way to spend some time with nature?Plant & Play is a space to explore your love for plants, get creative, learn through hands-on activities and connect with fellow plant lovers.Whether you already have a green thumb or are just getting started, come along, get your hands a little dirty and enjoy some time surrounded by greenery.Why join?Explore the joy of planting and gardening.Get creative through hands-on activities.Learn something new about plants.Meet fellow plant lovers and connect over a shared interest.No green thumb needed, just bring your curiosity and love for all things green! 🌿",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BAE2D2295311420BAC563D9BECD1FADB_converted_webp.webp"
-    ],
-    "startDate": "2026-12-05T08:30:00+05:30",
-    "endDate": "2026-12-05T10:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9967759,
-        "longitude": 77.6198683
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 25,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 149.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Angala",
-      "description": "Angala, a community third space are the heart centres of human culture. We dreamt of a venue to bridge the gap between homes and workplaces to create Angala - where we engage in discourse, challenge and nourish our bodies, minds and souls.",
-      "url": "https://urbanaut.app/partner/angala",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/plant-play#2026-12-05T0830",
-    "keywords": [
       "URBANAUT"
     ]
   },
@@ -6809,7 +6227,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 953,
+    "remainingAttendeeCapacity": 940,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6854,7 +6272,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 953,
+    "remainingAttendeeCapacity": 940,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6899,7 +6317,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 953,
+    "remainingAttendeeCapacity": 940,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7112,54 +6530,8 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/7D476D31B9164E18A83ED14370D99B9B_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/1680E2640D6349769D71C5E59E658CCF_converted_webp.webp"
     ],
-    "startDate": "2026-12-04T18:30:00+05:30",
-    "endDate": "2026-12-04T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9116081,
-        "longitude": 77.57306350000002
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 13,
-    "remainingAttendeeCapacity": 13,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 199.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Vetaas Education Foundation",
-      "description": null,
-      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-04T1830",
-    "keywords": [
-      "Wellness",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "December Book Club - The Little Prince",
-    "description": "We are ending the year with the novella The Little Prince- a beautiful meditation on human nature and the wisdom of the heart.It is the second most translated work after the Bible and explores themes around friendship, loneliness, love, and loss.What to expect Week 1: 8th DecemberChapters 1 - 15Facilitated discussions, journalling, and art activities.Week 2: 18th Dec Chapters 16 - 27Facilitated discussions, journalling, and art activities.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7D476D31B9164E18A83ED14370D99B9B_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1680E2640D6349769D71C5E59E658CCF_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T18:30:00+05:30",
-    "endDate": "2026-12-11T20:00:00+05:30",
+    "startDate": "2026-12-11T18:00:00+05:30",
+    "endDate": "2026-12-11T19:00:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -7188,7 +6560,7 @@
       "url": "https://urbanaut.app/partner/vetaas-education-foundation",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-11T1830",
+    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-11T1800",
     "keywords": [
       "Wellness",
       "Art & culture",
@@ -7204,8 +6576,8 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/7D476D31B9164E18A83ED14370D99B9B_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/1680E2640D6349769D71C5E59E658CCF_converted_webp.webp"
     ],
-    "startDate": "2026-12-18T18:30:00+05:30",
-    "endDate": "2026-12-18T20:00:00+05:30",
+    "startDate": "2026-12-18T18:00:00+05:30",
+    "endDate": "2026-12-18T19:00:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -7234,7 +6606,7 @@
       "url": "https://urbanaut.app/partner/vetaas-education-foundation",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-18T1830",
+    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-18T1800",
     "keywords": [
       "Wellness",
       "Art & culture",
@@ -7297,51 +6669,6 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/D614399014D04A6C879BF9C05DF524FE_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/4F2682B67F6D4E2ABAFFF9A55AE68F2D_converted_webp.webp"
     ],
-    "startDate": "2026-12-05T10:00:00+05:30",
-    "endDate": "2026-12-05T19:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "XHFW+RP8, 22, Kasturba Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9746026,
-        "longitude": 77.5967537
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1990,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Museum of Art & Photography",
-      "description": null,
-      "url": "https://urbanaut.app/partner/museum-of-art-photography",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/73ABE9D5D5194422816730EAB2D9EC21_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/art-is-life-2026-18612#2026-12-05T1000",
-    "keywords": [
-      "Festival",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Art is Life 2026",
-    "description": "Art is Life 2026MAP’s Annual Arts FestivalDecember 5 and 6, 2026Image Beyond the FrameImages shape how we understand history, identity, culture and the everyday life. From archives and family albums to museums, mobile phones and digital worlds, they shape how we see, remember and imagine. Art is Life 2026: Image Beyond the Frame invites you to explore these encounters to look at the image as memory, object, performance, and everything in between and beyond.Some events require pre registration more information on the same is available here ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D614399014D04A6C879BF9C05DF524FE_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4F2682B67F6D4E2ABAFFF9A55AE68F2D_converted_webp.webp"
-    ],
     "startDate": "2026-12-06T10:00:00+05:30",
     "endDate": "2026-12-06T19:30:00+05:30",
     "location": {
@@ -7357,7 +6684,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1990,
+    "remainingAttendeeCapacity": 1988,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7372,7 +6699,7 @@
       "url": "https://urbanaut.app/partner/museum-of-art-photography",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/73ABE9D5D5194422816730EAB2D9EC21_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/art-is-life-2026-18612#2026-12-06T1000",
+    "url": "https://urbanaut.app/spot/art-is-life-2026-18612",
     "keywords": [
       "Festival",
       "URBANAUT"
@@ -7445,7 +6772,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -7640,7 +6967,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 15,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -7677,8 +7004,8 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/CD38419510644DC3A4C62947F960F47C_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/D9C2E18753444646A1F0CE94ACAB6E82_converted_webp.webp"
     ],
-    "startDate": "2026-12-05T19:30:00+05:30",
-    "endDate": "2026-12-05T22:00:00+05:30",
+    "startDate": "2026-12-12T19:30:00+05:30",
+    "endDate": "2026-12-12T22:00:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -7691,8 +7018,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 4,
-    "remainingAttendeeCapacity": 4,
+    "maximumAttendeeCapacity": 6,
+    "remainingAttendeeCapacity": 6,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -7805,6 +7132,53 @@
     "url": "https://urbanaut.app/spot/the-art-of-rebellion-painting-experience-by-sar",
     "keywords": [
       "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "CAN Inclusivity Habba",
+    "description": "Come see where we work. CAN Habba is an open house at the CAN centre (Centre for Action on Neurodiversity) for children, parents and anyone curious about neurodiversity.Our Chief Guest, renonwed Playback singer Pooja Vaidyanath, will perform for us. She rose to fame on Super Singer in 2010 and got her big break with A R Rahman on \"Tum Tak.\" Since then her voice has carried hits across Tamil, Telugu and Kannada cinema, won her a Vijay Television Award, and taken her to concert stages around the world.Spend the morning making things together:Art: Short, fun, child-friendly experiences that ensure you take something homeDance and movement: an open floor with a parent-child activityCrochet: a simple take-home projectSensory experience: a hands-on sensory spaceWall mural: children and parents paint a wall togetherTree commitment: families write and sign a promise to take care of a treeCentre tour: meet the team and learn about CAN's mission and visionDrop in, explore at your own pace and bring your questions.Date and time: 19 December, 10:30 am to 1:30 pmVenue: 23/3, 5th Cross Rd, 4th Block, Kumara Park West, Seshadripuram, Bengaluru, Karnataka 560020",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/0F4079134E3B4592AB96CAB0A2B2BF19_converted_webp.webp"
+    ],
+    "startDate": "2026-12-19T10:30:00+05:30",
+    "endDate": "2026-12-19T12:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "23-3, 5th Cross Rd, 4th Block, Kumara Park West, Seshadripuram, Bengaluru, Karnataka 560020, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9921431,
+        "longitude": 77.57684689999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 80,
+    "remainingAttendeeCapacity": 80,
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": 0.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "CAN - Centre For Action on Neurodiversity",
+      "description": null,
+      "url": "https://urbanaut.app/partner/can-centre-for-action-on-neurodiversity",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5E4003F4007D45C2914ED258908D94DA_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/can-habba-18655",
+    "keywords": [
+      "Music",
+      "Wellness",
+      "Festival",
       "Art & culture",
       "URBANAUT"
     ]
