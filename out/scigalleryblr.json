@@ -305,5 +305,28 @@
         "name": "Manasi Narula"
       }
     ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "What is science, really?",
+    "location": {
+      "@type": "Place",
+      "name": "Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/9fmR5U8zi4PSS2CC8"
+    },
+    "startDate": "2026-12-19T15:00:00+05:30",
+    "endDate": "2026-12-19T16:30:00+05:30",
+    "description": "This edition of Co-Read will explore physicist Richard Feynman's article, What is science, really?\n\nJoin us this week to sit together, read, share thoughts, and explore what science means to us. Is it about knowing things, finding answers, or simply being curious enough to ask questions? We'll discuss curiosity, being okay with not knowing, and the many ways we make sense of the world around us.",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=What-is-science-really",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FDSC09882.jpg-1796541667793?alt=media&token=2cfd5aa8-9b01-4944-8d83-ca0eccfa481f",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Aditi Rajesh Narayanan"
+      }
+    ]
   }
 ]

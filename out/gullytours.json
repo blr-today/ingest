@@ -61,7 +61,7 @@
     "endDate": "2026-12-26T11:30:00+05:30",
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 10,
     "offers": [
       {
         "@type": "Offer",
@@ -113,33 +113,7 @@
     "endDate": "2026-12-20T19:00:00+05:30",
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 8,
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "1500",
-        "priceCurrency": "INR"
-      }
-    ],
-    "organizer": {
-      "@type": "Organization",
-      "name": "Gully Tours"
-    },
-    "keywords": [
-      "GULLYTOURS"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "url": "https://www.gully.tours/tours/cantt-by-night",
-    "@type": "SocialEvent",
-    "name": "Cantt by Night",
-    "description": "",
-    "startDate": "2026-12-05T17:00:00+05:30",
-    "endDate": "2026-12-05T20:00:00+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 7,
     "offers": [
       {
         "@type": "Offer",
