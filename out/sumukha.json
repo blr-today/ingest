@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "@type": "ExhibitionEvent",
+    "name": "ARTISTs meet",
+    "startDate": "2026-12-02T00:00:00+05:30",
+    "endDate": "2027-01-08T23:59:59+05:30",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "url": "https://sumukha.com/exhibitions/443",
+    "image": "https://smg-dev.imatix.in/api/smgdata/ent/exhibition/og/443-whatsapp_image_2026_12_05_at_20_20_45-3206a215.jpg",
+    "description": "An exhibition put together by Sheela Gowda\n\nBetween artists there is a certain instinctual intimacy, a kind of insider familiarity - with thought processes and ways of making, of looking at individual paths explored, analyzing a language that is integral to a conceptual need and finding comradery in shared concerns. The interactions during the process of putting this exhibition together has been intellectually rejuvenating. Inviting these particular artists has not been based on an attempt at homogeneity nor was there a deep knowledge and understanding of all of their practice to begin with. For artists who choose not to fall into habits of making it is the difference that intrigues. An interest/liking or criticism of a particular artwork or of an artist’s practice cannot remain unquestioned. It has to be tested against one’s own preconceptions, subjectivity and even limitations of perceiving the way other lives are lived and how individual language evolves. Complete objectivity is not necessarily a desired state to begin with nor is it possible. There is always a personal aspect - for the artist as well as the viewer and that makes the artwork unique and in the present for each individual. The writing presented in the exhibition incorporates the conversation with artists alongside their texts. Congratulations to Gallery Sumukha on 30 years of commitment to art, artists, and the wider community.\n\n\nSheela Gowda",
+    "location": {
+      "@type": "Place",
+      "name": "Gallery Sumukha",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "24/10, BTS Depot Road, Wilson Garden",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560027",
+        "addressCountry": "IN"
+      }
+    },
+    "isAccessibleForFree": true
+  }
+]
