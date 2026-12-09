@@ -1,5 +1,51 @@
 [
   {
+    "@type": "EducationEvent",
+    "name": "Fading Light: Pigments, Photography and Poetry",
+    "location": {
+      "@type": "Place",
+      "name": "Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/KGRdv5FK3jrHrZk5A"
+    },
+    "startDate": "2026-12-27T11:00:00+05:30",
+    "endDate": "2026-12-27T12:00:00+05:30",
+    "description": "Photographs don't always begin with cameras. Sometimes, they begin with flowers, greens, roots, and spices.\n\nJoin Thejaswini for a hands-on exploration of anthotypes, drawing colour from flowers, spinach, beetroot, and turmeric, and letting sunlight do the rest. There's no fixed formula here, through making, comparing, and experimenting, you discover how colour, light, and time shape an image—and how fading can be just as telling as appearing.",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=fading-light",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FSGB03097%20Large.jpg-1786793756446?alt=media&token=33519556-1369-42fe-b714-2cd8b6fdbf6e",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "S. Thejaswini"
+      }
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Signalling Showdown",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall, Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/zDThc5Ws9PvEWicj6"
+    },
+    "startDate": "2026-12-20T15:00:00+05:30",
+    "endDate": "2026-12-20T16:30:00+05:30",
+    "description": "Do you ever find yourself getting competitive over a game of LUDO or UNO? Or perhaps you just think biology is cool? Either way, this session is for you!\n\nJoin Ipsa for a Game On programme where you’ll get the chance to play a science-inspired card game. Step into the membrane of a macrophage, chase down bacteria, and race against other players to be the first to catch your target.\n\nYou'll also get to meet the creators behind the game and share your thoughts on what makes it fun, engaging, or perhaps what you would do differently Come along to play, compete, and help shape a game that brings science to the table!",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=signalling-showdown",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FCogame_jpeg_optimized_250.jpg-1796802264822?alt=media&token=97c71a50-edee-43db-b706-130661439c67",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Ipsa Jain"
+      }
+    ]
+  },
+  {
     "@type": "VisualArtsEvent",
     "name": "POROUS MATTER",
     "location": {
@@ -277,6 +323,33 @@
       {
         "@type": "Person",
         "name": "Aditi Rajesh Narayanan"
+      }
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "In a galaxy, far, far away",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall, Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/9fmR5U8zi4PSS2CC8"
+    },
+    "startDate": "2026-12-19T11:00:00+05:30",
+    "endDate": "2026-12-19T13:30:00+05:30",
+    "description": "How do you imagine our future in space?\n\nSpace has long captured our cultural imagination, from intergalactic wars and magical extraterrestrial beings to time dilating wormholes. How do you imagine our future in space? Will we be soon holidaying on the Moon? Will Mars become our new playground? Or will space become an automated industrial zone that takes the pressure off Earth?\n\nIn this collaborative story building workshop, we will collectively imagine these futures by weaving together stories, characters and scenarios with a quantum spin on it! Along the way, we will explore the challenges of a world that reaches further and further into space.\n\nOur fascination with galaxies far, far away often tells us as much about ourselves as it does about space. Join us as we tell stories about life on distant planets and discover our cosmic neighbourhood!",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=In-a-galaxy-far-far-away",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FThousand-Year_Space_Ark.jpg-1796796865368?alt=media&token=5d60d16d-8912-4295-95bb-7139a045ee28",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Ashritha Sadu"
+      },
+      {
+        "@type": "Person",
+        "name": "Manasvi CM"
       }
     ]
   }

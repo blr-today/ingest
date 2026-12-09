@@ -70,7 +70,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -115,7 +115,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 99,
+    "remainingAttendeeCapacity": 98,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -160,7 +160,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 39,
+    "remainingAttendeeCapacity": 36,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -209,7 +209,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 38,
+    "remainingAttendeeCapacity": 37,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -262,7 +262,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 17,
+    "remainingAttendeeCapacity": 16,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -556,6 +556,55 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 10,
+    "remainingAttendeeCapacity": 9,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 800.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bengaluru by foot",
+      "description": "Heritage, food & architectural walks in Bangalore.",
+      "url": "https://urbanaut.app/partner/benbyfoot",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/27C2FC7D16BA498E8A60DB4BA010AC49_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/basavanagudi-thindi-food-walk#2026-12-11T1630",
+    "keywords": [
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Basavanagudi Thindi food walk.",
+    "description": "Embark on a flavour-packed, purely vegetarian food walk through the timeless culinary lanes of Basavanagudi — a true veggie paradise nestled in the heart of South Bengaluru. They say on a food walk, the food speaks for itself, and here, every crispy bite and aromatic sip has its own story to tell.Get ready to dig into a medley of local favourites — melt-in-your-mouth khali dosa, the soft and lacey neer dosa, the ever-popular set dosa, comforting chow chow bath, indulgent damrot, classic idli-poori sagu, crunchy vada, rava idli, rava vada, and some addictive nippattu to pair with your steaming cup of tea or perfectly brewed filter coffee.And if your taste buds are still craving more, don’t worry — Basavanagudi always has room for another round of Davangere benne dosa, a crispy sagu masala dosa, or that tangy, temple-style puliyogare.Now, about where we’re eating… our lips are sealed! That’s half the fun, isn’t it?Join us for this walk, and you’ll uncover some of Basavanagudi’s most iconic and heritage food spots, tucked away in corners where time slows down and taste takes over. So lace up your shoes, bring your appetite, and let’s walk, eat, chat, and rediscover namma Basavanagudi — one bite at a time.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/C43412EC0DE2411CB682C11BF1563E4F_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/65D13DCBFB4D4650AC6DD04F790CF959_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/04EA95F6FCE04B15B0B45740526EEDF4_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/497B337CFE82441191BAC3A48BFB6C51_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/047E40A709B6493BB28CB75F1533EDF9_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/2948FD5E0D9244968D07EB6E11EC0DE6_converted_webp.webp"
+    ],
+    "startDate": "2026-12-11T16:30:00+05:30",
+    "endDate": "2026-12-11T19:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9455888,
+        "longitude": 77.5712556
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
     "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "5+",
@@ -572,7 +621,7 @@
       "url": "https://urbanaut.app/partner/benbyfoot",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/27C2FC7D16BA498E8A60DB4BA010AC49_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/basavanagudi-thindi-food-walk",
+    "url": "https://urbanaut.app/spot/basavanagudi-thindi-food-walk#2026-12-11T1630",
     "keywords": [
       "Food & drink",
       "URBANAUT"
@@ -763,7 +812,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1891,
+    "remainingAttendeeCapacity": 1876,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -819,7 +868,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1890,
+    "remainingAttendeeCapacity": 1877,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -917,7 +966,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 70,
-    "remainingAttendeeCapacity": 66,
+    "remainingAttendeeCapacity": 64,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -990,8 +1039,8 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/348A6ED4797C49EB8E180B9568AF1195_converted_webp.webp"
     ],
-    "startDate": "2026-12-12T18:00:00+05:30",
-    "endDate": "2026-12-12T20:00:00+05:30",
+    "startDate": "2026-12-12T18:30:00+05:30",
+    "endDate": "2026-12-12T20:30:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -1057,7 +1106,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 170,
-    "remainingAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1102,7 +1151,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 180,
-    "remainingAttendeeCapacity": 105,
+    "remainingAttendeeCapacity": 95,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1728,7 +1777,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 961,
+    "remainingAttendeeCapacity": 943,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -1912,7 +1961,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 30,
-    "remainingAttendeeCapacity": 24,
+    "remainingAttendeeCapacity": 21,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2003,7 +2052,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 73,
+    "remainingAttendeeCapacity": 71,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2157,7 +2206,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 44,
+    "remainingAttendeeCapacity": 37,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2443,7 +2492,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 61,
+    "remainingAttendeeCapacity": 58,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2646,62 +2695,6 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/F2314778772B47E0844687002DBC284D_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/BEA2E808F8F14F8FBB464CF487F411F4_converted_webp.webp"
     ],
-    "startDate": "2026-12-12T11:00:00+05:30",
-    "endDate": "2026-12-12T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Canella Studio",
-      "address": "2292, 14th Main Rd, behind new horizon school, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672959,
-        "longitude": 77.642634
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 24,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 2700.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Canella Studio",
-      "description": "Canella Studio is a vibrant culinary space in Bangalore led by Chef Natasha Celmi. We offer hands-on, joyful cooking experiences focused on simple, flavorful dishes that nourish body and soul. Join us to learn, laugh, and create memories around food and community.",
-      "url": "https://urbanaut.app/partner/canellastudio",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/1FBD5053D12748808C8A88FD68DBA308_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/christmascarnival#2026-12-12T1100",
-    "keywords": [
-      "Leisure",
-      "Workshop",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Christmas Carnival for Kids at Canella",
-    "description": "🎄 A Magical Christmas Carnival for Kids at Canella!This Christmas, let your little ones step into a world of festive cheer, creativity and holiday magic!Canella invites children aged 2 to 12 years to a joyful Christmas party filled with hands-on baking, creative activities, festive games, music, delicious food and, of course, a very special visit from Santa!From baking their own Christmas treats to creating little festive keepsakes, there's something magical waiting for every child.🎅 What's in Store?Christmas Baking Fun: Little bakers get to make their own gingerbread cookies, cupcakes and festive treats.DIY Christmas Pizza: Create your own Christmas-themed pizza along with delicious savoury goodies.Festive Craft Corner: Make a cute Christmas craft creation to take home.Carol Singing & Dancing: Sing along to Christmas favourites and dance to cheerful festive music.Fun Party Games: Enjoy exciting games and activities with fellow little ones.A Festive Feast: Delicious food for kids, served amidst beautiful Christmas-themed decor and ambience.🎁 The Most Magical Moment – Santa's Arrival!The little ones can eagerly await a special visit from Santa Claus!Every child gets:A personal meet-and-greet with Santa.A picture with Santa to cherish.A special age-appropriate gift from Santa!",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/397A0EAB73F94094992C2D7FFA571723_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/593712E0D7F249F8859D0DF47534F6EB_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C4EC561635014367AFB23C9CC810AEB0_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D85B9F03B189426699A4FB4647C929C3_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5F1EDD1A502440C78086F8D5E8FBF890_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/55E25F72B73D42A48BC840E0EE8C3224_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/99E2724CF88A48A6B898FEB8596BBBC0_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/DE4B78CC7A134CEDA1C60273A05863BE_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CD743CE659FA47F48CAAD1F0ED43C0A3_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F2314778772B47E0844687002DBC284D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BEA2E808F8F14F8FBB464CF487F411F4_converted_webp.webp"
-    ],
     "startDate": "2026-12-12T15:00:00+05:30",
     "endDate": "2026-12-12T17:00:00+05:30",
     "location": {
@@ -2732,7 +2725,7 @@
       "url": "https://urbanaut.app/partner/canellastudio",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/1FBD5053D12748808C8A88FD68DBA308_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/christmascarnival#2026-12-12T1500",
+    "url": "https://urbanaut.app/spot/christmascarnival",
     "keywords": [
       "Leisure",
       "Workshop",
@@ -2942,7 +2935,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 76,
+    "remainingAttendeeCapacity": 75,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -2992,7 +2985,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 499,
+    "remainingAttendeeCapacity": 497,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3083,10 +3076,12 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/10B1D0FE455E433DA0DDBD825A4EDC3D_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/D7B68096A2834C49AB940B5B71AD7A0F_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/06226413978B41E987D4014FF8FEE6BE_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CED4A6B4232043109AFF98CBF66C0207_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/CED4A6B4232043109AFF98CBF66C0207_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/69E918F7305C43F2B6770443AC5EBBF8_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/BBCFBC514650480793567816588159BC_converted_webp.webp"
     ],
     "startDate": "2026-12-19T18:00:00+05:30",
-    "endDate": "2026-12-19T21:00:00+05:30",
+    "endDate": "2026-12-19T19:30:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -3100,7 +3095,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 250,
-    "remainingAttendeeCapacity": 246,
+    "remainingAttendeeCapacity": 243,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3251,7 +3246,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 40,
+    "remainingAttendeeCapacity": 39,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3299,7 +3294,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 8,
+    "remainingAttendeeCapacity": 7,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -3449,7 +3444,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 54,
+    "remainingAttendeeCapacity": 51,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -4616,7 +4611,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5053,7 +5048,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 928,
+    "remainingAttendeeCapacity": 924,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5098,7 +5093,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 928,
+    "remainingAttendeeCapacity": 924,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5143,7 +5138,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 928,
+    "remainingAttendeeCapacity": 924,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5461,7 +5456,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 14,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5557,7 +5552,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 4000,
-    "remainingAttendeeCapacity": 4000,
+    "remainingAttendeeCapacity": 3999,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5608,7 +5603,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 4000,
-    "remainingAttendeeCapacity": 4000,
+    "remainingAttendeeCapacity": 3999,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5656,7 +5651,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 9,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -5942,7 +5937,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 78,
+    "remainingAttendeeCapacity": 74,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -6008,6 +6003,51 @@
     "keywords": [
       "Workshop",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Sambucáda",
+    "description": "Inspired by the musical traditions of Brazil, Goa-based ensemble Sambucáda brings together the infectious rhythms of samba, the melodic elegance of bossa nova and the improvisational freedom of jazz. Featuring some of India’s accomplished jazz musicians, the ensemble captures the spirit of Brazilian carnival through intricate arrangements, expressive solos and captivating rhythmic interplay. This New Year’s Eve, Sambucáda brings an exhilarating performance to the stage, where the warmth of Brazilian melodies meets the spontaneity of jazz. From breezy bossa nova to pulsating samba rhythms, the music invites you to move, dance and immerse yourself in the celebration. Dhruv Athreye – Vocals | Guitar Jonathan Furtado – Bass  Raul SenGupta – Drums Karim Ellaboudi – Keyboard Hina Sarojini – Percussion ",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8EB14946AA8F4B54A33F512555C34E2E_converted_webp.webp"
+    ],
+    "startDate": "2026-12-31T21:30:00+05:30",
+    "endDate": "2026-12-31T23:59:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Windmills Craftworks",
+      "address": "6th Floor, Craftworks, 331, 5B Rd, Shivaji Nagar, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9825325,
+        "longitude": 77.7217732
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 20,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 3534.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Windmills Craftworks",
+      "description": null,
+      "url": "https://urbanaut.app/partner/windmills-craftworks",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/F0E4EDFF616140FEB4A1A9CC729F1F5D_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/sambucada",
+    "keywords": [
+      "Music",
+      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -6085,7 +6125,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 55,
-    "remainingAttendeeCapacity": 47,
+    "remainingAttendeeCapacity": 46,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6223,7 +6263,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 17,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -6401,7 +6441,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 11,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6501,7 +6541,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1500,
-    "remainingAttendeeCapacity": 1476,
+    "remainingAttendeeCapacity": 1469,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -6982,7 +7022,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 82,
+    "remainingAttendeeCapacity": 68,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -7044,58 +7084,6 @@
     },
     "url": "https://urbanaut.app/spot/screen-time-well-spent",
     "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Learn to Taste Coffee like a Pro",
-    "description": "NOTE: Please arrive 10 mins before the workshop begins, as it will start at 11AM sharp.A guided sensory tasting coffee workshop for beginners and curious coffee drinkers, conducted by SCA Registered Instructor Ananya from beantobrews at Seal Your Story, Bengaluru.The goal is simple, helping people find their perfect cup.Think wine tasting, but it’s coffee!",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F17BD08A46C94DE280B8AA2956D79AE9_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/37B20B957300420DB7A93D01FBE02681_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4393C384E3364A8DAAA3DEE9AC1DE699_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/70FD04529EFD48D79C4795268A4A1EB7_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F233B5FE4D414E89B1A2F6C90890D71F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/639405F79893468C92D008ABB5254AF3_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A3AFDC4136E948FEA11F800E10DB300C_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/EACE557989394B61B3510D2086943953_converted_webp.webp"
-    ],
-    "startDate": "2026-12-19T11:00:00+05:30",
-    "endDate": "2026-12-19T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2965, First Floor, 4th Cross, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.969937,
-        "longitude": 77.643633
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "beantobrews",
-      "description": "palate calibration & sensory training; think wine tasting, but it's coffee!",
-      "url": "https://urbanaut.app/partner/beantobrews",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/54006A44E132456795D8A27100C5E490_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/learn-to-taste-coffee-like-a-pro",
-    "keywords": [
-      "Leisure",
-      "Workshop",
       "URBANAUT"
     ]
   }
