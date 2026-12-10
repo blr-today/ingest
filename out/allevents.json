@@ -104,6 +104,41 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Kaapi with Kuriosity Lecture by Prof. Sanjeev Jain",
+    "image": "https://cdn-az.allevents.in/events6/banners/149a2010325ebff0cae3e9110342eb8f084c730a9d506e47527699399769a54a-rimg-w960-h600-dcc8d818-gmir?v=1796840145",
+    "startDate": "2026-12-13T16:00:00+05:30",
+    "url": "https://allevents.in/bangalore/kaapi-with-kuriosity-lecture-by-prof-sanjeev-jain/200031255486346",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Jawaharlal Nehru Planetarium Bangalore",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Super Saver Hotel One, Raj Bhavan Road, High Grounds, Sampangi Rama Nagar, Bengaluru 560001, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.984570044085",
+        "longitude": "77.590163271489"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Speaker: \nSanjeev Jain (National Institute of Mental Health and Neurosciences)\n\nTitle:\n Is there a reason for unreason? Current research into the roots and branches of madness\n\nAbstract: \nPsychiatry has a “long past” but a “short history”. Madness has been recognized as an affliction in all human so",
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "International Centre for Theoretical Sciences",
+        "url": "https://allevents.in/org/international-centre-for-theoretical-sciences/8724226",
+        "description": "The International Centre for Theoretical Sciences (ICTS) of the Tata Institute of Fundamental Research was founded in 2007. "
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "Fred again.. in Bengaluru",
     "image": "https://cdn-az.allevents.in/events8/banners/f296a400-7578-11f1-a87c-552e322304e6-rimg-w1200-h675-dc02142f-gmir.webp?v=1782929775",
@@ -251,6 +286,45 @@
         "availabilityEnds": "2027-01-03T18:00:00+05:30",
         "validFrom": "2026-11-05",
         "url": "https://allevents.in/bangalore/sai-kiran-checks-in/3900030973802845"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Karunesh Talwar in and as Mamooli Mota",
+    "image": "https://cdn-az.allevents.in/events10/banners/2894c3a0-ef56-11f1-8f68-25b36ee46704-rimg-w1200-h600-dc080808-gmir.jpg?v=1796328875",
+    "startDate": "2027-01-09T19:30:00+05:30",
+    "endDate": "2027-01-09T20:45:00+05:30",
+    "url": "https://allevents.in/bangalore/karunesh-talwar-in-and-as-mamooli-mota/3900030976682347",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Fan Park,Phoenix Mall Of Asia: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd Floor 239/240, Byatarayanapura, Yelahanka, Hobli Yelahanka Taluk, Bellary Road, Bengaluru, Karnataka 560092, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0708",
+        "longitude": "77.5907"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Karunesh Talwar has just turned 35, and he’s not taking it well. A full-blown mid-life crisis has arrived, and has brought with it all kinds of fears and anxieties. He’s going to tell you all about them in his new show, in the hope that your laughter makes him feel a bit better. That’s mostly what t",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-05",
+        "availabilityEnds": "2027-01-09T20:45:00+05:30",
+        "validFrom": "2026-11-05",
+        "url": "https://allevents.in/bangalore/karunesh-talwar-in-and-as-mamooli-mota/3900030976682347"
       }
     ]
   },
@@ -1316,45 +1390,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Malayalam Kalyanam Fake Wedding Edition",
-    "image": "https://cdn-az.allevents.in/events3/banners/cdd70570-f173-11f1-8133-03e41d53fefd-rimg-w1200-h600-dc080808-gmir.jpg?v=1796561510",
-    "startDate": "2026-12-06T17:00:00+05:30",
-    "endDate": "2026-12-13T20:00:00+05:30",
-    "url": "https://allevents.in/bangalore/malayalam-kalyanam-fake-wedding-edition/3900031095122502",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "BudBee Restobar 104: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "65, Jyoti Nivas College Rd, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9332",
-        "longitude": "77.6147"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready for an unforgettable night filled with Malayalam vibes music dance and wedding celebrationsMalayalam Tashan Night Kalyanam Fake Wedding Edition brings you the excitement of a grand traditional wedding with a fun twistExperience energetic music entertaining performances dance celebrations f",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-22",
-        "availabilityEnds": "2026-12-13T20:00:00+05:30",
-        "validFrom": "2026-11-22",
-        "url": "https://allevents.in/bangalore/malayalam-kalyanam-fake-wedding-edition/3900031095122502"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "HUMANITAS",
     "image": "https://cdn-az.allevents.in/events10/banners/e2da5900-f1ae-11f1-8133-03e41d53fefd-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796586885",
@@ -1909,6 +1944,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Kannada Standup Comedy - Veeresh Havaragi",
+    "image": "https://cdn-az.allevents.in/events5/banners/cee53bf0-eca3-11f1-8327-ff1fab342f7a-rimg-w1200-h600-dc085878-gmir.jpg?v=1796032372",
+    "startDate": "2026-12-12T18:00:00+05:30",
+    "endDate": "2026-12-12T19:30:00+05:30",
+    "url": "https://allevents.in/bangalore/kannada-standup-comedy-veeresh-havaragi/3900031173956952",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bloom Creative Zone, HSR: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd and 3rd floor, AJ Towers, 1174, Bloom Creative Zone - HSR, 24th Main Road, Above Axis Bank, Sector 2, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9068",
+        "longitude": "77.6489"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready for an evening filled with laughter and unlimited entertainmentVK Studios brings you an exciting Kannada Standup Comedy show featuring the hilarious Veeresh HavaragiKnown for his unique style of comedy and entertaining observations Veeresh is all set to make your evening memorable with his",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-30",
+        "availabilityEnds": "2026-12-12T19:30:00+05:30",
+        "validFrom": "2026-11-30",
+        "url": "https://allevents.in/bangalore/kannada-standup-comedy-veeresh-havaragi/3900031173956952"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "ASCEND 2027 - NYE at The Golden Circle, Sarjapur",
     "image": "https://cdn-az.allevents.in/events5/banners/aec349a0-f277-11f1-9571-170395c86791-rimg-w1200-h600-dce8f8e8-gmir.jpg?v=1796673127",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -2066,7 +2140,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "NYE'27 Season Finale at Ironhill",
-    "image": "https://cdn-az.allevents.in/events3/banners/8e33b461-edb6-11f1-97fc-47765fe4c15b-rimg-w1200-h600-dc180808-gmir.jpg?v=1796150375",
+    "image": "https://cdn-az.allevents.in/events5/banners/431ba7b0-f35d-11f1-9571-170395c86791-rimg-w1200-h600-dc180808-gmir.jpg?v=1796771730",
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T00:00:00+05:30",
     "url": "https://allevents.in/bangalore/nye27-season-finale-at-ironhill/3900031185734435",
@@ -2088,7 +2162,7 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Step into the Season Finale - where the last night of the year turns unforgettable at Ironhill.Join us for the city's most electrifying New Years Eve celebration, packed with our signature craft brews, gourmet plates, and an atmosphere that only Ironhill can create.THE EXPERIENCE: Unlimited FOOD and",
+    "description": "Step into the Season Finale - where the last night of the year turns unforgettable at Ironhill.Join us for the city`s most electrifying New Years Eve celebration, packed with our signature craft brews, gourmet plates, and an atmosphere that only Ironhill can create.THE EXPERIENCE: Unlimited FOOD and",
     "offers": [
       {
         "@type": "AggregateOffer",
@@ -2105,7 +2179,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "COCKTAIL NIGHT FT. DJ NASH",
-    "image": "https://cdn-az.allevents.in/events1/banners/09ce18c0-ee1d-11f1-8298-0df770291726-rimg-w1200-h600-dce82808-gmir.jpg?v=1796194391",
+    "image": "https://cdn-az.allevents.in/events1/banners/fb9371c0-f3cf-11f1-960d-95ce6c498b46-rimg-w1200-h600-dce82808-gmir.jpg?v=1796821003",
     "startDate": "2026-12-11T20:00:00+05:30",
     "endDate": "2026-12-12T00:00:00+05:30",
     "url": "https://allevents.in/bangalore/cocktail-night-ft-dj-nash/3900031190609811",
@@ -2144,7 +2218,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "New Year Bash at Tropika Brewing Company",
-    "image": "https://cdn-az.allevents.in/events9/banners/307bcf80-ee54-11f1-8298-0df770291726-rimg-w1200-h600-dc281808-gmir.jpg?v=1796218078",
+    "image": "https://cdn-az.allevents.in/events3/banners/d78dad40-f40b-11f1-9338-d70bfd56807d-rimg-w1200-h600-dc281808-gmir.jpg?v=1796846712",
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T00:00:00+05:30",
     "url": "https://allevents.in/bangalore/new-year-bash-at-tropika-brewing-company/3900031192705258",
@@ -2166,7 +2240,7 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Say goodbye to 2026 in style at Tropika Brewing Company! Jonas Monterio and Spark Manners take over the decks for a night of non-stop music, building up to a special countdown and a fireworks display at midnight.Enjoy unlimited food and beverages, a global cuisine spread and premium drinks, all nigh",
+    "description": "*Say goodbye to 2026 in style at Tropika Brewing Company! Jonas Monteiro and Spark Manners take over the decks for a night of non-stop music, building up to a special countdown and a fireworks display at midnight.Enjoy unlimited food and beverages, a global cuisine spread and premium drinks, all nig",
     "offers": [
       {
         "@type": "AggregateOffer",
@@ -2449,45 +2523,6 @@
         "availabilityEnds": "2027-01-01T00:50:00+05:30",
         "validFrom": "2026-12-04",
         "url": "https://allevents.in/bangalore/the-new-era-nye-2027/3900031209989425"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Nanna Janagalu",
-    "image": "https://cdn-az.allevents.in/events2/banners/8eaa2210-f015-11f1-8f68-25b36ee46704-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796411080",
-    "startDate": "2026-12-09T19:30:00+05:30",
-    "endDate": "2026-12-09T21:00:00+05:30",
-    "url": "https://allevents.in/bangalore/nanna-janagalu/3900031210064040",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Ranga Shankara: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9116",
-        "longitude": "77.5871"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Ekarhari presents Dr. Siddalingaiahs poemsNanna JanagaluDr. Siddalingaiah, the proud poet of this country. The struggle songs written by him are popular all over the country and have ignited the fire of struggle in Kannada households. The singing and music direction of the magical singer Dr. Janardh",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-04",
-        "availabilityEnds": "2026-12-09T21:00:00+05:30",
-        "validFrom": "2026-12-04",
-        "url": "https://allevents.in/bangalore/nanna-janagalu/3900031210064040"
       }
     ]
   },
@@ -2962,6 +2997,84 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Sky Screen",
+    "image": "https://cdn-az.allevents.in/events5/banners/9a47a5e0-f3ab-11f1-960d-95ce6c498b46-rimg-w1200-h600-dc080818-gmir.jpg?v=1796805377",
+    "startDate": "2026-12-19T19:00:00+05:30",
+    "endDate": "2026-12-19T21:00:00+05:30",
+    "url": "https://allevents.in/bangalore/the-sky-screen/3900031251594318",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bhartiya Mall Of Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhartiya City, Thanisandra Main Road, Kannuru, Kannuru, Bengaluru, Karnataka 560064, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0835",
+        "longitude": "77.6434"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Celebrate Christmas with a movie night under the stars at Bhartiya Mall of Bengaluru!Bring your family and friends and enjoy some of your favourite Disney movies on our SkyScreen. Watch The Lion King, Mufasa: The Lion King and Moana on the big screen as you soak in the festive atmosphere.Spend a lov",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-09",
+        "availabilityEnds": "2026-12-19T21:00:00+05:30",
+        "validFrom": "2026-12-09",
+        "url": "https://allevents.in/bangalore/the-sky-screen/3900031251594318"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Snow candle workshop",
+    "image": "https://cdn-az.allevents.in/events4/banners/518f5660-f408-11f1-9338-d70bfd56807d-rimg-w1200-h600-dc080808-gmir.jpg?v=1796845221",
+    "startDate": "2026-12-12T15:00:00+05:30",
+    "endDate": "2026-12-12T16:30:00+05:30",
+    "url": "https://allevents.in/bangalore/snow-candle-workshop/3900031255900221",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Third Wave Coffee, HSR Layout: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 919, 5th Main Road, Opposite AU Small Finance Bank, Sector 7, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9096",
+        "longitude": "77.6326"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Christmas Gel Wax Candle WorkshopCelebrate the festive season by creating your own beautiful gel wax candle. Learn the art of candle making, experiment with festive designs and take home your handmade creation.All materials will be provided. No prior experience required.Note: Venue cover charge of R",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-09",
+        "availabilityEnds": "2026-12-12T16:30:00+05:30",
+        "validFrom": "2026-12-09",
+        "url": "https://allevents.in/bangalore/snow-candle-workshop/3900031255900221"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Christmas Bash 2026",
     "image": "https://cdn-az.allevents.in/events2/banners/29641bc0-efbd-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc280808-gmir.jpg?v=1796373114",
     "startDate": "2026-12-25T20:00:00+05:30",
@@ -3243,17 +3356,6 @@
       {
         "@type": "Offer",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-02",
-        "availabilityEnds": "2027-03-31T16:30:00+05:30",
-        "validFrom": "2026-12-02",
-        "price": "700.00",
-        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
-        "availability": "https://schema.org/InStock",
-        "name": "BLOCK SEAT - PAY @VENUE 3000/-"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
         "availabilityStarts": "2026-12-03",
         "availabilityEnds": "2027-03-31T16:30:00+05:30",
         "validFrom": "2026-12-03",
@@ -3463,17 +3565,6 @@
       {
         "@type": "Offer",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-02",
-        "availabilityEnds": "2027-03-31T16:30:00+05:30",
-        "validFrom": "2026-12-02",
-        "price": "3700.00",
-        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
-        "availability": "https://schema.org/InStock",
-        "name": "TANDEM RIDE "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
         "availabilityStarts": "2026-12-03",
         "availabilityEnds": "2027-03-31T16:30:00+05:30",
         "validFrom": "2026-12-03",
@@ -3653,17 +3744,6 @@
         "availabilityStarts": "2026-12-01",
         "availabilityEnds": "2027-03-31T16:30:00+05:30",
         "validFrom": "2026-12-01",
-        "price": "5500.00",
-        "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
-        "availability": "https://schema.org/InStock",
-        "name": "BIRTHDAY BLAST WITH CAKE CUTTING IN SKY"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-02",
-        "availabilityEnds": "2027-03-31T16:30:00+05:30",
-        "validFrom": "2026-12-02",
         "price": "5500.00",
         "url": "https://allevents.in/bangalore/paramotoring-in-bangalore-tickets/80002234618385",
         "availability": "https://schema.org/InStock",
@@ -3742,78 +3822,6 @@
         "name": "My Hikes INDIA",
         "url": "https://allevents.in/org/my-hikes-india/10715105",
         "description": "MYHIKES is an Outdoor Trekking / Hiking / Camping community to make your Holidays an Adventurous time by Exploring all levels of Challenging terrains at different Landscapes. \n\nCome DISCOVER YOURSELF...Finding yourself is a journey not a destination"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Human Library Bengaluru",
-    "image": "https://cdn2.allevents.in/thumbs/thumb686c9e4ebd3e5.jpg",
-    "startDate": "2026-12-13T16:00:00+05:30",
-    "endDate": "2026-12-13T18:30:00+05:30",
-    "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "away.center-coworking spaces (koramangla)",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "3rd Floor, Eterna, 80 Feet Rd, KHB Colony, Industrial Area, Properties,#9, Koramangala, Bengaluru, Karnataka 560095, India",
-        "postalCode": "560095",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9355566",
-        "longitude": "77.61528640000002"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Welcome to the Human Library: Where Every Story MattersThe Human Library is a safe guided space designed for meaningful non-judgmental conversations. Through thoughtful prompts we invite you to explore diverse perspectives life stories and personal memories in an open and respectful setting.Note: Th",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-01",
-        "availabilityEnds": "2026-12-13T18:30:00+05:30",
-        "validFrom": "2026-12-01",
-        "lowPrice": "400.00",
-        "highPrice": "400.00",
-        "price": "400.00",
-        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-01",
-        "availabilityEnds": "2026-12-13T18:30:00+05:30",
-        "validFrom": "2026-12-01",
-        "price": "400.00",
-        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird Female"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-01",
-        "availabilityEnds": "2026-12-13T18:30:00+05:30",
-        "validFrom": "2026-12-01",
-        "price": "400.00",
-        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird Male"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Human Library Bengaluru",
-        "url": "https://allevents.in/org/human-library-bengaluru/25067310"
       }
     ]
   },
@@ -4132,88 +4140,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Weekend Pool Party, DJ, Belly Dance, Ramp Show, Games, Buffet Dinner &amp; Drinks @ Bengaluru",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6afd6f8d4cd19.jpg",
-    "startDate": "2027-01-02T18:30:00+05:30",
-    "endDate": "2027-01-02T23:45:00+05:30",
-    "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Doddaballapura Main Road",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Doddaballapura Main Rd, Bengaluru, Karnataka, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.1167114",
-        "longitude": "77.5782689"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "The perfect Weekend bash to take you into the New Era is here, featuring sweet deals on Johnnie Walker! Because we believe in #Safety First, all our outposts will be following the necessary safety & hygiene protocols. 1+1 on drinks till 11pm! Belly, Pole Dance, Ramp Show, DJ Music, Indoor Games with",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2027-01-02T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2027-01-02T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-        "availability": "https://schema.org/InStock",
-        "name": "GOLD ENTRY (For our Members only)"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2027-01-02T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-        "availability": "https://schema.org/InStock",
-        "name": "SILVER ENTRY (For General Public &amp; Non-Members)"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-18",
-        "availabilityEnds": "2027-01-02T23:45:00+05:30",
-        "validFrom": "2026-11-18",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/weekend-pool-party-dj-belly-dance-ramp-show-games-buffet-dinner-and-drinks-bengaluru-tickets/80007919443549",
-        "availability": "https://schema.org/InStock",
-        "name": "VIP &amp; SPECIAL ENTRY (For our Special Guests only)"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "priya events",
-        "url": "https://allevents.in/org/priya-events/28435200"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "The Abundance Retreat - Sound Bath+ Vision Board+Meditations",
     "image": "https://cdn2.allevents.in/thumbs/thumb6b16ac3c1a548.jpg",
     "startDate": "2026-12-12T13:00:00+05:30",
@@ -4468,34 +4394,6 @@
         "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
       }
     ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "AI Builders Meet-up, Bangalore",
-    "image": "https://cdn-az.allevents.in/events6/banners/17441890-e5eb-11f1-b8a0-65efcc089f98-rimg-w800-h800-dc181888-gmir.png?v=1795293329",
-    "startDate": "2026-12-09T18:30:00+00:00",
-    "endDate": "2026-12-09T21:30:00+00:00",
-    "url": "https://allevents.in/bengaluru/ai-builders-meet-up-bangalore/4700031093962229",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Bagmane World Technology Centre",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Bagmane World Technology Centre",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9830729",
-        "longitude": "77.6937142"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "An invite-only evening for engineers building agents and AI systems in production. Technical talks, a fireside chat, and real conversations with builders.\n\nAI Builder Night brings together a small group of Bangalore’s engineers working on these questions. You’ll hear technical talks from people buil"
   },
   {
     "@context": "https://schema.org",

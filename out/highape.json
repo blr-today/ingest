@@ -322,6 +322,59 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "A Festival 2027 – Biggest Open-Air NYE Celebration",
+    "url": "https://highape.com/bangalore/events/a-festival-2027-biggest-open-air-nye-celebration-0icwihpqnm",
+    "description": "HighlightsBengaluru’s Biggest Open-Air New Year’s Eve CelebrationMultiple Music Genres: Bollywood, EDM, Commercial, House and MoreInternational Concert-Level So",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/09/4cf3cae0152be3056a6296ce39f8e670.jpg"
+    ],
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Builders' NGV Club",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "National Games Housing Complex KHB, Koramangala, 6th Block, Koramangala, Bengaluru, Karnataka 560047, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.941835,
+        "longitude": 77.625556
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Aqua Fire Events",
+      "url": "https://highape.com/bangalore/organisers/aqua-fire-events-5129a5ddcd"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/a-festival-2027-biggest-open-air-nye-celebration-0icwihpqnm",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Arvind",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-arvind-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ VIHAAN",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-vihaan-iaac"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Adiyogi and Lepakshi Temple One Day Trip By e2e",
     "url": "https://highape.com/bangalore/events/adiyogi-and-lepakshi-temple-one-day-trip-from-bangalore-by-e2e-6pyv8vzfcc",
     "description": "HighlightsVisit the iconic Adiyogi Shiva StatueExplore the historic Lepakshi Temple and its architectureWitness the famous hanging pillarSee the massive monolit",
@@ -599,53 +652,6 @@
         "name": "Sanskruti Landage",
         "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/a6285458/y7t72wpew2igpzuxuklc.jpg",
         "url": "https://highape.com/bangalore/artists/sanskruti-landage-lavwqgkolg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Akashavani ft. Shreyas",
-    "url": "https://highape.com/bangalore/events/akashavani-ft-shreyas-v3re3ooe8a",
-    "description": "HighlightsAn electrifying live music experience featuring Shreyas.Enjoy powerful vocals, energetic performances and popular musical hits.Experience a high-energ",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/88c2917bb5d5f613b92405e70ec61781.png"
-    ],
-    "startDate": "2026-12-09T20:00:00+05:30",
-    "endDate": "2026-12-10T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "GULP - Pub | Bar | Restaurant",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "16, Outer Ring Rd, beside dominos pizza, 3rd Phase, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.925014,
-        "longitude": 77.551093
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "GULP - Pub | Bar | Restaurant",
-      "url": "https://highape.com/bangalore/organisers/gulp-pub-bar-restaurant-wjc5i"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/akashavani-ft-shreyas-v3re3ooe8a",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Shreyas_",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/shreyas-lavwqgkolg"
       }
     ]
   },
@@ -1736,53 +1742,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Bollywood Ladies Night ft DJ Mark",
-    "url": "https://highape.com/bangalore/events/bollytech-wednesday-dj-night-ft-dj-firex-op2xufbktv",
-    "description": "HighlightsBollywood Ladies Night with high-energy desi vibesDJ Mark spinning Bollywood hits and party anthemsGlam crowd with TOCA’s signature party ambiencePrem",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/07/042180f1642924495316916f3bb34b6e.jpg"
-    ],
-    "startDate": "2026-12-09T19:30:00+05:30",
-    "endDate": "2026-12-10T00:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Toca Brigade",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "3rd floor, 25, Brigade Rd, above Levi’s showroom, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.974096,
-        "longitude": 77.607694
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Toca",
-      "url": "https://highape.com/bangalore/organisers/toca"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/bollytech-wednesday-dj-night-ft-dj-firex-op2xufbktv",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ Firex",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-firex-lavwqgkolg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Bollywood Affair",
     "url": "https://highape.com/bangalore/events/bollywood-affair-i727ysar1e",
     "description": "HighlightsDJ NightNon-Stop MusicBollywood NightMouth-Watering AppetizersCocktails and MocktailsStep into a vibrant Bollywood Affair filled with electrifying mus",
@@ -1824,6 +1783,52 @@
         "name": "Dj Wish",
         "image": "https://www.highape.com/highape_logo_header.png",
         "url": "https://highape.com/bangalore/artists/dj-wish"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Bollywood Anthems",
+    "url": "https://highape.com/bangalore/events/bollywood-anthems-6324wz0hnh",
+    "description": "HighlightsA night dedicated to iconic Bollywood anthems and crowd favourites.Sing along to songs everyone knows and loves.Live music performances and an electri",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/09/6d22d3c6d450c877585e9cad0cb957ce.png"
+    ],
+    "startDate": "2026-12-12T20:00:00+05:30",
+    "endDate": "2026-12-13T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Don't Tell Mama - Koramangala",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "71-72, Jyoti Nivas College Rd, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.932685,
+        "longitude": 77.615507
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "sukhwinder singh",
+      "url": "https://highape.com/bangalore/organisers/sukhwinder-singh-ba1b3eba32"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/bollywood-anthems-6324wz0hnh",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "sukhwinder singh",
+        "url": "https://highape.com/bangalore/organisers/sukhwinder-singh-ba1b3eba32"
       }
     ]
   },
@@ -2244,53 +2249,6 @@
         "@type": "Organization",
         "name": "Odyssey Vibes",
         "url": "https://highape.com/bangalore/organisers/odyssey-vibes-ohq2l"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Candy Ladies Night Ft DJ Ceez | Nolimmits Lounge",
-    "url": "https://highape.com/bangalore/events/candy-ladies-night-ft-dj-ceez-nolimmits-lounge-ue1qatalrz",
-    "description": "HighlightsDJ Night ft. DJ&nbsp;CeezBollywood MusicGreat AmbianceMouthwatering AppetizersCocktails and MocktailsStep into a playful, candy-themed party where swe",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/02/a461d6f87627193e60e3baddef35a718.png"
-    ],
-    "startDate": "2026-12-09T20:00:00+05:30",
-    "endDate": "2026-12-10T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "NoLimmits Lounge and Club",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Bengaluru, Ashok Nagar, Bangalore Urban, Karnataka, India, 560025,",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.970303,
-        "longitude": 77.610947
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Nolimmits Lounge & Club",
-      "url": "https://highape.com/bangalore/organisers/nolimmits-lounge--club-a684eceee7"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/candy-ladies-night-ft-dj-ceez-nolimmits-lounge-ue1qatalrz",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ Ceez",
-        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/b6d70e4c/r9ivssn9mj5rech0km2c.jpg",
-        "url": "https://highape.com/bangalore/artists/dj-ceez-lavwqgkolg"
       }
     ]
   },
@@ -3427,6 +3385,59 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Euphoria NYE 2027",
+    "url": "https://highape.com/bangalore/events/euphoria-nye-2027-lxu9h7p6a1",
+    "description": "HighlightsGrand New Year's Eve celebration at BudBee 104 Club, KoramangalaFeaturing Arun Sharma, MTV Star Roadies WinnerSpecial performance by KismatUnlimited f",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/09/dddbb869eef76a938e21276d1af7fb0f.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "BudBee Restobar 104",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "65, Jyoti Nivas College Rd, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.933225,
+        "longitude": 77.614688
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Urban NS Events",
+      "url": "https://highape.com/bangalore/organisers/sunil-7283518d47"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/euphoria-nye-2027-lxu9h7p6a1",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Arun Sharma",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/26/b5f9f3268b86f1f683b6ea9f743f6501.jpg",
+        "url": "https://highape.com/bangalore/artists/arun-sharma-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Kismat",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/01/19/a20eb117f8ce895c7cf9792153940620.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-kismat-fedcty"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Fantastic Fridaze",
     "url": "https://highape.com/bangalore/events/fantastic-fridaze-je10mdzuml",
     "description": "HighlightsDJ NightBollywood NightDance FloorGreat AmbeinceNon-Stop MusicStep into a night of electrifying beats and high-energy vibes as Fantastic Fridaaze take",
@@ -4524,6 +4535,54 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Himalayan Echos – The Hidden Himalayan Kingdom",
+    "url": "https://highape.com/bangalore/events/himalayan-echoes-festival-bir-v9ff4woz2e",
+    "description": "HighlightsTwo-day immersive fantasy-themed New Year festival in Bir, Himachal Pradesh.Five themed realms featuring music, art, workshops and unique experiences.",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/07/6a3ea1bffa09e67953ebcca3c3de4b87.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/08/ba16b3b11a41395eb95b3116ba2ff312.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/08/52a0c994b82a4db7001d6a062be210be.jpg"
+    ],
+    "startDate": "2026-12-30T13:00:00+05:30",
+    "endDate": "2027-01-01T10:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bir Billing Himachal Pradesh",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bir Colony Rd, Bir Colony, Bir, Himachal Pradesh 176077, India",
+        "addressLocality": "Delhi-NCR",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 32.035215,
+        "longitude": 76.716368
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Arya Hospitality & Entertainment",
+      "url": "https://highape.com/bangalore/organisers/arya-hospitality-entertainment-fssqx"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/himalayan-echoes-festival-bir-v9ff4woz2e",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Arya Hospitality & Entertainment",
+        "url": "https://highape.com/bangalore/organisers/arya-hospitality-entertainment-fssqx"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Holly Bolly Ladies Night",
     "url": "https://highape.com/bangalore/events/holly-bolly-ladies-night-dj5z771m9p",
     "description": "HighlightsDJ NightNonstop MusicBollywood MusicPunjabi MusicBollytechFree drinks for ladiesGreat AmbianceMouthwatering AppetizersCocktails and MocktailsEvery Sun",
@@ -4865,53 +4924,6 @@
         "name": "DJ JITHZ",
         "image": "https://www.highape.com/highape_logo_header.png",
         "url": "https://highape.com/bangalore/artists/dj-jithz-u2ng"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "In SINC | DJ SINC brings mid-week sound at HOD CLUB",
-    "url": "https://highape.com/bangalore/events/in-sinc-dj-sinc-brings-mid-week-sound-at-hod-club-kn6vx6ic0t",
-    "description": "HighlightsDJ SINC live for a mid-week music experienceA curated night of music and nightlife in KoramangalaWednesday night party at HOD ClubValet parking availa",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/f4d8909e486b9c6afe292babe25ee194.jpg"
-    ],
-    "startDate": "2026-12-09T20:00:00+05:30",
-    "endDate": "2026-12-10T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "HOD - House Of Dopamine Brewery LLP",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "36, 4th B Cross, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.933648,
-        "longitude": 77.614883
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "HOD - House Of Dopamine",
-      "url": "https://highape.com/bangalore/organisers/khushi-s-g-6b5ce5a5aa"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/in-sinc-dj-sinc-brings-mid-week-sound-at-hod-club-kn6vx6ic0t",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ SINC",
-        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/07/28/1bdb34bb82552176591e93da37365ae7.png",
-        "url": "https://highape.com/bangalore/artists/dj-sinc-rju9"
       }
     ]
   },
@@ -5606,53 +5618,6 @@
         "name": "DJ SYE!",
         "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/11/20/43742984e76ca27537238a4410c6d428.jpg",
         "url": "https://highape.com/bangalore/artists/dj-sye-u6k8"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Bollywood Ladies Night ft DJ Dhruv",
-    "url": "https://highape.com/bangalore/events/ladies-night-bollywood-dj-ft-dj-dhruv-p0yxpja9w9",
-    "description": "HighlightsSpecial Ladies Night every WednesdayFree entry for couples and ladiesComplimentary drinks for all ladiesLive DJ performance by DJ DhruvNeon-themed amb",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/07/5fb390339991f93a9581e85930dab241.jpg"
-    ],
-    "startDate": "2026-12-09T19:30:00+05:30",
-    "endDate": "2026-12-10T00:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Toca Koramangala",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "122/A, 105, 1st A Cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.934957,
-        "longitude": 77.61598
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Toca",
-      "url": "https://highape.com/bangalore/organisers/toca"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/ladies-night-bollywood-dj-ft-dj-dhruv-p0yxpja9w9",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ DHRUV",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-dhruv-a92m"
       }
     ]
   },
@@ -8258,7 +8223,7 @@
     "url": "https://highape.com/bangalore/events/nolimmits-thursday-ft-electro-smashers-nolimmits-hyrryqook6",
     "description": "HighlightsRetro-meets-modern Bollywood nightCurated by Electro SmashersNon-stop Bollywood beats and dancingTropical cinema-inspired setting30% off on total food",
     "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/08/1624fd53c67352b3d49675a5ca20a82b.png"
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/07/c11719fe666206de291657ad0c9a3c89.png"
     ],
     "startDate": "2026-12-10T20:00:00+05:30",
     "endDate": "2026-12-11T01:00:00+05:30",
@@ -8281,8 +8246,8 @@
     },
     "organizer": {
       "@type": "Organization",
-      "name": "EVENTUROUZ NETWORKS",
-      "url": "https://highape.com/bangalore/organisers/eventurouz-networks-d9d4f495e8"
+      "name": "Nolimmits Lounge & Club",
+      "url": "https://highape.com/bangalore/organisers/nolimmits-lounge-club-9ubdh"
     },
     "offers": {
       "@type": "Offer",
@@ -8630,53 +8595,6 @@
         "name": "DJ Allen",
         "image": "https://www.highape.com/highape_logo_header.png",
         "url": "https://highape.com/bangalore/artists/dj-allen-lavwqgkolg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Off Beat Wednesday ft. DJ Arvind Singh | Cubora Koramangala",
-    "url": "https://highape.com/bangalore/events/off-beat-wednesday-ft-dj-arvind-singh-cubora-koramangala-9-dec-abyh58dmkh",
-    "description": "HighlightsDJ Arvind Singh live on the decksBollywood and commercial dance-floor hits3 Cocktails + 1 Quick BiteFree entry for couples and girls with RSVP / guest",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/30/e5510fb7691c967594f36fc912288828.jpg"
-    ],
-    "startDate": "2026-12-09T20:00:00+05:30",
-    "endDate": "2026-12-10T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Cubora - A luxury nightclub experience",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground & 1st floor, Kartan fabrics No.44, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.934042,
-        "longitude": 77.615635
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Cubora - A Luxury Nightclub Experience",
-      "url": "https://highape.com/bangalore/organisers/cubora-blr-7p9s4"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/off-beat-wednesday-ft-dj-arvind-singh-cubora-koramangala-9-dec-abyh58dmkh",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ ARVIND SINGH",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-arvind-singh-lavwqgkolg"
       }
     ]
   },
@@ -11129,6 +11047,53 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Super Saturday – Glow Edition",
+    "url": "https://highape.com/bangalore/events/super-saturday-glow-edition-night-volt-ha8dido2ow",
+    "description": "HighlightsBollywood music and party anthemsDJ Jeevan In Mix liveFree drinks for ladiesComplimentary glowsticksSpectacular lights and vibrant party atmosphereSat",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/09/fce35eb7e8f7ead9821dd692047f9af6.jpg"
+    ],
+    "startDate": "2026-12-12T20:00:00+05:30",
+    "endDate": "2026-12-13T00:30:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Night Volt Pub & Resto Bar - Koramangala",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd Floor, 146, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.933848,
+        "longitude": 77.619795
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Saamir Highspinn",
+      "url": "https://highape.com/bangalore/organisers/saamir-highspinn-1700002963"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/super-saturday-glow-edition-night-volt-ha8dido2ow",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Dj Jeevan",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/e47d45b5/yvwmadrmps7hlsiwgabh.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-jeevan-1"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Superstar Sambavam – Thalaivar Birthday Kondattam",
     "url": "https://highape.com/bangalore/events/superstar-sambavam-thalaivar-birthday-kondattam-9xnrm3epfp",
     "description": "HighlightsGrand celebration of Thalaivar's birthdayFeaturing Harsh The DJ and DJ Jabby WarneSupported by DJ KramHigh-energy South Indian music and DJ performanc",
@@ -11950,52 +11915,6 @@
         "@type": "Organization",
         "name": "AE Food & Beverages Pvt Ltd",
         "url": "https://highape.com/bangalore/organisers/ae-food-beverages-pvt-ltd-tgqgi"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Grand Eve 27 – New Year's Eve Celebration",
-    "url": "https://highape.com/bangalore/events/the-grand-eve-27-3xiw6oflt5",
-    "description": "HighlightsNew Year's Eve celebration presented by Pincode HotelsWelcome 2027 with friends, family and loved onesA festive evening filled with celebration and ex",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/06/c656435715a33a94f6cfc4f0dd744569.jpg"
-    ],
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2027-01-01T00:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Pincode Hotels",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1-8-180/B, Sardar Patel Rd, Jogani, Paradise Circle, Secunderabad, Hyderabad, Telangana 500003, India",
-        "addressLocality": "Hyderabad",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 17.442684,
-        "longitude": 78.484296
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "pincodehotel",
-      "url": "https://highape.com/bangalore/organisers/pincodehotel-ysvpg"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/the-grand-eve-27-3xiw6oflt5",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Organization",
-        "name": "pincodehotel",
-        "url": "https://highape.com/bangalore/organisers/pincodehotel-ysvpg"
       }
     ]
   },
@@ -13097,53 +13016,6 @@
         "@type": "Organization",
         "name": "Lourd Vijay",
         "url": "https://highape.com/bangalore/organisers/lourd-vijay-ea1818cbe5"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "White Party ft. Sahil NRG – Bombay Adda Bengaluru",
-    "url": "https://highape.com/bangalore/events/white-party-ft-sahil-nrg-bombay-adda-bengaluru-so91le7o9j",
-    "description": "HighlightsExperience an exclusive all-white themed party.Featuring Sahil NRG.Dance to Bollywood anthems and electrifying beats.Stunning all-white party setup.Sp",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/08/edab2ddff4908bc7810330fee8852b3d.png"
-    ],
-    "startDate": "2026-12-09T21:00:00+05:30",
-    "endDate": "2026-12-10T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Bombay Adda",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Z1 CONSTRUCTION BUILDING 5TH FLOOR,NEXT TO SAPNA BOOK HOUSE, 6, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560085, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.936208,
-        "longitude": 77.616121
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bombay Adda Bengaluru",
-      "url": "https://highape.com/bangalore/organisers/bombay-adda-bengaluru-1c67df9e0a"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/white-party-ft-sahil-nrg-bombay-adda-bengaluru-so91le7o9j",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ Sahil",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-sahil-lavwqgkolg"
       }
     ]
   },

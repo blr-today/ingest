@@ -1,51 +1,5 @@
 [
   {
-    "@type": "EducationEvent",
-    "name": "Fading Light: Pigments, Photography and Poetry",
-    "location": {
-      "@type": "Place",
-      "name": "Science Gallery Bengaluru",
-      "address": "Science Gallery, Bangalore",
-      "url": "https://maps.app.goo.gl/KGRdv5FK3jrHrZk5A"
-    },
-    "startDate": "2026-12-27T11:00:00+05:30",
-    "endDate": "2026-12-27T12:00:00+05:30",
-    "description": "Photographs don't always begin with cameras. Sometimes, they begin with flowers, greens, roots, and spices.\n\nJoin Thejaswini for a hands-on exploration of anthotypes, drawing colour from flowers, spinach, beetroot, and turmeric, and letting sunlight do the rest. There's no fixed formula here, through making, comparing, and experimenting, you discover how colour, light, and time shape an image—and how fading can be just as telling as appearing.",
-    "url": "https://quantum.scigalleryblr.org/programmes?p=fading-light",
-    "isAccessibleForFree": true,
-    "maximumAttendeeCapacity": "50",
-    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FSGB03097%20Large.jpg-1786793756446?alt=media&token=33519556-1369-42fe-b714-2cd8b6fdbf6e",
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "S. Thejaswini"
-      }
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "Signalling Showdown",
-    "location": {
-      "@type": "Place",
-      "name": "Lecture Hall, Science Gallery Bengaluru",
-      "address": "Science Gallery, Bangalore",
-      "url": "https://maps.app.goo.gl/zDThc5Ws9PvEWicj6"
-    },
-    "startDate": "2026-12-20T15:00:00+05:30",
-    "endDate": "2026-12-20T16:30:00+05:30",
-    "description": "Do you ever find yourself getting competitive over a game of LUDO or UNO? Or perhaps you just think biology is cool? Either way, this session is for you!\n\nJoin Ipsa for a Game On programme where you’ll get the chance to play a science-inspired card game. Step into the membrane of a macrophage, chase down bacteria, and race against other players to be the first to catch your target.\n\nYou'll also get to meet the creators behind the game and share your thoughts on what makes it fun, engaging, or perhaps what you would do differently Come along to play, compete, and help shape a game that brings science to the table!",
-    "url": "https://quantum.scigalleryblr.org/programmes?p=signalling-showdown",
-    "isAccessibleForFree": true,
-    "maximumAttendeeCapacity": "50",
-    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FCogame_jpeg_optimized_250.jpg-1796802264822?alt=media&token=97c71a50-edee-43db-b706-130661439c67",
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Ipsa Jain"
-      }
-    ]
-  },
-  {
     "@type": "VisualArtsEvent",
     "name": "POROUS MATTER",
     "location": {
@@ -350,6 +304,52 @@
       {
         "@type": "Person",
         "name": "Manasvi CM"
+      }
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "A Little Mystery, Lots of Chemistry",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/CPk9VbHXUCvi8oiK9"
+    },
+    "startDate": "2026-12-27T11:00:00+05:30",
+    "endDate": "2026-12-27T12:00:00+05:30",
+    "description": "Can chemistry be an artist's secret ingredient? \n\nWhat if a blank sheet of paper had a secret waiting to be revealed? Join Thejaswini as she explores the magic of invisible ink, experimenting with everyday ingredients to discover how acids, bases, and natural indicators create unexpected bursts of colour. Write, doodle, and get creative, then watch your hidden messages and artwork come to life, all while uncovering the chemistry behind the magic!",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=a-little-mystery-lots-of-chemistry",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FWhatsApp%20Image%202026-12-09%20at%204.31.44%20PM%2022.jpg-1796817848620?alt=media&token=d407b05d-1d4c-4672-89fd-7f18c994e514",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "S. Thejaswini"
+      }
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Accordion Zoo",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/CPk9VbHXUCvi8oiK9"
+    },
+    "startDate": "2026-12-20T15:00:00+05:30",
+    "endDate": "2026-12-20T16:30:00+05:30",
+    "description": "Invent a creature. Then make it work. Join Ipsa to draw, warp and test imaginary life forms in a museum where the real and the made-up share the same shelves. Bring your creation to life, and fold your discoveries into an accordion zine to take home. \n\nYou don't need any prior artistic experience, just a little curiosity and an appetite for the weird and wonderful!\n",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=accordion-zoo",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2Fanimals_-_ipsa_jain_optimized_250.png-1796818429562?alt=media&token=f176f5a1-ae93-43de-81a9-f1e9f552259a",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Ipsa Jain"
       }
     ]
   }
