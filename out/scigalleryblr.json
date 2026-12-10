@@ -282,7 +282,7 @@
   },
   {
     "@type": "EducationEvent",
-    "name": "In a galaxy, far, far away",
+    "name": "In a galaxy, far, far away...",
     "location": {
       "@type": "Place",
       "name": "Lecture Hall, Science Gallery Bengaluru",
@@ -350,6 +350,29 @@
       {
         "@type": "Person",
         "name": "Ipsa Jain"
+      }
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Art Matters: What the Science Says",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/vB55MLE5Gvv2i6Wf9"
+    },
+    "startDate": "2026-12-20T11:00:00+05:30",
+    "endDate": "2026-12-20T13:00:00+05:30",
+    "description": "What if art was not a luxury, but a necessity for health? Generative AI is able to produce compelling images and words without a body. So the often missed question arises: why do humans engage with the arts?\n\nIn this participatory public lecture, Krina Patel draws on research into the body-in-thinking, the senses and memory, and making by hand, including a World Health Organization review of over 3,000 studies on the arts in health and wellbeing. She also looks at what recent studies show about AI and creativity. Between the ideas, you'll try hands-on sensory activities from her book, \"An Artwork a Day\", drawing on everyday experiences, and then reflect together.\n\nPhoto Credit: Joel Benjamin\nImage courtesy of Quiet Elephant Editions",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=art-matters",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2F07.a_An-Artwork-a-Day_Logo_Web.png-1796904696380?alt=media&token=bb811c7d-f69c-4e13-a1fa-10776c707593",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Krina Patel"
       }
     ]
   }
