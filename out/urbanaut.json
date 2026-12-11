@@ -209,7 +209,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 34,
+    "remainingAttendeeCapacity": 31,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -262,7 +262,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -405,7 +405,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 58,
+    "remainingAttendeeCapacity": 57,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -625,104 +625,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Basavanagudi Thindi food walk.",
-    "description": "Embark on a flavour-packed, purely vegetarian food walk through the timeless culinary lanes of Basavanagudi — a true veggie paradise nestled in the heart of South Bengaluru. They say on a food walk, the food speaks for itself, and here, every crispy bite and aromatic sip has its own story to tell.Get ready to dig into a medley of local favourites — melt-in-your-mouth khali dosa, the soft and lacey neer dosa, the ever-popular set dosa, comforting chow chow bath, indulgent damrot, classic idli-poori sagu, crunchy vada, rava idli, rava vada, and some addictive nippattu to pair with your steaming cup of tea or perfectly brewed filter coffee.And if your taste buds are still craving more, don’t worry — Basavanagudi always has room for another round of Davangere benne dosa, a crispy sagu masala dosa, or that tangy, temple-style puliyogare.Now, about where we’re eating… our lips are sealed! That’s half the fun, isn’t it?Join us for this walk, and you’ll uncover some of Basavanagudi’s most iconic and heritage food spots, tucked away in corners where time slows down and taste takes over. So lace up your shoes, bring your appetite, and let’s walk, eat, chat, and rediscover namma Basavanagudi — one bite at a time.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C43412EC0DE2411CB682C11BF1563E4F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/65D13DCBFB4D4650AC6DD04F790CF959_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/04EA95F6FCE04B15B0B45740526EEDF4_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/497B337CFE82441191BAC3A48BFB6C51_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/047E40A709B6493BB28CB75F1533EDF9_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2948FD5E0D9244968D07EB6E11EC0DE6_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T16:30:00+05:30",
-    "endDate": "2026-12-11T19:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9455888,
-        "longitude": 77.5712556
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 10,
-    "remainingAttendeeCapacity": 9,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 800.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bengaluru by foot",
-      "description": "Heritage, food & architectural walks in Bangalore.",
-      "url": "https://urbanaut.app/partner/benbyfoot",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/27C2FC7D16BA498E8A60DB4BA010AC49_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/basavanagudi-thindi-food-walk#2026-12-11T1630",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Basavanagudi Thindi food walk.",
-    "description": "Embark on a flavour-packed, purely vegetarian food walk through the timeless culinary lanes of Basavanagudi — a true veggie paradise nestled in the heart of South Bengaluru. They say on a food walk, the food speaks for itself, and here, every crispy bite and aromatic sip has its own story to tell.Get ready to dig into a medley of local favourites — melt-in-your-mouth khali dosa, the soft and lacey neer dosa, the ever-popular set dosa, comforting chow chow bath, indulgent damrot, classic idli-poori sagu, crunchy vada, rava idli, rava vada, and some addictive nippattu to pair with your steaming cup of tea or perfectly brewed filter coffee.And if your taste buds are still craving more, don’t worry — Basavanagudi always has room for another round of Davangere benne dosa, a crispy sagu masala dosa, or that tangy, temple-style puliyogare.Now, about where we’re eating… our lips are sealed! That’s half the fun, isn’t it?Join us for this walk, and you’ll uncover some of Basavanagudi’s most iconic and heritage food spots, tucked away in corners where time slows down and taste takes over. So lace up your shoes, bring your appetite, and let’s walk, eat, chat, and rediscover namma Basavanagudi — one bite at a time.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C43412EC0DE2411CB682C11BF1563E4F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/65D13DCBFB4D4650AC6DD04F790CF959_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/04EA95F6FCE04B15B0B45740526EEDF4_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/497B337CFE82441191BAC3A48BFB6C51_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/047E40A709B6493BB28CB75F1533EDF9_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2948FD5E0D9244968D07EB6E11EC0DE6_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T16:30:00+05:30",
-    "endDate": "2026-12-11T19:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9455888,
-        "longitude": 77.5712556
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 18,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 800.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bengaluru by foot",
-      "description": "Heritage, food & architectural walks in Bangalore.",
-      "url": "https://urbanaut.app/partner/benbyfoot",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/27C2FC7D16BA498E8A60DB4BA010AC49_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/basavanagudi-thindi-food-walk#2026-12-11T1630",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Bangalore by Post",
     "description": "\"Bangalore by Post is a curated heritage walk that explores the evolution of postal communication in Bangalore during the colonial period. The walk focuses on Bangalore Cantonment and traces how communication systems developed from the 1860s to 1947.This is a research-driven experience that goes beyond buildings. Attendees will engage with original postal covers, postmarks, and archival material from Bangalore, offering a rare insight into how letters travelled, who used these systems, and what they reveal about everyday life in the city.Led by philatelist Varun Khanna, the experience includes a focused showcase of philatelic artefacts and detailed explanations of postal systems during the colonial period.Please note that the fee is not for access to the site, but rather for the curation of the experience.https://bengaluruprayana.com/terms-conditions-walks/\"",
@@ -906,7 +808,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1871,
+    "remainingAttendeeCapacity": 1843,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -962,7 +864,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 1871,
+    "remainingAttendeeCapacity": 1843,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1149,7 +1051,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 59,
+    "remainingAttendeeCapacity": 58,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -1335,7 +1237,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 180,
-    "remainingAttendeeCapacity": 113,
+    "remainingAttendeeCapacity": 109,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1355,55 +1257,6 @@
       "Live GIG",
       "Local",
       "Music",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "The ROAR and The Squeak!",
-    "description": "The ROAR and The Squeak! Puppet Show, Art Session and some Fun-Time!For 5-8 Year-OldsVenue: The Gallery, Bangalore Creative CircusDate: 12th December, 2026 (Saturday)Time: 11:00 AM – noon (12:00 PM)About the SessionInspired by the Panchatantra Story, meet the mighty lion and the tiny mouse in a charming puppet show. Amidst a mini-theatrical setting, experience jungle-travel through an exclusive script, enacted with handmade puppets and sing-along songs. Children will then be guided through an art activity to create an animated lion – their imaginative storytelling version of the character on paper!A perfect blend of art, imagination, and storytelling: come and create your own jungle tale!Learnings from the Puppet Show: Emotions, friendship, jungle-life, city life, empathy, kind behaviourLearnings from the Art Activity: Drawing with basic art skills, story-making and storytellingPlease Note: This event is exclusively for Kids, and a part of the Bengaluru Jatre festival. Accompanying parent(s) (if needed) can have an additional ticket in the booking.About The Puppeteer/Artist/HostFor Aditi, creativity is a loop of endless possibility: art sparks a character, and story breathes life through imagination. After beginning her career as a UX/UI Design professional in Bengaluru and practicing it for more than a decade; she has been pursuing the joy of imaginative expressions through her venture, band of beads. Narratives are woven through beading, fabrics, and puppetry - crafting tiny worlds with big hearts. Art. Story. Repeat!About the VenueBangalore Creative Circus is an urban living lab for regenerative systems, communities, and cultures. Our physical space is a 20,000 sqft industrial warehouse converted using repurposed materials into an experience centre for sustainability solutions, a learning centre, a creative arts hub, a farm-to-table restaurant, edible gardens, and a community centre for events, workshops, and performances.About the FestivalBengaluru Jatre is a Government of Karnataka initiative, led by the Chief Minister and spearheaded by Bengaluru Development Minister Shri Krishna Byre Gowda, with support from city government agencies.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A2D106BAF8C5480EA9422B56903A3A3E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/ECCFA4409BBD433F9B2EAC99CA492D22_converted_webp.webp"
-    ],
-    "startDate": "2026-12-12T11:00:00+05:30",
-    "endDate": "2026-12-12T12:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "12/2, Yeshwanthpur Industrial Suburb, Estate, Bengaluru, Karnataka 560086, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 13.0138897,
-        "longitude": 77.5481114
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 58,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "band of beads",
-      "description": "Theme Products. Art Sessions. Puppet Shows.",
-      "url": "https://urbanaut.app/partner/bandofbeads",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/64D69E0C655A45E69D73856CFF48D3A8_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-roar-and-the-squeak",
-    "keywords": [
-      "Live GIG",
-      "Local",
-      "Workshop",
-      "Active",
       "Art & culture",
       "URBANAUT"
     ]
@@ -1775,7 +1628,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 940,
+    "remainingAttendeeCapacity": 929,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -1821,7 +1674,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 17,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1896,8 +1749,8 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/640156DD5F3A4FAA85AB1A1438236DF2_converted_webp.webp"
     ],
-    "startDate": "2026-12-13T07:30:00+05:30",
-    "endDate": "2026-12-13T09:30:00+05:30",
+    "startDate": "2026-12-20T07:30:00+05:30",
+    "endDate": "2026-12-20T09:30:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -1958,7 +1811,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 55,
-    "remainingAttendeeCapacity": 55,
+    "remainingAttendeeCapacity": 50,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -1975,52 +1828,6 @@
     },
     "url": "https://urbanaut.app/spot/krishnamayi",
     "keywords": [
-      "Live GIG",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Lasya - The Duet Edition",
-    "description": "Lasya, Aangan's intimate Friday evening of classical dance, returns as a duet. Smrithi Sridhar and Divya Dharmarajan share the stage in a joint Bharatanatyam performance - one vocabulary, two voices, moving in dialogue with each other through the evening. Join us for an evening of rhythm, grace and quiet conversation in movement.Presented by Aangan at Shoonya.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F84714313B2349B1A39F6A22E5CA532F_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T19:30:00+05:30",
-    "endDate": "2026-12-11T20:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "4th Floor, B Block, Brahmananda Court, 37, Lal Bagh Main Rd, K.S. Garden, Raja Ram Mohanroy Extension, Sudhama Nagar, Bengaluru, Karnataka 560027, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9596437,
-        "longitude": 77.5873823
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 68,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 375.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Shoonya - Centre for Art and Somatic Practices",
-      "description": "An independent arts space in Bengaluru bringing together artists, communities and curious minds through performance, movement, music, conversations and experimentation. Whether it's a performance, a workshop or simply an encounter with something new, there's always something to discover at Shoonya.",
-      "url": "https://urbanaut.app/partner/shoonya-centre-for-art-and-somatic-practices",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DF4BAB3BA37F42D2855042AA499FFABF_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/lasya-the-duet-edition",
-    "keywords": [
-      "Leisure",
       "Live GIG",
       "Art & culture",
       "URBANAUT"
@@ -2172,60 +1979,7 @@
       "url": "https://urbanaut.app/partner/thecountrysupperclub",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/66866A13F52D4842808A3F76B17D0C9F_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/oota-the-kodava-way-18353#2026-12-13T1200",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Oota, The Kodava Way - Puthari Edit",
-    "description": "A Kodava feast, straight from Coorg to Whitefield!Whitefield, we're finally in your neighbourhood!You've probably visited Coorg for its misty mornings, coffee estates, winding roads and weekend getaways. But how well do you really know the food of the land?This December, The Country Supper Club invites you to discover Coorg through its food, traditions and the stories that make Kodava cuisine so special.And this isn't just any Oota. We're celebrating Puthari, the traditional harvest festival of Coorg, a time when families come together to celebrate the season's first rice harvest with food, festivities and plenty of cheer!Expect a generous, traditional Kodava meal served on a banana leaf, featuring favourites like Kadambuttu, Pandi Curry, Koli Curry, Ghee Rice, an assortment of local preparations, pickles and accompaniments, and festive specials like Thambutt and Akki Payasa.Discover how locally grown spices, traditional cooking techniques and ingredients like kachampuli give Kodava food its distinctive flavours. We'll share a little about the culture, the stories behind the dishes and what it means to eat like a local in Coorg.And because a good feast deserves a good drink, your ticket also includes free Geist beers!Event DetailsDate: Sunday, 13th December 2026Time: 12 & 2 PM ( 2 slots)Venue: Neeru Bar & Kitchen, Whitefield, Bengaluru*Landmark:*Near ITPL, opposite Prestige ShantiniketanPrice: ₹2,500 per person + taxes (Children 10yrs and below & Senior Citizens spl offer)Includes: Traditional Kodava banana-leaf meal, Puthari festive specials and Geist beer on the house.A little bit of Coorg, a whole lot of food, and one very good reason to spend your Sunday with us!See you at the table!",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/E0266DEC8B9A41E8A11DBE1815C54D27_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0E1B2A75C3F34F0F92DB11A487A7635E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0F88F5E62B4948D19FA297CB251564DB_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9C0FB8F232144803B5DB7144B5C7173D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/DD7D59FA1B7A486291A0AB681ECD3210_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1094E107876642E3825693B0317969D9_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1630653D6F6843C794A3257BF722DE12_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/28D38B1592654FF7849569F7645F2C29_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/80317EB0092F4C1EA100F6C4B53F3701_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/502E2D94BDF84625BDD6F5FEF0133B0F_converted_webp.webp"
-    ],
-    "startDate": "2026-12-13T14:00:00+05:30",
-    "endDate": "2026-12-13T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Plot No 5-PI, ITPL Main Rd, KIADB Export Promotion Industrial Area, Whitefield, Bengaluru, Karnataka 560066, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9876997,
-        "longitude": 77.7267763
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 45,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Country Supper Club",
-      "description": "Savouring food through an intimate experience over conversations and company.",
-      "url": "https://urbanaut.app/partner/thecountrysupperclub",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/66866A13F52D4842808A3F76B17D0C9F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/oota-the-kodava-way-18353#2026-12-13T1400",
+    "url": "https://urbanaut.app/spot/oota-the-kodava-way-18353",
     "keywords": [
       "Food & drink",
       "URBANAUT"
@@ -2255,8 +2009,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 45,
+    "maximumAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 7,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -2376,52 +2130,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Toss Social: Ladies’ Edition",
-    "description": "TOSS SOCIAL: LADIES’ EDITION BY MXYD 🥗💃Ladies, it's time to toss things up! 💃💃 Join us for an afternoon of good food, great conversations and a whole lot of fun.Sarah is bringing the nutrition know-how and food secrets to help us eat smarter minus the boring lectures and guilt trips. Expect a few fun surprises and playful experiences along the way. Then it's aprons on, knives out (for the veggies, obviously!) and time to chop, toss, mix and create some seriously delicious salads. We'll wrap things up with a yummy brunch and plenty of giggles!📅 12 December 2026⏰ 12 PM – 3 PM📍 Copper + Cloves, DomlurCome curious, bring your appetite and leave with fresh ideas, new connections and happy taste buds. Good food, great women and absolutely no boring conversations!",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/15DFB94F2165440BB83D361AF3F32697_converted_webp.webp"
-    ],
-    "startDate": "2026-12-12T12:00:00+05:30",
-    "endDate": "2026-12-12T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "4th floor, 167, 2nd Cross Rd, Stage 2, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9639437,
-        "longitude": 77.638474
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 19,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "MXYD",
-      "description": null,
-      "url": "https://urbanaut.app/partner/mxyd",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/A5FC9253977846879ADA5DB29156950D_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/toss-social-ladies-edition",
-    "keywords": [
-      "Wellness",
-      "Pop-up Event",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "WIND",
     "description": "WIND is a bold new international collaboration bringing together The New Zealand Dance Company (Aotearoa New Zealand) and Nritarutya Dance Company (India), a meeting of contemporary dance, cultural knowledge, and genuine artistic exchange, led by celebrated international choreographers Moss Te Ururangi Patterson and Mayuri Upadhya.This is not fusion. It's dialogue between two companies bringing their own histories, movement languages, and ways of knowing to a shared stage, exploring identity, ancestry, belonging, spirituality, and humanity's enduring relationship with the natural world.The work draws its breath from two places an ocean apart: the coastal landscape of Tulu Nadu, Karnataka, and the volcanic waters of Taupō, known to Māori as Taupō Hau Rau, \"The Lake of One Hundred Winds.\" In both places, wind is never just weather. It's memory. It's spirit. It's the hau, the breath of life itself, passed down through generations of ritual and story. WIND finds where these two understandings of wind meet and lets them speak to each other. An original score weaves contemporary classical composition with Indian folk music, creating a distinctive sound world that reflects the meeting of cultures at the heart of the work. Premiering in India, WIND is a celebration of what becomes possible when two distinct artistic traditions choose to move together.",
@@ -2443,7 +2151,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 54,
+    "remainingAttendeeCapacity": 46,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2661,7 +2369,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 21,
+    "remainingAttendeeCapacity": 16,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -2681,50 +2389,6 @@
       "Leisure",
       "Workshop",
       "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Christmas Special Drama Lab with Soooo Dramatic!",
-    "description": "This winter, join Soooo Dramatic for an exclusive, Christmas-special Drama Lab! 🎄Inspired by the Dr. Seuss classic, “How the Grinch Stole Christmas!” we’re taking your kids on a 4-week journey into Whoville, packed with storytelling, prop-making art, a Grinch STEM challenge, and LOTS of drama.Best part? You’re invited to see it all come together at their final showcase performance! ✨When: 3rd to 23rd of December🚨 ONLY 8 SLOTS AVAILABLE.IMPORTANT: When choosing the dates, choose the accurate start date for the programme. For example, if you'd like to attend from the 10th of Dec onward, choose the date 10th of Dec, and the ticket price will automatically calculate the costing for the classes from the 10th till the 23rd of Dec. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CD3549A11060496DB7A22BBB6EF45271_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D248E9D44AE04509A56F601E82D4908B_converted_webp.webp"
-    ],
-    "startDate": "2026-12-10T16:30:00+05:30",
-    "endDate": "2026-12-10T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Coro",
-      "address": "XJ6P+7VC, Kempegowda Service Rd, near Paramahansa Yogananda Road, Domlur I Stage, 1st Stage, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9607824,
-        "longitude": 77.6372145
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 8,
-    "remainingAttendeeCapacity": 8,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 3209.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Coro",
-      "description": null,
-      "url": "https://urbanaut.app/partner/corospace",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0F2E55DAAA19467D96CA7AFC8F33B7A0_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/christmas-special-drama-lab-with-soooo-dramatic#2026-12-10T1630",
-    "keywords": [
       "URBANAUT"
     ]
   },
@@ -2886,7 +2550,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 75,
+    "remainingAttendeeCapacity": 74,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3046,7 +2710,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 250,
-    "remainingAttendeeCapacity": 243,
+    "remainingAttendeeCapacity": 242,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3222,52 +2886,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Secret Santa Social",
-    "description": "Secret Santa can be a gentle, thoughtful way to close the year, especially when it brings together good food, thoughtful finds, and the joy of meeting someone new. This December, Copper + Cloves, Champaca, No Nasties, and Love Me Twice are coming together for a cosy festive evening in Indiranagar.We're inviting you to our take on Secret Santa, where good food, books, thoughtful finds, and a little festive cheer come together over slow conversations, getting to know someone new, and finding a gift for a stranger who might just become a friend. It's a chance to step away from the usual holiday rush, spend time in a beautiful shared space, and celebrate the season in good company.How it works:We begin with a few light icebreakers led by Sarah, founder of Copper + Cloves, to help everyone settle in, loosen up, and get talking.Once everyone is comfortable, the Secret Santa begins! You'll pick a chit, find your buddy, and spend a few minutes getting to know them. Then comes the fun part: finding a gift for your new friend, with a little help from the wonderful finds our participating brands have brought together. There's something quite lovely about choosing a gift for someone you've only just met, paying attention to the little things they share, and hoping you get it just right. And of course, you'll leave with a gift chosen for you, too.Cover Charges:Your ticket is INR 1,099, of which INR 899 goes towards the Secret Santa gift for your match. The remaining amount covers a special, festive drink from Copper + Cloves. Enjoy your drink as you browse, explore, pick out a gift, and spend the evening getting to know your Secret Santa buddy.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5D262CB1D0AC4D1F87F6EF478B879F0D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C245EE770632427A9B17AAB1D82DCC5E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/37378282CE53492FB71598A43E67C11C_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T19:00:00+05:30",
-    "endDate": "2026-12-11T20:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Copper + Cloves",
-      "address": "549A, 9th A Main Rd, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9777487,
-        "longitude": 77.6372497
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 16,
-    "remainingAttendeeCapacity": 3,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1153.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Copper + Cloves / the Studio",
-      "description": "We are all about nourishing food and creating spaces for connection",
-      "url": "https://urbanaut.app/partner/copperandcloves",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/nshsfsskhh-1712642015732ccbnwlogo011jpeg.jpeg"
-    },
-    "url": "https://urbanaut.app/spot/secret-santa-social",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Design Thinking Bootcamp",
     "description": "A 2-day, 14-hour immersive Design Thinking Bootcamp led by Vishal Mimani, designed for anyone who wants to become better at understanding problems, generating ideas and creating human-centered solutions.Forget passive learning. Over two action-packed days working on real-world challenges and learning through hands-on activities, collaboration and experimentation. You will discover how to move beyond assumptions, ask better questions, uncover real user needs and turn insights into solutions that actually matter.Agenda: Day 1:-Welcome & Icebreaker activitySection 1: Design is more than you think: Design is not decoration...It is problem-solvingSection 2: Before the solution, there is a problemSection 3: Do constraints kill creativity or trigger it?Section 4: Can a good idea work at scale?Section 5: When design starts designing us: The invisibleinfluence of designSection 6: Connecting the dots: A moment to reflectSection 7: Application ChallengeAgenda: Day 2:-Review of Day 1Section 8: Design Thinking: A way of thinkingSection 9: The methodology: Double Diamond Design ProcessSection 10: Examples: How Design Thinking was turned into strategy for successSection 11: Case Study: For a hands-on expereince-Presentations & closureBy the end of two days, you will think about problems differently. You will learn to set aside assumptions, ask sharper questions and uncover what people really need, then turn those insights into ideas and solutions that matter. Through hands-on challenges, teamwork and experimentation, you will practise the full Design Thinking process of Empathize, Define, Ideate, Prototype and Test, so you can reuse it at work, in your business or in everyday life. You will leave with a clear method, a workbook and learning resources to keep applying it, and no prior experience is needed.Takeaways:1. The Design Thinker`s Learning Resources + Workbook2. Certificate of Participation3. Choice to join our exclusive Design Thinking WhatsApp communityIncludes: Lunch, Light Snacks, BeveragesOrganised by: Vantage Point 78 by Primate Advisory",
@@ -3395,7 +3013,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 50,
+    "remainingAttendeeCapacity": 38,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3608,10 +3226,9 @@
     "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "GFT: December Edition in Bangalore",
-    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
+    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/FA7858A3066A4795B400F9C8F507AA22_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/EE8D9369F54245B8AC8048A0D31C9808_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D576D85D7C314552B5CEFA2C665583CB_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/CA3B00F3440E48418AB6F9CE6544C453_converted_webp.webp"
     ],
     "startDate": "2026-12-12T17:00:00+05:30",
@@ -3656,10 +3273,9 @@
     "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "GFT: December Edition in Bangalore",
-    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.6th December: Anupam ManurThe Counter-Intuitive Economist: Stories About Why Good Intentions Make Bad Policy Is the cotton tote on your shoulder really kinder to the planet than a plastic bag? When prices triple after a disaster, is that looting — or the fastest way to get supplies where they're needed? Anupam Manur, Professor of Economics at the Takshashila Institution and Managing Editor of the Indian Public Policy Review, builds this session around stories rather than equations, each one starting from an intuition most people share and following it until it breaks. What's left underneath: incentives matter, there's no free lunch, and no policy ever does just one thing.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
+    "description": "Grounds for Thought: Bangalore, December 2026A Blue Tokai × unLecture Series: Four evenings, Four very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Bangalore moves through counter-intuitive economics and the politics hiding inside Bollywood's dance numbers, closing with a close, provocative look at feminism itself.12th December: Pritha ChakrabartiPower and Politics in Bollywood Dance Think Bollywood song-and-dance, and the first image is usually the item number — gyrating hips, played for titillation or dismissed as objectification. Pritha Chakrabarti, who heads the School of Film and Media Studies at Alliance University, Bengaluru, argues these routines are something more: a running documentation of modern and later neoliberal India, carrying history, desire, economy, and gendered social codes inside their choreography. Drawing on a decade in media alongside her PhD in Cultural Studies, she asks what yesterday's aada and today's \"swag\" share, and what Hindi cinema's most exported images reveal about the India that made them.19th December: Dr. Debangna ChatterjeeFeminism, the F-Word: Politics, Perceptions, and Provocations \"I believe in equality, but not in feminism\" — a line heard often enough to be a cliché, and one that troubles Dr. Debangna Chatterjee, Assistant Professor and Co-Director of the Centre for Women and the Law at National Law School of India University, Bengaluru, less for the disagreement than for how little engagement it shows with what feminism actually is. This session works through feminism's contested history — its ties to activism, its contradictions, its evolving debates — to ask how it evolved, whether it's only about women, and why the label itself has become something to fear in contemporary politics. Along the way: provocations on democracy, masculinity, and what gender looks like in the age of AI.",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/FA7858A3066A4795B400F9C8F507AA22_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/EE8D9369F54245B8AC8048A0D31C9808_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D576D85D7C314552B5CEFA2C665583CB_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/CA3B00F3440E48418AB6F9CE6544C453_converted_webp.webp"
     ],
     "startDate": "2026-12-19T17:00:00+05:30",
@@ -3946,7 +3562,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 25,
+    "remainingAttendeeCapacity": 24,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4195,50 +3811,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/1EC14072A6954EC183852E92D5BCF4E8_converted_webp.webp"
     ],
-    "startDate": "2026-12-11T20:00:00+05:30",
-    "endDate": "2026-12-11T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9967759,
-        "longitude": 77.6198683
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 149.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Angala",
-      "description": "Angala, a community third space are the heart centres of human culture. We dreamt of a venue to bridge the gap between homes and workplaces to create Angala - where we engage in discourse, challenge and nourish our bodies, minds and souls.",
-      "url": "https://urbanaut.app/partner/angala",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/dance-improv#2026-12-11T2000",
-    "keywords": [
-      "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "DANCE IMPROV",
-    "description": "Dance Improv – Move, Explore & Express!Ever wanted to dance without worrying about getting the steps right?Dance Improv is a space to explore movement, play with rhythm, follow your instincts and discover your own way of dancing.Whether you're a curious beginner or someone who simply loves to move, come experiment, let go of overthinking and enjoy the freedom of movement.Why join?- Explore movement without fixed choreography.- Connect with music and rhythm.- Express yourself freely.- Let go of overthinking and enjoy dancing.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1EC14072A6954EC183852E92D5BCF4E8_converted_webp.webp"
-    ],
     "startDate": "2026-12-18T20:00:00+05:30",
     "endDate": "2026-12-18T22:00:00+05:30",
     "location": {
@@ -4316,50 +3888,6 @@
     "url": "https://urbanaut.app/spot/dance-improv#2026-12-25T2000",
     "keywords": [
       "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "GENTLE YOGA",
-    "description": "Gentle Yoga – Breathe, Move & ReconnectLooking for a little time to slow down and reconnect with yourself?Join us for Gentle Yoga, a shared practice rooted in breath, presence and mindful movement, guided by Shanta wellbeing practitioner Anishaa Tavag.It's an opportunity to step away from the everyday rush, make time for yourself and enjoy moving together in a welcoming space.Why join?Make time for mindful movement.Connect with your breath and body.Create a little space for yourself.Enjoy practising alongside a community.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/3A99FE69387743CB869590896E3A9725_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T07:00:00+05:30",
-    "endDate": "2026-12-11T08:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9967759,
-        "longitude": 77.6198683
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 600.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Angala",
-      "description": "Angala, a community third space are the heart centres of human culture. We dreamt of a venue to bridge the gap between homes and workplaces to create Angala - where we engage in discourse, challenge and nourish our bodies, minds and souls.",
-      "url": "https://urbanaut.app/partner/angala",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/gentle-yoga#2026-12-11T0700",
-    "keywords": [
-      "Wellness",
       "URBANAUT"
     ]
   },
@@ -4867,7 +4395,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4999,7 +4527,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 919,
+    "remainingAttendeeCapacity": 911,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5044,7 +4572,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 919,
+    "remainingAttendeeCapacity": 911,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5089,7 +4617,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 919,
+    "remainingAttendeeCapacity": 911,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5250,54 +4778,8 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "December Book Club - The Little Prince",
-    "description": "We are ending the year with the novella The Little Prince- a beautiful meditation on human nature and the wisdom of the heart.It is the second most translated work after the Bible and explores themes around friendship, loneliness, love, and loss.What to expect Session: 11th DecemberChapter 1 - 15Facilitated discussions, journalling, and art activities.Session: 18th Dec Chapter 16 - 27Little Prince Movie Screening and Discussions",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7D476D31B9164E18A83ED14370D99B9B_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1680E2640D6349769D71C5E59E658CCF_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T18:30:00+05:30",
-    "endDate": "2026-12-11T19:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9116081,
-        "longitude": 77.57306350000002
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 12,
-    "remainingAttendeeCapacity": 12,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 199.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Vetaas Education Foundation",
-      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
-      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-11T1830",
-    "keywords": [
-      "Wellness",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "December Book Club - The Little Prince",
+    "@type": "ScreeningEvent",
+    "name": "Book Club and Screening- The Little Prince",
     "description": "We are ending the year with the novella The Little Prince- a beautiful meditation on human nature and the wisdom of the heart.It is the second most translated work after the Bible and explores themes around friendship, loneliness, love, and loss.What to expect Session: 11th DecemberChapter 1 - 15Facilitated discussions, journalling, and art activities.Session: 18th Dec Chapter 16 - 27Little Prince Movie Screening and Discussions",
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/7D476D31B9164E18A83ED14370D99B9B_converted_webp.webp",
@@ -5333,54 +4815,10 @@
       "url": "https://urbanaut.app/partner/vetaas-education-foundation",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince#2026-12-18T1830",
+    "url": "https://urbanaut.app/spot/december-book-club-the-little-prince",
     "keywords": [
       "Wellness",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Stop Prompting, Start Delegating",
-    "description": "Set up your own personal AI agent on Instinct in two hours, working from your WhatsApp, with limits you set yourself. Hands-on and no coding: connect your email and calendar, hand it your first tasks, and watch it finish them. We also compare Instinct with Meta's Muse and Grok Bot: what each does well, costs, and who each suits. We cover safety: what an agent can see, where logins and cards are stored, which actions need your approval. For founders, operators and busy professionals. Bring your laptop and your phone with WhatsApp. Run before with professionals at Coro, Stanford and ISB.About the hosts:Akshita Ganesh and Sudharsan Venkatakrishnan run hands-on workshops that teach founders and professionals to use AI agents in their daily work. Past Coro sessions covered building research agents and a Claude agent that knows your work; Akshita has also guest lectured at Stanford and ISB.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A66D3277065D4E97882E3EBD344B0794_converted_webp.webp"
-    ],
-    "startDate": "2026-12-11T17:00:00+05:30",
-    "endDate": "2026-12-11T19:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Coro",
-      "address": "XJ6P+7VC, Kempegowda Service Rd, near Paramahansa Yogananda Road, Domlur I Stage, 1st Stage, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9607824,
-        "longitude": 77.6372145
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 15,
-    "typicalAgeRange": "21+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1499.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Coro",
-      "description": null,
-      "url": "https://urbanaut.app/partner/corospace",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0F2E55DAAA19467D96CA7AFC8F33B7A0_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/stop-prompting-start-delegating-ai-workshop",
-    "keywords": [
-      "Workshop",
       "URBANAUT"
     ]
   },
@@ -5981,7 +5419,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 55,
-    "remainingAttendeeCapacity": 46,
+    "remainingAttendeeCapacity": 45,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6027,7 +5465,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 14,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6058,8 +5496,8 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/4E65B9C8BE4746B98A8CEC84725A0B14_converted_webp.webp"
     ],
-    "startDate": "2026-12-13T15:00:00+05:30",
-    "endDate": "2026-12-13T17:00:00+05:30",
+    "startDate": "2026-12-13T15:30:00+05:30",
+    "endDate": "2026-12-13T17:30:00+05:30",
     "location": {
       "@type": "Place",
       "name": null,
@@ -6091,51 +5529,6 @@
     "url": "https://urbanaut.app/spot/beyond-the-visible",
     "keywords": [
       "Live GIG",
-      "Local",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Beku Film Club - Women's Cinema Collective",
-    "description": "For December's edition of Beku Film Club, we're doing something special! Come celebrate female filmmakers with us with multi-film, multi-genre screening at Beku!Join us for the screening of:* Mouna Raaga by Sunayana Suresh* Lover by Medini Kelamane* Washing Powder Nirma by Tejaswini S SrinivasapuraAll three filmmakers will be present at Beku, for the post-screening discussion. Don't miss out!⚠️ Disclaimer: This event is only accessible by stairs. By signing up and attending this event, you consent to being photographed and/or filmed. Photos and videos may be used for event documentation, promotional materials, marketing, social media, and other communications related to this event. If you do not wish to be photographed/filmed, please inform the coordinator on-site.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/16F6A4EEE342450C8B75E94A9DAF0E67_converted_webp.webp"
-    ],
-    "startDate": "2026-12-12T19:00:00+05:30",
-    "endDate": "2026-12-12T21:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Beku",
-      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9106601,
-        "longitude": 77.5967054
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 9,
-    "typicalAgeRange": "21+",
-    "offers": {
-      "@type": "Offer",
-      "price": 100.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Beku",
-      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
-      "url": "https://urbanaut.app/partner/beku",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/beku-film-club-womens-cinema-collective",
-    "keywords": [
       "Local",
       "Art & culture",
       "URBANAUT"
@@ -6296,8 +5689,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 10,
+    "maximumAttendeeCapacity": 10,
+    "remainingAttendeeCapacity": 1,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -6341,7 +5734,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 30,
-    "remainingAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 29,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -6397,7 +5790,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1500,
-    "remainingAttendeeCapacity": 1466,
+    "remainingAttendeeCapacity": 1461,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -6878,7 +6271,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 68,
+    "remainingAttendeeCapacity": 65,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -6973,7 +6366,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -7269,6 +6662,291 @@
     "keywords": [
       "Workshop",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Web Beneath The Waves with Samanth Subramanian",
+    "description": "How much significance to subsea fibre optic cables really carry? In Web Beneath The Waves, Samanth Subramanian shows us the astonishing world of undersea infrastructure, charting the geopolitical tensions, corporate power grabs, and environmental risks involved in maintaining this network. Join us on 19th December at 6 p.m. as Samanth Subramanian and Anjum Hasan discuss how vulnerable our connected lives are and what happens when the world goes dark.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/F13FE2D14E0A444A96A430184C724DAB_converted_webp.webp"
+    ],
+    "startDate": "2026-12-19T18:00:00+05:30",
+    "endDate": "2026-12-19T19:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Beku",
+      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9106601,
+        "longitude": 77.5967054
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 40,
+    "remainingAttendeeCapacity": 27,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 0.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Beku",
+      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
+      "url": "https://urbanaut.app/partner/beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/the-web-beneath-the-waves-with-samanth-subramanian",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Gerard Machado Trio",
+    "description": "About the Artist:Masters in their own right, The band is known for delivering the best to Jazz enthusiasts and connoisseurs of music. Their music is a blend of Bebop Jazz, Blues, Funk & Latin Grooves.The Trio comprises of Gerard Machado on Guitar & Vocals, Joshua Costa on Keyboards, Jeoraj George on Drums. Gerard Machado based in Bangalore is one of India’s ­­­-­ most accomplished Jazz /Blues & Fusion Guitarists. He has represented Bangalore at several Indian & International Music Festivals. Besides being a virtuoso Guitarist, he is also a prolific composer & music producer with original music albums to his credit.The Humming Tree:The Humming Tree - A grassroots performance venue in Bangalore, running from 2013 to 2019 and in the process becoming a cornerstone of Bangalore’s independent music, art, and cultural ecosystem. Now, in 2026, The Humming Tree is back in a brand-new, purpose-designed space in Indiranagar. Built across 12,000 sq. ft., the venue features a 600+ capacity performance space, world-class sound and lighting systems, and a diverse F&B proposition. More than just a venue, it’s a hub for creativity, culture and collaboration.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/55F94B23F7574A3189BC3F95E24B72A9_converted_webp.webp"
+    ],
+    "startDate": "2026-12-27T12:30:00+05:30",
+    "endDate": "2026-12-27T14:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "The Humming Tree",
+      "address": "763, 100 Feet Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9711178,
+        "longitude": 77.6410673
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 50,
+    "remainingAttendeeCapacity": 50,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 2000.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Humming Tree",
+      "description": "The Humming Tree, a cornerstone of Bangalore’s independent music, art, and culture (2013–2019), returns in 2026 with a purpose-built Indiranagar space. With 600+ capacity, world-class sound and lighting, and diverse F&B, it’s a hub for creativity and collaboration.",
+      "url": "https://urbanaut.app/partner/thehummingtree",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/203368D76E7346A98A12879ECDCDF0AD_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/gerard-machado-trio",
+    "keywords": [
+      "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Frank Sinatra Tribute with Final Vinyl",
+    "description": "The Sinatra Christmas SpecialCelebrate Christmas with an evening of timeless music inspired by the unmistakable charm and style of Frank Sinatra. From beloved Christmas classics to the swinging standards and signature songs that made Sinatra an icon, expect an evening of warmth, nostalgia and good old-fashioned swing.Live at The Humming Tree on Christmas Day, featuring Diptangshu Bhowmik on piano and vocals, joined by Ashwin Shekhar on drums and Joshua Lance on bass.About the ArtistMaking waves in Bangalore’s music scene, Diptangshu Bhowmik is a pianist, vocalist and composer whose musical sensibilities span jazz, contemporary sounds and popular music. Known for his distinctive approach to the piano, instinctive flair for improvisation and expressive vocal style, he brings a fresh perspective to the music he plays.The Humming Tree:The Humming Tree - A grassroots performance venue in Bangalore, running from 2013 to 2019 and in the process becoming a cornerstone of Bangalore’s independent music, art, and cultural ecosystem.Now, in 2026, The Humming Tree is back in a brand-new, purpose-designed space in Indiranagar. Built across 12,000 sq. ft., the venue features a 600+ capacity performance space, world-class sound and lighting systems, and a diverse F&B proposition. More than just a venue, it’s a hub for creativity, culture and collaboration.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/6E97ABF03AD647C0A79BA09068A09BF0_converted_webp.webp"
+    ],
+    "startDate": "2026-12-25T21:00:00+05:30",
+    "endDate": "2026-12-25T23:59:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "The Humming Tree",
+      "address": "763, 100 Feet Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9711178,
+        "longitude": 77.6410673
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 200,
+    "remainingAttendeeCapacity": 200,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1000.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Humming Tree",
+      "description": "The Humming Tree, a cornerstone of Bangalore’s independent music, art, and culture (2013–2019), returns in 2026 with a purpose-built Indiranagar space. With 600+ capacity, world-class sound and lighting, and diverse F&B, it’s a hub for creativity and collaboration.",
+      "url": "https://urbanaut.app/partner/thehummingtree",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/203368D76E7346A98A12879ECDCDF0AD_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/sinatra-tribute-ft-diptangshu-guests",
+    "keywords": [
+      "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "The Threshold - Through Arts & Somatics",
+    "description": "2026 has been a lot for a lot of people. If that sounds like you too, this is an opportunity to set things right with an immersive arts & somatics based workshop. Explore unfinished emotional experiences, old stories, outdated identities and patterns that continue to occupy your attention. Acknowledge what was, honour what it taught you and allow for healing. Begin 2027 on a note that's different, alive and thriving with possibilities you wouldn't want to be unaware of!About you facilitator: Sunanda Pati is a somatic guide, coach and expressive arts practitioner whose work explores the relationship between the body, inner narratives, and the process of becoming. Drawing on somatic bodywork, expressive arts, narrative coaching and parts work, they create spaces for people to slow down, listen inwardly, and meet themselves with greater curiosity, compassion and presence.Her work recognises that not everything we carry is ready to be put into words, and that sometimes the body, image, movement, metaphor and creative expression can offer pathways into what is asking to be acknowledged, witnessed or released.Through individual sessions and group experiences, she invites people into a more embodied relationship with themselves — one that honours both the wisdom of the body and the complexity of being human.In this year-end gathering, she will offer a dynamic yet gentle space to reflect, metabolise what the year has held, honour endings, and make room for what is ready to emerge.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/AC891F612D034AE39E7A65CEFF26A701_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/A817DA89A6C74C6DAD262305B3A1DDFD_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/92EA023E702F440B85D391A39814E0A6_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/965D71A8B32B409F9E813DBA18FB10E2_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/58BAF70293F740B994573F1203448C73_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8109A7C8925E49FDAFACED5B57A08166_converted_webp.webp"
+    ],
+    "startDate": "2026-12-27T11:00:00+05:30",
+    "endDate": "2026-12-27T14:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "262, Kamaraj Rd, Shivaji Nagar, Bengaluru, Karnataka 560042, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.983484,
+        "longitude": 77.61101699999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 13,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1800.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Ekta's Gatherings",
+      "description": null,
+      "url": "https://urbanaut.app/partner/ektas-gatherings",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/D0910B009A164F07BEEA62444133BDBC_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/the-threshold-through-arts-somatics",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Philosophy Cafe -  Humor",
+    "description": "What is a Philosophy Cafe?This is a group conversation organized by Useful Philosophy, designed to help you spot the weaknesses in your own certainties. It is low-pressure, high-clarity, and strictly \"No Guru\". We live in times of \"winning\" arguments, where we lose finding truth and understanding. If you are tired of shouting matches and looking for a space to actually think out loud, join our Philosophy Cafe for philosophical conversations over brunch.Bring in your questions to philosophize with the group! We put them to a vote and select the most popular question to discuss in the session.We are ditching spiritual cliches and shallow mantras to dive into the dilemmas of modern life. Whether you are curious about why you believe what you believe or just want to enjoy an afternoon of interesting conversations over coffee, this is your ‘third space’ for clarity.This isn't a book club. You don't need to have read a single page of Plato to join. As a group, we will use Socratic questioning to peel back the layers of the topic at hand.What we won't do: ❌ Listen to long rambles❌ Debate for the sake of \"winning\"❌ Speak in academic jargonWhat we will do: ✅ Ask good questions✅ Challenge the \"obvious\"✅ Drink good coffeeWhat's new:+ Theme for this session: Philosophy of HumorExample Qs:What makes something funny?Do animals have a sense of humor?Is all laughter, deep down, laughing at someone?+ A brief intro to the theme by Basit Manham+Early RSVP open for members on the Whatsapp broadcast list to prioritize spots for regulars--------------About the Facilitator: Basit Manham is a philosophical counselor at Manham Philosophical Consulting and runs Useful Philosophy - We rescue useful ideas from philosophy books and make them accessible to all.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/200B54C057F54AD4B04D8F5C53ADE5FD_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D82BC0D96BDC4A46B408D1838442363B_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/74144A621DC84EEE9762251B3C631CB2_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/35E50F71FD1846BC882EBDF7EFB273DE_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/5EE8A38FBFDF4E34AA006B65EF00BE15_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/5A389286A2A14735BB04FE944DD1BFF0_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8E4C62BE83B84666898E46D65FC9E7BB_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/C215BAF855B54A6FA82B38A69CF13348_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/B34AF81189134123917AC307CDFB7A12_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/23D001E96F4540C0A6A74D0368B5B4DA_converted_webp.webp"
+    ],
+    "startDate": "2026-12-20T11:00:00+05:30",
+    "endDate": "2026-12-20T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "21, 80 Feet Rd, Nirguna Mandir Layout, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9324179,
+        "longitude": 77.631954
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 5,
+    "remainingAttendeeCapacity": 5,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 249.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Useful Philosophy",
+      "description": "We rescue useful ideas from philosophy books and make them accessible for all.",
+      "url": "https://urbanaut.app/partner/useful-philosophy",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DB206EDD9FEA40108170E48BA36C9F14_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/philosophy-cafe-humor",
+    "keywords": [
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "TROY  – Swalpa Build Maadi, Magic Maadi",
+    "description": "Swalpa Build Maadi, Magic Maadi!TROY Blocks at Bengaluru JatreStep into a world of creativity and imagination with TROY Blocks at Bengaluru Jatre, a 10 day celebration of culture, community and togetherness.TROY invites children and families to experience the joy of hands on wooden block building. Explore, imagine and create unique structures using open ended wooden blocks. There are no instructions or fixed designs. Just endless possibilities for creativity and fun. What to ExpectCreative Building ExperienceChildren of different ages can explore, experiment and build anything they imagine, from simple shapes to amazing structures.Screen Free PlayEnjoy meaningful, hands on play that encourages creativity, imagination, problem solving and teamwork.Fun for the Whole FamilyA welcoming space where children and parents can build, explore and enjoy creative moments together.Event DetailsBengaluru Jatre with free entryVenue: Kamaraj Rd, BengaluruDates: December 12Come along, pick up the blocks and create your own magic with TROY.Follow @troyblocks for updates.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/5259705EA7EB464AB02DE898A0418336_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D385FD3A82C84DC4AED85C71BC04CBA5_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/C4AF33BE77F6405BBD40765B86497D3E_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1C9994E18E774A3BB1D8FE76EE098A3D_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/4172377EDD5A4D43B3028C687D9674EF_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/45A277C7C43C43BA900DC3C59BE9FC8C_converted_webp.webp"
+    ],
+    "startDate": "2026-12-12T11:00:00+05:30",
+    "endDate": "2026-12-12T19:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "319, Kamaraj Rd, FM Cariappa Colony, Sivanchetti Gardens, Bengaluru, Karnataka 560001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9752773,
+        "longitude": 77.60802869999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 2000,
+    "remainingAttendeeCapacity": 1997,
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": 0.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "TROY",
+      "description": "TROY creates mindful wooden toys that inspire creativity, imagination, and connection. Designed to be simple, natural, and enduring, they bring timeless joy to every generation.",
+      "url": "https://urbanaut.app/partner/troy",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/6FA4EB030B954F46AF59B4EBFBE13FD1_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/troybangalorejatre",
+    "keywords": [
+      "Active",
       "URBANAUT"
     ]
   }

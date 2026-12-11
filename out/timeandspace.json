@@ -26,5 +26,33 @@
       "telephone": "+917760394808",
       "sameAs": "https://timeandspace.gallery"
     }
+  },
+  {
+    "@context": "http://schema.org",
+    "@type": "Event",
+    "name": "The Art Steal",
+    "description": "Art has a curious way of finding its place in our lives. What begins as a moment of admiration can slowly become a lasting attachment, a part of our everyday...\\n",
+    "image": "https://timeandspace.gallery/wp-content/uploads/2026/12/Art-steal-main-.png",
+    "url": "https://timeandspace.gallery/event/the-art-steal/",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "startDate": "2026-12-05T08:00:00+05:30",
+    "endDate": "2027-01-10T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Gallery Time and Space",
+      "description": "",
+      "url": "",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd Floor, The Guild, 55, Lavelle Road",
+        "addressLocality": "Bangalore",
+        "addressRegion": "karnataka",
+        "postalCode": "560001",
+        "addressCountry": "India"
+      },
+      "telephone": "+917760394808",
+      "sameAs": "https://timeandspace.gallery"
+    }
   }
 ]
