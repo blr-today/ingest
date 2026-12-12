@@ -18,5 +18,25 @@
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     }
+  },
+  {
+    "url": "https://www.sofarsounds.com/events/68670",
+    "startDate": "2027-01-23T16:00:00+05:30",
+    "doorTime": "2027-01-23T15:30:00+05:30",
+    "endDate": "2027-01-23T18:00:00+05:30",
+    "name": "Sofar concert at a Local Business/Local Event Space in MG Road",
+    "description": "An intimate concert by Sofar Sounds, at an offbeat venue. Venue details will be disclosed 36 hours before the event.",
+    "location": {
+      "@type": "Place",
+      "address": "MG Road"
+    },
+    "image": "https://sofar-sounds-live.imgix.net/images/default-images/event-image-pool/commercial-indoor/commercial-indoor-event-image-12.jpg?ixlib=rails-4.3.1&fit=crop&crop=entropy&ar=1:1&auto=format&q=50",
+    "remainingAttendeeCapacity": 60,
+    "offers": {
+      "@type": "Offer",
+      "price": 1204.0,
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    }
   }
 ]
