@@ -105,6 +105,40 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Gift of Christmas Walk",
+    "image": "https://cdn-az.allevents.in/events2/banners/483400ce5ba6527e14a74cc0c1510862a72652223494c4019b38f004be874b77-rimg-w620-h305-dc181818-gmir?v=1796753172",
+    "startDate": "2026-12-19T08:00:00+05:30",
+    "url": "https://allevents.in/bangalore/the-gift-of-christmas-walk/200031246726513",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Richmond Park, Bangalore",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Richmond Park, Bangalore, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.963583575681",
+        "longitude": "77.601636706646"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "� THE GIFT OF CHRISTMAS WALK ��\nPresented by Ken Yore Community (KYC)\nHo ho ho! Ready to soak in the festive cheer, historical stories, and old-world charm of Bangalore Cantonment? ��\nJoin us for a joyful, nostalgic morning as we walk through beautiful tree-lined avenues, vintage colonial bungalows,",
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Ken Yore Community",
+        "url": "https://allevents.in/org/ken-yore-community/28573270"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Sharavathy Leisure Nature Trails: Backwaters Weekend (19-20 Dec)",
     "image": "https://cdn-az.allevents.in/events3/banners/5794349dff4dcafd8670acbb6e5cc828bf38d8b5c68c9acd6e88126e4390f2bc-rimg-w1200-h1500-dc182828-gmir?v=1797076785",
     "startDate": "2026-12-18T23:00:00+05:30",
@@ -135,41 +169,6 @@
         "name": "Travel My Routes",
         "url": "https://allevents.in/org/travel-my-routes/5458176",
         "description": "Travel My Routes is a premium adventure touring agency which organizes  domestic and international Tours in the field of Trekking,Mountaineering."
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "name": "Fred again.. in Bengaluru",
-    "image": "https://cdn-az.allevents.in/events8/banners/f296a400-7578-11f1-a87c-552e322304e6-rimg-w1200-h675-dc02142f-gmir.webp?v=1782929775",
-    "startDate": "2026-12-12T15:00:00+05:30",
-    "endDate": "2026-12-13T15:00:00+05:30",
-    "url": "https://allevents.in/bangalore/fred-again-in-bengaluru/3300030339910215",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "NICE Grounds: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "NICE Grounds: Bengaluru, Bangalore, KA, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.057526",
-        "longitude": "77.47372"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "🎶 Don't Miss this Out! Fred again.. is Live at NICE Grounds: Bengaluru on Sunday, December 13, 2026! 🎶\nThis is your moment. Fred again.. is hitting NICE Grounds: Bengaluru on Sunday, December 13, 2026, and with chart-topping hits like places to be, adore u and Marea (we’ve lost dancing) and 1.5M+",
-    "performer": [
-      {
-        "@type": "MusicGroup",
-        "name": "Fred Again ",
-        "url": "https://allevents.in/performer/fred-again-"
       }
     ]
   },
@@ -222,6 +221,58 @@
         "url": "https://allevents.in/bangalore/diy-christmas-socks/3900029827711356",
         "price": "899.00",
         "name": "ENTRY  PASS"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "WONDER WOMEN",
+    "image": "https://cdn-az.allevents.in/events1/banners/a3e0eb80-5d41-11f1-9155-03804adf040b-rimg-w1200-h600-dc061612-gmir.jpg?v=1780267193",
+    "startDate": "2026-12-30T23:39:00+05:30",
+    "endDate": "2027-07-07T23:39:00+05:30",
+    "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Big Pitcher: Sarjapur",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "16/9, Sarjapur Main road Doddakannelli, Village, Kaikondrahalli, Bengaluru, Karnataka 560035, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9715987000",
+        "longitude": "77.5945627000"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Experience the ultimate Wonder Women event at BIG PITCHER SARJAPUR featuring Djs spinning electrifying beats all night long.Get ready to unleash your inner superheroine on the dance floor amidst a vibrant atmosphere and stunning visuals. Indulge in delicious cocktails, mingle with fellow Wonder Wome",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": "2027-07-07T23:39:00+05:30",
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+        "lowPrice": "1000.00",
+        "price": "1000.00"
+      },
+      {
+        "@type": "Offer",
+        "availability": "",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": null,
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+        "price": "1000.00",
+        "name": "COUPLE FULLREEDEMABLE"
       }
     ]
   },
@@ -417,45 +468,6 @@
         "availabilityEnds": "2027-01-09T20:45:00+05:30",
         "validFrom": "2026-11-05",
         "url": "https://allevents.in/bangalore/karunesh-talwar-in-and-as-mamooli-mota/3900030976682347"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "KUCCH BHI HO SAKTA HAI",
-    "image": "https://cdn-az.allevents.in/events5/banners/bc2ad590-f53d-11f1-a977-4f16693c52a3-rimg-w1200-h600-dc080808-gmir.jpg?v=1796978092",
-    "startDate": "2026-12-13T18:30:00+05:30",
-    "endDate": "2026-12-13T21:00:00+05:30",
-    "url": "https://allevents.in/bangalore/kucch-bhi-ho-sakta-hai/3900030977006602",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Chowdiah Memorial Hall: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "16th Cross, G.D. Park Extension, 2nd Main Road, Malleswaram, Bengaluru, Karnataka 560003, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.0066",
-        "longitude": "77.5755"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "This is a journey of a man who should have been a failure; but he manipulated his destiny and forced it to become a success.  Never, in the history of theatre, has the autobiography of an actor been dramatised on stage, especially when he is still practising his craft.Anupam Kher, with over 500 film",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-05",
-        "availabilityEnds": "2026-12-13T21:00:00+05:30",
-        "validFrom": "2026-11-05",
-        "url": "https://allevents.in/bangalore/kucch-bhi-ho-sakta-hai/3900030977006602"
       }
     ]
   },
@@ -768,45 +780,6 @@
         "availabilityEnds": "2027-01-01T00:30:00+05:30",
         "validFrom": "2026-11-11",
         "url": "https://allevents.in/bangalore/beyond-midnight-2027-new-year-rooftop-party/3900031023465819"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Crabbby",
-    "image": "https://cdn-az.allevents.in/events5/banners/a7323a00-f44a-11f1-9338-d70bfd56807d-rimg-w1200-h600-dc080808-gmir.jpg?v=1796873689",
-    "startDate": "2026-12-13T11:00:00+05:30",
-    "endDate": "2026-12-13T11:40:00+05:30",
-    "url": "https://allevents.in/bangalore/crabbby/3900031023477111",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Ranga Shankara: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9116",
-        "longitude": "77.5871"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "This story is all about how Crabbby and Storky, enemies turned friends, come together to rescue their pond. Remember, Crabbby is intelligent. Very very intelligent. Because he always thinks differently. And that is how he comes up with a brilliant idea to save the pond from the townspeople who would",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T11:40:00+05:30",
-        "validFrom": "2026-11-11",
-        "url": "https://allevents.in/bangalore/crabbby/3900031023477111"
       }
     ]
   },
@@ -1165,7 +1138,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "AURA New Year Eve 2027 at Courtyard By Marriott",
-    "image": "https://cdn-az.allevents.in/events3/banners/c423a3f0-f086-11f1-8f68-25b36ee46704-rimg-w1200-h600-dc081808-gmir.jpg?v=1796459703",
+    "image": "https://cdn-az.allevents.in/events4/banners/d0de7280-f628-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc081808-gmir.jpg?v=1797079058",
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T00:00:00+05:30",
     "url": "https://allevents.in/bangalore/aura-new-year-eve-2027-at-courtyard-by-marriott/3900031091122754",
@@ -1204,7 +1177,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "New Year Celebration - Orah Brew Garden-Yelahanka",
-    "image": "https://cdn-az.allevents.in/events8/banners/9f15f9a0-f0f4-11f1-8133-03e41d53fefd-rimg-w1200-h600-dcf8b8a8-gmir.jpg?v=1796506885",
+    "image": "https://cdn-az.allevents.in/events3/banners/644bcd60-f697-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dcf8b8a8-gmir.jpg?v=1797126550",
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T00:00:00+05:30",
     "url": "https://allevents.in/bangalore/new-year-celebration-orah-brew-garden-yelahanka/3900031092019334",
@@ -1241,126 +1214,9 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Hat-Dance Disaster - An Anansi Story",
-    "image": "https://cdn-az.allevents.in/events5/banners/9c5d4cd0-f0f5-11f1-8133-03e41d53fefd-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796507310",
-    "startDate": "2026-12-13T16:00:00+05:30",
-    "endDate": "2026-12-13T16:45:00+05:30",
-    "url": "https://allevents.in/bangalore/the-hat-dance-disaster-an-anansi-story/3900031092028055",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Ranga Shankara: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9116",
-        "longitude": "77.5871"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Anansi the trickster spider loves three things above all - his hair, his hats and food. When food becomes scarce, Anansi turns to Mama for help but his greed gets him into a soup and changes him forever. This lively tale from West Africa will have children laughing, singing, chanting and even dancin",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-21",
-        "availabilityEnds": "2026-12-13T16:45:00+05:30",
-        "validFrom": "2026-11-21",
-        "url": "https://allevents.in/bangalore/the-hat-dance-disaster-an-anansi-story/3900031092028055"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Faraway Christmas Land",
-    "image": "https://cdn-az.allevents.in/events10/banners/a8cd8110-f0f5-11f1-8133-03e41d53fefd-rimg-w1200-h600-dc081838-gmir.jpg?v=1796507331",
-    "startDate": "2026-12-13T12:00:00+05:30",
-    "endDate": "2026-12-13T21:00:00+05:30",
-    "url": "https://allevents.in/bangalore/faraway-christmas-land/3900031092029715",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "The Bay at Ecoworld: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "RMZ Eco World Road, Adarsh Palm Retreat, Bellandur, Bengaluru, Karnataka 560103, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9201",
-        "longitude": "77.6846"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "This Christmas something magical is about to happen. Santa`s toys will come alive! Only at Faraway Christmasland.Faraway Land brings you the third edition of Faraway Christmasland - Bangalore`s Most Magical Christmas - created and directed by Neha Arora N.Enter a magical Christmas world, where belov",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-21",
-        "availabilityEnds": "2026-12-13T21:00:00+05:30",
-        "validFrom": "2026-11-21",
-        "url": "https://allevents.in/bangalore/faraway-christmas-land/3900031092029715"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Malayalam Kalyanam Fake Wedding Edition",
-    "image": "https://cdn-az.allevents.in/events3/banners/cdd70570-f173-11f1-8133-03e41d53fefd-rimg-w1200-h600-dc080808-gmir.jpg?v=1796561510",
-    "startDate": "2026-12-06T17:00:00+05:30",
-    "endDate": "2026-12-13T20:00:00+05:30",
-    "url": "https://allevents.in/bangalore/malayalam-kalyanam-fake-wedding-edition/3900031095122502",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "BudBee Restobar 104: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "65, Jyoti Nivas College Rd, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9332",
-        "longitude": "77.6147"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready for an unforgettable night filled with Malayalam vibes music dance and wedding celebrationsMalayalam Tashan Night Kalyanam Fake Wedding Edition brings you the excitement of a grand traditional wedding with a fun twistExperience energetic music entertaining performances dance celebrations f",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-22",
-        "availabilityEnds": "2026-12-13T20:00:00+05:30",
-        "validFrom": "2026-11-22",
-        "url": "https://allevents.in/bangalore/malayalam-kalyanam-fake-wedding-edition/3900031095122502"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "HUMANITAS",
-    "image": "https://cdn-az.allevents.in/events10/banners/e2da5900-f1ae-11f1-8133-03e41d53fefd-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796586885",
+    "image": "https://cdn-az.allevents.in/events2/banners/3bde9900-f734-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1797193914",
     "startDate": "2026-12-20T16:00:00+05:30",
     "endDate": "2026-12-20T20:00:00+05:30",
     "url": "https://allevents.in/bangalore/humanitas/3900031098850711",
@@ -1639,39 +1495,39 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "THE CHESS NEXUS",
-    "image": "https://cdn-az.allevents.in/events7/banners/5639e740-f4fb-11f1-a977-4f16693c52a3-rimg-w1200-h600-dc989898-gmir.jpg?v=1796949580",
-    "startDate": "2026-12-13T15:00:00+05:30",
-    "endDate": "2026-12-13T17:30:00+05:30",
-    "url": "https://allevents.in/bangalore/the-chess-nexus/3900031143308300",
+    "name": "Farewell : An Entropy of Separation",
+    "image": "https://cdn-az.allevents.in/events10/banners/db180270-f53d-11f1-a977-4f16693c52a3-rimg-w1200-h600-dc080808-gmir.jpg?v=1796978144",
+    "startDate": "2026-12-19T15:30:00+05:30",
+    "endDate": "2026-12-19T18:00:00+05:30",
+    "url": "https://allevents.in/bangalore/farewell-an-entropy-of-separation/3900031146531427",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Indiranagar Social: Bengaluru",
+      "name": "Jagriti Theatre: Whitefield, Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "37, 80 Feet Road, Hal, HAL 3rd Stage, Stage 3, New Tippasandra, Bengaluru, Karnataka 560075, India",
+        "streetAddress": "Ramagondanahalli, Varthur Road, Bengaluru, Karnataka 560066, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9707",
-        "longitude": "77.6476"
+        "latitude": "12.9576",
+        "longitude": "77.7408"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "THE NEXUS PRESENTSTHE CHESS NEXUS EXPERIENCENot Your Typical Chess Event.Brought to you by The Chess Nexus, a community experience by The Nexus.The Chess Nexus is a curated social chess experience where strategy meets conversation, competition meets connection, and every event is designed to feel pr",
+    "description": "The mind seeks familiarity over newness, and family becomes our first place of comfort and safety. But what if this familiarity is shaped by pain? What if the same patterns repeat in every relationship, mistaken for security? Science says genes and cells never truly die; they live on through generat",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-26",
-        "availabilityEnds": "2026-12-13T17:30:00+05:30",
-        "validFrom": "2026-11-26",
-        "url": "https://allevents.in/bangalore/the-chess-nexus/3900031143308300"
+        "availabilityStarts": "2026-11-27",
+        "availabilityEnds": "2026-12-19T18:00:00+05:30",
+        "validFrom": "2026-11-27",
+        "url": "https://allevents.in/bangalore/farewell-an-entropy-of-separation/3900031146531427"
       }
     ]
   },
@@ -1945,6 +1801,45 @@
         "availabilityEnds": "2027-01-01T00:00:00+05:30",
         "validFrom": "2026-12-02",
         "url": "https://allevents.in/bangalore/new-year-bash-at-tropika-brewing-company/3900031192705258"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Baro Baro Maleraya",
+    "image": "https://cdn-az.allevents.in/events5/banners/bc304160-f40c-11f1-9338-d70bfd56807d-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796847095",
+    "startDate": "2026-12-27T16:00:00+05:30",
+    "endDate": "2026-12-27T16:45:00+05:30",
+    "url": "https://allevents.in/bangalore/baro-baro-maleraya/3900031192715851",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Ranga Shankara: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9116",
+        "longitude": "77.5871"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Born in a prison and raised in secrecy, Chinna grows up to be a courageous young boy. When a severe drought threatens to wipe out the kingdom, he sets out on a perilous journey across seven seas and seven mountains to find the elusive `Rain Seed`, accompanying the cowardly prince.After overcoming nu",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-02",
+        "availabilityEnds": "2026-12-27T16:45:00+05:30",
+        "validFrom": "2026-12-02",
+        "url": "https://allevents.in/bangalore/baro-baro-maleraya/3900031192715851"
       }
     ]
   },
@@ -2342,7 +2237,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "All That Glitters NYE 2027",
-    "image": "https://cdn-az.allevents.in/events1/banners/228cd230-f0bf-11f1-8f68-25b36ee46704-rimg-w1200-h600-dc181828-gmir.jpg?v=1796483913",
+    "image": "https://cdn-az.allevents.in/events9/banners/1c5b0b80-f663-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc181828-gmir.jpg?v=1797104096",
     "startDate": "2026-12-31T19:00:00+05:30",
     "endDate": "2027-01-01T00:30:00+05:30",
     "url": "https://allevents.in/bangalore/all-that-glitters-nye-2027/3900031219927233",
@@ -2381,7 +2276,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Mookajjiya Kanasugalu",
-    "image": "https://cdn-az.allevents.in/events8/banners/d4f0a720-f18d-11f1-8133-03e41d53fefd-rimg-w1200-h600-dc080808-gmir.jpg?v=1796572689",
+    "image": "https://cdn-az.allevents.in/events2/banners/24b2e560-f734-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080808-gmir.jpg?v=1797193875",
     "startDate": "2027-01-02T15:30:00+05:30",
     "endDate": "2027-01-02T17:30:00+05:30",
     "url": "https://allevents.in/bangalore/mookajjiya-kanasugalu/3900031228073509",
@@ -2491,84 +2386,6 @@
         "availabilityEnds": "2026-12-19T17:00:00+05:30",
         "validFrom": "2026-12-07",
         "url": "https://allevents.in/bangalore/christmas-candle-making-workshop/3900031238099024"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Bedazzle it up (Taylor's version)",
-    "image": "https://cdn-az.allevents.in/events5/banners/400cea20-f236-11f1-9571-170395c86791-rimg-w1200-h600-dcf8e8d8-gmir.jpg?v=1796645024",
-    "startDate": "2026-12-13T15:30:00+05:30",
-    "endDate": "2026-12-13T17:30:00+05:30",
-    "url": "https://allevents.in/bangalore/bedazzle-it-up-taylors-version/3900031238100544",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Cafe du L`Amour: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "980, 1st A Cross, Off 80 Feet Road, AVS Layout, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9349",
-        "longitude": "77.6296"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Taylor Swift Birthday Edition: Beadazzle Canvas Workshop!-Celebrate Taylor's birthday with fellow Swifties!-Create your own Taylor Swift-themed canvas using colourful rhinestones and sparkle.-Enjoy music, creativity and all things Taylor!-All materials will be provided.-No prior art experience requi",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-07",
-        "availabilityEnds": "2026-12-13T17:30:00+05:30",
-        "validFrom": "2026-12-07",
-        "url": "https://allevents.in/bangalore/bedazzle-it-up-taylors-version/3900031238100544"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "SCC Candlelight Cinema - Rehnaa Hai Terre Dil Mein",
-    "image": "https://cdn-az.allevents.in/events10/banners/715eccb0-f236-11f1-9571-170395c86791-rimg-w1200-h600-dc080808-gmir.jpg?v=1796645106",
-    "startDate": "2026-12-13T19:00:00+05:30",
-    "endDate": "2026-12-13T21:50:00+05:30",
-    "url": "https://allevents.in/bangalore/scc-candlelight-cinema-rehnaa-hai-terre-dil-mein/3900031238105307",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "URU Whitefield: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Pattandur Agrahara Road, Siddapura, Brookefield, Bengaluru, Karnataka 560066, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9613",
-        "longitude": "77.7325"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Jis din insaan duniya ki kisi bhi ladki ko samajh jayega na... us din duniya swarg ban jayegi.... - Rehnaa Hai Terre Dil MeinRehnaa Hai Tere Dil Mein is a timeless love story about Maddy, a flawed guy head-over-heels for Reena (who is engaged to Sam). He assumes Sam's identity to be close to her, bl",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-07",
-        "availabilityEnds": "2026-12-13T21:50:00+05:30",
-        "validFrom": "2026-12-07",
-        "url": "https://allevents.in/bangalore/scc-candlelight-cinema-rehnaa-hai-terre-dil-mein/3900031238105307"
       }
     ]
   },
@@ -3043,6 +2860,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Christmas Wreath Making Workshop",
+    "image": "https://cdn-az.allevents.in/events1/banners/dcd38d50-f5ba-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080828-gmir.jpg?v=1797031834",
+    "startDate": "2026-12-20T14:00:00+05:30",
+    "endDate": "2026-12-20T17:00:00+05:30",
+    "url": "https://allevents.in/bangalore/christmas-wreath-making-workshop/3900031276007734",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "INYA Cafe: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12/2 1st Cross, 2nd Cross Road, Jayanagar, Bengaluru, Karnataka 560078, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9119",
+        "longitude": "77.5881"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "CREATE YOUR OWN CHRISTMAS WREATH!Make this Christmas a little more creative!Celebrate the festive season with a hands-on Christmas Wreath Making Workshop by Play.Connect.Create (PCC) at Old Mill Brewery, Bengaluru.Step into the spirit of Christmas and create your very own festive wreath using beauti",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-11",
+        "availabilityEnds": "2026-12-20T17:00:00+05:30",
+        "validFrom": "2026-12-11",
+        "url": "https://allevents.in/bangalore/christmas-wreath-making-workshop/3900031276007734"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Insecure by Gokul Kumar",
     "image": "https://cdn-az.allevents.in/events5/banners/5a53e400-f606-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080808-gmir.jpg?v=1797064257",
     "startDate": "2027-01-09T19:00:00+05:30",
@@ -3274,156 +3130,97 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "The Founders X Investors Pitch | 19th December | Banglore | Fortis Origin",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b1ba8ee1e4a9.jpg",
-    "startDate": "2026-12-19T15:00:00+05:30",
-    "endDate": "2026-12-19T18:00:00+05:30",
-    "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
+    "name": "100% Bachata Social - Winter White (DJ Ravi)",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b1cf141bc817.jpg",
+    "startDate": "2026-12-19T21:00:00+05:30",
+    "endDate": "2026-12-19T22:00:00+05:30",
+    "url": "https://allevents.in/bangalore/100-bachata-social-winter-white-dj-ravi/80001431206695",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Fortis origin, IDFC startup lounge, Koremangla",
+      "name": "Don't Tell Mama - HSR Layout",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "IDFC Firstwings startup lounge ",
-        "postalCode": "400056",
+        "streetAddress": "13th Cross Rd, below The Elite Royale, Sector 6, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "postalCode": "560102",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9280807",
-        "longitude": "77.6328344"
+        "latitude": "12.915755",
+        "longitude": "77.634531"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "The Founders X Investors Pitch | 19th December | IDFC startup lounge Founders X Investors – Flagship Pitch SeriesWe're back with our flagship Founders X Investors Pitch Event — a high-impact platform built to connect ambitious founders with serious capital and strategic partners.Our last edition bro",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-09-09",
-        "availabilityEnds": "2026-12-19T18:00:00+05:30",
-        "validFrom": "2026-09-09",
-        "lowPrice": "699.00",
-        "highPrice": "14999.00",
-        "price": "699.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-09-09",
-        "availabilityEnds": "2026-12-19T18:00:00+05:30",
-        "validFrom": "2026-09-09",
-        "price": "699.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
-        "availability": "https://schema.org/InStock",
-        "name": "Startup Attendee Slot"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-09-09",
-        "availabilityEnds": "2026-12-19T18:00:00+05:30",
-        "validFrom": "2026-09-09",
-        "price": "1299.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
-        "availability": "https://schema.org/InStock",
-        "name": "Investor Panel Slot"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-09-09",
-        "availabilityEnds": "2026-12-19T18:00:00+05:30",
-        "validFrom": "2026-09-09",
-        "price": "2999.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
-        "availability": "https://schema.org/InStock",
-        "name": "Startup Pitch Slot"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-09-09",
-        "availabilityEnds": "2026-12-19T18:00:00+05:30",
-        "validFrom": "2026-09-09",
-        "price": "14999.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-19th-december-banglore-fortis-origin-tickets/80001223913817",
-        "availability": "https://schema.org/InStock",
-        "name": "Accelerator Pitch Slot "
-      }
-    ],
+    "description": "100% BACHATA SOCIAL - WINTER WHITE. DJ Ravi flies in from Hyderabad for a night of nothing but Bachata: Sensual, Modern and Dominican. All levels welcome, come solo or bring a partner. Dress code: all-white / silver. Sat 19 Dec, 9 PM onwards at Don't Tell Mama, HSR Layout, Bengaluru. Pre-register Rs",
     "organizer": [
       {
         "@type": "Organization",
-        "name": "The Founders",
-        "url": "https://allevents.in/org/the-founders/25499127",
-        "description": "The Founders is a community built for and by entrepreneurs, innovators, and investors who believe in collaboration over competition. Whether you're launching your first startup, scaling your business, or investing in groundbreaking ideas, this is the place where you’ll find the right people, real opportunities, and powerful conversations that fuel growth.\n"
+        "name": "Bachata Saturdays",
+        "url": "https://allevents.in/org/bachata-saturdays/28243290"
       }
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Dj Curl Pre New year India Tour",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b17e16fbdc47.jpg",
-    "startDate": "2026-12-26T19:00:00+05:30",
-    "endDate": "2026-12-27T01:00:00+05:30",
-    "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
+    "name": "Sholay movie set tour and trek.",
+    "image": "https://cdn2.allevents.in/thumbs/thumb69401ff623ace.jpg",
+    "startDate": "2026-12-19T07:30:00+05:30",
+    "endDate": "2026-12-19T14:00:00+05:30",
+    "url": "https://allevents.in/bangalore/sholay-movie-set-tour-and-trek-tickets/80001948009135",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India",
+      "name": "Ramadevara Betta",
       "address": {
         "@type": "PostalAddress",
-        "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India, Bangalore, India",
-        "postalCode": "560095",
+        "streetAddress": "Ramadevara Betta, Karnataka, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9340421",
-        "longitude": "77.6156348"
+        "latitude": "13.3248403",
+        "longitude": "77.1657716"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready to kick off the holiday season in style! Join us for the electrifying Dj Curl Pre New Year India Tour in the heart of Bengaluru. This is not just an event; it’s an experience filled with the best south banger music that'll keep you dancing all night long!   🎉 Date: 26th December 2026  🕖 Ti",
+    "description": "Nestled near Ramanagara, about 55 kilometers from Bengaluru, the Sholay Hills Trek—also known as Ramadevara Betta—offers an exciting blend of natural beauty, history, and cinematic nostalgia. The trek covers approximately 3 kilometers to and fro and usually takes about 2 to 3 hours to complete. It’s",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-27T01:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895"
+        "availabilityStarts": "2026-12-07",
+        "availabilityEnds": "2026-12-19T14:00:00+05:30",
+        "validFrom": "2026-12-07",
+        "lowPrice": "1999.00",
+        "highPrice": "1999.00",
+        "price": "1999.00",
+        "url": "https://allevents.in/bangalore/sholay-movie-set-tour-and-trek-tickets/80001948009135"
       },
       {
         "@type": "Offer",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-27T01:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
+        "availabilityStarts": "2026-12-07",
+        "availabilityEnds": "2026-12-19T14:00:00+05:30",
+        "validFrom": "2026-12-07",
+        "price": "1999.00",
+        "url": "https://allevents.in/bangalore/sholay-movie-set-tour-and-trek-tickets/80001948009135",
         "availability": "https://schema.org/InStock",
-        "name": "Party Peoples Guest List 🥂"
+        "name": "Regular"
       }
     ],
     "organizer": [
       {
         "@type": "Organization",
-        "name": "Party Peoples ",
-        "url": "https://allevents.in/org/party-peoples/28071943"
+        "name": "Bengaluru by Foot",
+        "url": "https://allevents.in/org/bengaluru-by-foot/4028989",
+        "description": "At Bengaluru by Foot, we take immense pride in guiding residents and visitors alike on a captivating journey through the city's vibrant culture, delectable cuisine, and timeless heritage—unveiled one curated walk at a time."
       }
     ]
   },
@@ -4041,78 +3838,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Human Library Bengaluru",
-    "image": "https://cdn2.allevents.in/thumbs/thumb686c9e4ebd3e5.jpg",
-    "startDate": "2026-12-13T16:00:00+05:30",
-    "endDate": "2026-12-13T18:30:00+05:30",
-    "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "away.center-coworking spaces (koramangla)",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "3rd Floor, Eterna, 80 Feet Rd, KHB Colony, Industrial Area, Properties,#9, Koramangala, Bengaluru, Karnataka 560095, India",
-        "postalCode": "560095",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9355566",
-        "longitude": "77.61528640000002"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Welcome to the Human Library: Where Every Story MattersThe Human Library is a safe guided space designed for meaningful non-judgmental conversations. Through thoughtful prompts we invite you to explore diverse perspectives life stories and personal memories in an open and respectful setting.Note: Th",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-01",
-        "availabilityEnds": "2026-12-13T18:30:00+05:30",
-        "validFrom": "2026-12-01",
-        "lowPrice": "400.00",
-        "highPrice": "400.00",
-        "price": "400.00",
-        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-01",
-        "availabilityEnds": "2026-12-13T18:30:00+05:30",
-        "validFrom": "2026-12-01",
-        "price": "400.00",
-        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird Female"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-01",
-        "availabilityEnds": "2026-12-13T18:30:00+05:30",
-        "validFrom": "2026-12-01",
-        "price": "400.00",
-        "url": "https://allevents.in/bangalore/human-library-bengaluru-tickets/80002662903931",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird Male"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Human Library Bengaluru",
-        "url": "https://allevents.in/org/human-library-bengaluru/25067310"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "name": "Super Star South -",
     "image": "https://cdn2.allevents.in/thumbs/thumb6af6e6767fe97.jpg",
@@ -4208,95 +3933,61 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "The Founders X Investors Pitch | 02 Dec | Banglore",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b14e5626411e.jpg",
-    "startDate": "2027-01-02T15:00:00+05:30",
-    "endDate": "2027-01-02T18:00:00+05:30",
-    "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731",
+    "name": "New Year 2027: Bhajan Clubbing",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b12bd7ca9739.jpg",
+    "startDate": "2026-12-31T21:00:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/new-year-2027-bhajan-clubbing-tickets/80002878237815",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Fortius Origin",
+      "name": "Krishna Life Centre HSR Layout | Affiliated to ISKCON Bangalore, 14th Cross Road, Sector 6, HSR Layout, Bengaluru, Karnataka, India",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "7, 80 Feet Rd, Koramangala 1A Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034, India",
-        "postalCode": "560034",
+        "streetAddress": "3rd Floor, L-163, 14th Cross Rd, Sector 6, HSR Layout, Bengaluru - 560102",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9280807",
-        "longitude": "77.6328344"
+        "latitude": "12.971598625183105",
+        "longitude": "77.59456634521484"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "The Founders X Investors Pitch | 02 January 2027 | BangaloreFounders X Investors – Flagship Pitch SeriesBangalore, we're bringing the next room of founders and investors to you.We're back with another edition of our flagship Founders X Investors Pitch Series — bringing together ambitious startups, a",
+    "description": "Welcome 2027 with an unforgettable night of devotion, music, dance and divine vibrations!Leave behind the usual New Year celebrations and immerse yourself in an electrifying atmosphere of soulful bhajans, energetic kīrtanas and the bliss of chanting Hare Krishna. Celebrate with like-minded souls and",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-06",
-        "availabilityEnds": "2027-01-02T18:00:00+05:30",
-        "validFrom": "2026-12-06",
-        "lowPrice": "699.00",
-        "highPrice": "14999.00",
-        "price": "699.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731"
+        "availabilityStarts": "2026-12-04",
+        "availabilityEnds": "2027-01-01T00:00:00+05:30",
+        "validFrom": "2026-12-04",
+        "lowPrice": "750.00",
+        "highPrice": "750.00",
+        "price": "750.00",
+        "url": "https://allevents.in/bangalore/new-year-2027-bhajan-clubbing-tickets/80002878237815"
       },
       {
         "@type": "Offer",
         "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-06",
-        "availabilityEnds": "2027-01-02T18:00:00+05:30",
-        "validFrom": "2026-12-06",
-        "price": "699.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731",
+        "availabilityStarts": "2026-12-04",
+        "availabilityEnds": "2027-01-01T00:00:00+05:30",
+        "validFrom": "2026-12-04",
+        "price": "750.00",
+        "url": "https://allevents.in/bangalore/new-year-2027-bhajan-clubbing-tickets/80002878237815",
         "availability": "https://schema.org/InStock",
-        "name": "Startup Attendee "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-06",
-        "availabilityEnds": "2027-01-02T18:00:00+05:30",
-        "validFrom": "2026-12-06",
-        "price": "1299.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731",
-        "availability": "https://schema.org/InStock",
-        "name": "Investor Panel"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-06",
-        "availabilityEnds": "2027-01-02T18:00:00+05:30",
-        "validFrom": "2026-12-06",
-        "price": "2999.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731",
-        "availability": "https://schema.org/InStock",
-        "name": "Startup Pitch Slot"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-06",
-        "availabilityEnds": "2027-01-02T18:00:00+05:30",
-        "validFrom": "2026-12-06",
-        "price": "14999.00",
-        "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731",
-        "availability": "https://schema.org/InStock",
-        "name": "Accelerate Slot"
+        "name": "NY Bhajan Clubbing Pass"
       }
     ],
     "organizer": [
       {
         "@type": "Organization",
-        "name": "The Founders",
-        "url": "https://allevents.in/org/the-founders/25499127",
-        "description": "The Founders is a community built for and by entrepreneurs, innovators, and investors who believe in collaboration over competition. Whether you're launching your first startup, scaling your business, or investing in groundbreaking ideas, this is the place where you’ll find the right people, real opportunities, and powerful conversations that fuel growth.\n"
+        "name": "Krishna Life Sarjapur Road  Bellandur",
+        "url": "https://allevents.in/org/krishna-life-sarjapur-road-bellandur/27777427",
+        "description": "Krishna Life Sarjapur Rd | Bellandur hosts free weekend Bhagavad Gita sessions with Kirtans and Lunch Prasadam\n"
       }
     ]
   },
@@ -4563,68 +4254,6 @@
         "@type": "Organization",
         "name": "eMexo Technologie",
         "url": "https://allevents.in/org/emexo-technologie/27594755"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Startup Pitches by CEDAT",
-    "image": "https://cdn-az.allevents.in/events6/banners/ab555e8e79987c4d026ac3f009e9fb0be6c1eb895953fbc7a5a2025a256baf15-rimg-w1200-h900-dc282828-gmir.jpg?v=1794271578",
-    "startDate": "2026-12-15T18:00:00+05:30",
-    "endDate": "2026-12-15T20:00:00+05:30",
-    "url": "https://allevents.in/bengaluru/startup-pitches-by-cedat/100002004569136248",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "IKP EDEN",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "16 Tavarekere Main Road",
-        "postalCode": "560029",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.934167",
-        "longitude": "77.6098037"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "An event showcasing innovative startups presenting their ideas in short pitches.",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-10",
-        "availabilityEnds": "2026-12-15T20:00:00+05:30",
-        "validFrom": "2026-11-10",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bengaluru/startup-pitches-by-cedat/100002004569136248"
-      },
-      {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-10",
-        "availabilityEnds": null,
-        "validFrom": "2026-11-10",
-        "url": "https://allevents.in/bengaluru/startup-pitches-by-cedat/100002004569136248",
-        "price": 0,
-        "name": "Startup Pitches by CEDAT"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "CEDAT",
-        "url": "https://allevents.in/org/cedat/25486355",
-        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
       }
     ]
   },
@@ -4918,6 +4547,34 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Pitch Days: Edition #3",
+    "image": "https://cdn-az.allevents.in/events10/banners/036739e0-e7f0-11f1-8094-e77f3f8c6b64-rimg-w1080-h1080-dc181818-gmir.png?v=1795515346",
+    "startDate": "2026-12-17T18:00:00+00:00",
+    "endDate": "2026-12-17T20:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/pitch-days-edition-3/4700031116045946",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.97751266855",
+        "longitude": "77.640595741932"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Pitch Days — Edition 3\n\nTwo successful editions. 500+ applications. 20 founders on stage.\n\nAnd we’re back for one final round before 2026 wraps up!\n\nFor Pitch Day: Edition 3, Dodo Payments is partnering with All In Capital, an early stage venture capital firm backing ambitious founders building for"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "A Very Merry 3D Christmas",
     "image": "https://cdn-az.allevents.in/events1/banners/544c49c0-ec84-11f1-8327-ff1fab342f7a-rimg-w1200-h1200-dcf8e8d8-gmir.png?v=1796018852",
     "startDate": "2026-12-19T14:00:00+00:00",
@@ -4942,5 +4599,117 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "A Very Merry 3D Christmas 🎄\n\nA hands-on 3D printing workshop & Christmas party\n\nBengaluru’s in sweater weather, the rum cake is out, and we’re firing up the 3D printer.\n\nJoin Paper Crane Lab, AI Collective Bengaluru and Women in Product Marketing for a cosy Christmas get-together where you’ll design"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "What Does Your Brand Taste Like? Edition 02",
+    "image": "https://cdn-az.allevents.in/events1/banners/2decc210-ed55-11f1-97fc-47765fe4c15b-rimg-w1080-h1080-dc080808-gmir.png?v=1796108552",
+    "startDate": "2026-12-19T16:00:00+00:00",
+    "endDate": "2026-12-19T20:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/what-does-your-brand-taste-like-edition-02/4700031181462332",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "ShopOS",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ShopOS",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9149794",
+        "longitude": "77.6449082"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Sloosh by ShopOS is back with Edition 02 of What Does Your Brand Taste Like?\n\nThe first edition was for builders, this one is just for brands.Just a drink and a very confident argument.One house rule: you pitch your brand's cocktail before you finish it 🍹\n\nHere's how it works\n\nCome along with someon"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Future Of Open Source Security In An AI-dominated World",
+    "image": "https://cdn-az.allevents.in/events5/banners/47d4d5a0-f17e-11f1-8133-03e41d53fefd-rimg-w1200-h1200-dcf8d878-gmir.jpg?v=1796566009",
+    "startDate": "2026-12-19T10:30:00+00:00",
+    "endDate": "2026-12-19T14:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/future-of-open-source-security-in-an-ai-dominated-world/4700031226807850",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.960972500739",
+        "longitude": "77.578474497942"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues. Remote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere.\n\nAll of us agree on one thing - open source software powers much of the technology we bui"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Unwrapped: Marketing + Content for 2027",
+    "image": "https://cdn-az.allevents.in/events4/banners/61d57b30-f17e-11f1-8133-03e41d53fefd-rimg-w1200-h1200-dcf8f8f8-gmir.png?v=1796566053",
+    "startDate": "2026-12-19T11:00:00+00:00",
+    "endDate": "2026-12-19T12:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/unwrapped-marketing-content-for-2027/4700031226814133",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Edit Lobby",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Edit Lobby",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9125288",
+        "longitude": "77.631865"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "What's the event about?\n\nEveryone's going to spend 2027 posting more, chasing trends and trying to beat the algorithm. We'd rather you go in with an unfair advantage.\n\nThis year at Edit Lobby, we edited for global brands, built six content IPs, grew to 47 people and ran offline events that built mor"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Big Aaaaart Walk (Global Edition)- Bangalore",
+    "image": "https://cdn-az.allevents.in/events2/banners/6ac5d780-f17e-11f1-8133-03e41d53fefd-rimg-w1200-h1500-dc48c8d8-gmir.jpg?v=1796566068",
+    "startDate": "2026-12-19T16:00:00+00:00",
+    "endDate": "2026-12-19T19:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/the-big-aaaaart-walk-global-edition-bangalore/4700031226816948",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bob's Bar",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bob's Bar",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9671312",
+        "longitude": "77.6411671"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "The Big Aaaaart Walk: Iconic Food Spots Edition\n\nWhat it is: A curated city walk where we stop, observe and create art together. All skill levels are welcome, just bring your own stationery!\n\nThis month’s theme: Happening across Indian and international cities all month, we’re exploring iconic food"
   }
 ]
