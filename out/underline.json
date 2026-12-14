@@ -261,6 +261,149 @@
   {
     "@context": "https://schema.org",
     "@type": "SocialEvent",
+    "description": "And, Then? brings together some of Improv Lore’s most experienced performers for an evening of unscripted theatre. Whether we’re revisiting a format we love or exploring something entirely new, every performance is built live with curiosity, collaboration, and a sense of play at its heart.\n\nWho are Improv Lore?\n\nWe are Bangalore-based community-theatre troupe, works towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.\n\nYou can follow us on Instagram at \n@improvlore\n and \njoin our WhatsApp community\n.",
+    "endDate": "2026-12-20T22:00:00.000+05:30",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "image": "https://underline.center/uploads/default/original/2X/5/579b3c2cc7514fa9880b4e63d5d0026ada97fdcb.jpeg",
+    "inLanguage": "en",
+    "keywords": [
+      "UNDERLINE",
+      "INDIRANAGAR"
+    ],
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "postalCode": "560071",
+        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9672549,
+        "longitude": 77.6367397
+      },
+      "name": "Underline Center"
+    },
+    "maximumAttendeeCapacity": 45,
+    "maximumPhysicalAttendeeCapacity": 45,
+    "name": "And Then?: An Improv Show by Improv Lore",
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 299,
+      "offerCount": 2,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-19T19:30:00.000Z",
+          "name": "Early Bird",
+          "price": 299,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/and-then-an-improv-show-by-improv-lore-jul26-2026-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-20T15:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/and-then-an-improv-show-by-improv-lore-jul26-2026-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/and-then-an-improv-show-by-improv-lore-jul26-2026-buy-tickets"
+    },
+    "sameAs": [
+      "https://district.in/and-then-an-improv-show-by-improv-lore-jul26-2026/event"
+    ],
+    "startDate": "2026-12-20T20:00:00.000+05:30",
+    "url": "https://underline.center/t/and-then-an-improv-show-by-improv-lore/841"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SocialEvent",
+    "description": "We’re here to show you a whole new world of wonderful board games beyond Monopoly and Scrabble!\n\nYou don’t need to have played any board games before - we love introducing people to new ones! We’ll help you pick a game, set up, and explain the rules.\n\nYou can get straight to manipulating and deceiving your friends, surviving a zombie apocalypse with your significant other, or saving the world from deadly diseases and making some friends in the process.\n\nCome solo, with a date or in a group - we’ve got something for everyone!\n\nWho are ReRoll Board Games?\n\nWe’re a couple of friends who are trying to build a community around tabletop gaming in Bangalore. We’ve been doing this part time for almost 8 years now.\n\nYou can follow us on Instagram at \n@ReRollBLR\n and \njoin our WhatsApp group\n.\n\nCome solo, with a date, or in a group—we’ve got something for everyone!",
+    "endDate": "2026-12-19T23:00:00.000+05:30",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "image": "https://underline.center/uploads/default/original/1X/07e46d67990b577742e434b3810ab9bfa74949af.jpeg",
+    "inLanguage": "en",
+    "keywords": [
+      "UNDERLINE",
+      "INDIRANAGAR"
+    ],
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "postalCode": "560071",
+        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9672549,
+        "longitude": 77.6367397
+      },
+      "name": "Underline Center"
+    },
+    "maximumAttendeeCapacity": 45,
+    "maximumPhysicalAttendeeCapacity": 45,
+    "name": "Weekend Games with ReRoll Board Games",
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 299,
+      "offerCount": 3,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-19T12:30:00.000Z",
+          "name": "Early Bird",
+          "price": 299,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/weekend-games-with-reroll-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-19T12:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/weekend-games-with-reroll-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-19T17:30:00.000Z",
+          "name": "Walk-In",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/weekend-games-with-reroll-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/weekend-games-with-reroll-buy-tickets"
+    },
+    "sameAs": [
+      "https://www.district.in/weekend-games-with-reroll/event"
+    ],
+    "startDate": "2026-12-19T18:00:00.000+05:30",
+    "url": "https://underline.center/t/weekend-games-with-reroll-board-games/549"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SocialEvent",
     "description": "Gossip! The Trivia Show Where Nothing Stays Secret.\n\nYou’ve always been the one who knew. Who told who. Who was seen where. Who said what and to whom and why it mattered.\n\nGossip is a live trivia game show built entirely around the world’s oldest currency — rumour, scandal, drama, and the stories people weren’t supposed to tell. Celebrity gossip, political scandals, historical intrigue, fictional drama, pop culture’s messiest moments, and the kind of story that starts with “okay don’t tell anyone but—”\n\nNothing is off the record. No reputation is safe. No secret stays buried.\n\nIf it was whispered, leaked, exposed, or absolutely none of your business — it’s fair game.\n\nThe Rumour Mill (Format & Rounds)\n\n Did You Hear? (Warm-up | ~20 mins)\n\nEasy enough to get everyone talking. The kind of round where someone at your table will confidently say the wrong name and never live it down.\n\n The Grapevine (Main Rounds | ~60–75 mins)\n\nTrivia, audio-visual rounds, identify-the-headline, and moments where you’ll either feel like the most informed person in the room or realise you’ve been completely out of the loop. Celebrity drama, political scandals, historical gossip, fictional rivalries, pop culture feuds, leaked moments, and everything in between.\n\n Face Off\n\nTwo tables. One piece of gossip. One team knows. The other thinks they do.\n\n The Bids\n\nBet your points. Someone will go all in on something they half-remember. That someone might be you.\n\n Surprise Round (whenever)\n\nA twist nobody saw coming. That’s all we’re saying. Don’t spread it around.\n\nHow it works\n\nTeams of up to 4 — come with your crew or we’ll find you one\n\nFlying solo? We’ll sort you out\n\nNo gossip addiction required — just curiosity and a loose definition of “need to know”\n\nPrizes for the winners, a good time for everyone else\n\nYou’ve always known more than you let on.\n\nGossip is where you prove it.\n\nWho is Tasty Trivia?\n\nSaloni and Susovan are the co-curators of Tasty Trivia — Ashoka University alums who turned a shared love for curiosity into a live, fun, silly trivia game show series. They design every show, question, and experience themselves, and have taken it across 6 cities with a monthly run in Bangalore. They are eyeing to take the show to the Edinburgh Fringe Festival in 2027.\n\nFollow us on Instagram \n@gettastytrivia\n and join our \nWhatsApp community",
     "endDate": "2026-12-18T23:00:00.000+05:30",
     "eventAttendanceMode": "OfflineEventAttendanceMode",
