@@ -1,5 +1,45 @@
 [
   {
+    "name": "SIS X FIT DISTRICT - Strength Training in BLR",
+    "@type": "SportsEvent",
+    "url": "https://sistersinsweat.com/bengaluru/products/sis-fd-blr",
+    "@context": "https://schema.org",
+    "keywords": [
+      "SISTERSINSWEAT",
+      "SISTERSINSWEAT/SPORTS"
+    ],
+    "audience": {
+      "@type": "Audience",
+      "AudienceType": "women"
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "inLanguage": "en",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sisters In Sweat",
+      "url": "https://sistersinsweat.com"
+    },
+    "description": "See more details at https://sistersinsweat.com/bengaluru/products/sis-fd-blr",
+    "isAccessibleForFree": false,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "10200",
+        "priceCurrency": "INR"
+      }
+    ],
+    "sport": "Strength Training",
+    "image": "https://sistersinsweat.com/api/media/file/WhatsApp%20Image%202026-12-14%20at%204.11.23%20PM.jpeg",
+    "location": {
+      "name": "Fit District ",
+      "address": "Metro Pillar Number 55, 5th floor, 842/A, 100 Feet Rd, Indira Nagar 1st Stage, H Colony, Indiranagar, Bengaluru, Karnataka 560038",
+      "@type": "Place"
+    },
+    "startDate": "2027-01-16T10:00:00+05:30",
+    "endDate": "2027-01-16T11:00:00+05:30"
+  },
+  {
     "name": "SIS x FRIYO RUN",
     "@type": "SportsEvent",
     "url": "https://sistersinsweat.com/bengaluru/products/sis-friyo-run-bengaluru",
