@@ -82,6 +82,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/2027-new-year-eve-79my33ijnb",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -128,6 +129,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/2027-new-year-tamil-music-gxbbmocacv",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -407,6 +409,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/a-december-to-remember-twkdflq0ic",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -460,6 +463,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/a-festival-2027-biggest-open-air-nye-celebration-0icwihpqnm",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -513,6 +517,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/a-grand-new-year-s-eve-celebration-2027-at-della-resorts-pd2jmg4lxc",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -620,7 +625,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Aerreo live at Sunburn Union Union",
+    "name": "Dj Aerreo live at Skydance Arena Bangalore",
     "url": "https://highape.com/bangalore/events/aerreo-live-at-sunburn-union-union-1ezn7trxoe",
     "description": "HighlightsLive DJ performance at NYD – Naughty Young Desi’sSpecial Ladies Night edition at Skydance ArenaHigh-energy music and electrifying party atmosphereStyl",
     "image": [
@@ -653,6 +658,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/aerreo-live-at-sunburn-union-union-1ezn7trxoe",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -801,6 +807,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/akashavani-ft-naren-plqoswu2zi",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -847,6 +854,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/akashavani-ft-shreyas-rayas-l0x31ydtp0",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -1571,6 +1579,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/biggest-open-air-new-year-eve-party-2027-rooftop-arena-ys2mnwf5oz",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -1711,6 +1720,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/biggest-open-air-poolside-rooftop-nye-party-2027-or7fwilsts",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -1962,6 +1972,60 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Bolly Container",
+    "url": "https://highape.com/bangalore/events/bolly-container-3tx8imvjea",
+    "description": "HighlightsDJ NightNon-Stop MusicBollywood MusicDance FloorGreat AmbianceFood and DrinksMouthwatering AppetizersCocktails and MocktailsGet ready for an electrify",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/fca07530a081c034bb73dc95e2f63bc2.png"
+    ],
+    "startDate": "2026-12-16T21:00:00+05:30",
+    "endDate": "2026-12-17T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bombay Adda",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Z1 CONSTRUCTION BUILDING 5TH FLOOR,NEXT TO SAPNA BOOK HOUSE, 6, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560085, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.936208,
+        "longitude": 77.616121
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bombay Adda Bengaluru",
+      "url": "https://highape.com/bangalore/organisers/bombay-adda-bengaluru-1c67df9e0a"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/bolly-container-3tx8imvjea",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ The MusicMonk",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/369d54a0/gj09wzfedaxohtyb0hjt.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-the-musicmonk"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Purohit",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/04/10/1dce3dd73e9e7606977b308d42fafeeb.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-purohit-ottv"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "BollyHolly Night",
     "url": "https://highape.com/bangalore/events/bollyholly-night-392dsn05d8",
     "description": "Highlights Live DJ performance by DJ Abhishek SinghBollywood chartbusters and commercial party hitsNonstop dance floor entertainmentHigh-energy music and vibran",
@@ -2043,6 +2107,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/bollytech-wednesday-dj-night-ft-dj-firex-l4jb6ms4ha",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -2137,6 +2202,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/bollywood-friday-hydra-koramangala-i3vrxe30xh",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -2184,6 +2250,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/bollywood-punjabi-nights-at-don-t-tell-mama-2zh5j65s4e",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -2192,6 +2259,54 @@
         "name": "DJ Hassan",
         "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/04058eb0/mngizr5hhivg2h3rd5ct.jpg",
         "url": "https://highape.com/bangalore/artists/dj-hassan"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Bombay Talkies",
+    "url": "https://highape.com/bangalore/events/bombay-talkies-1sv0gh2nw3",
+    "description": "HighlightsDJ NightNon-Stop MusicBollywood MusicDance FloorGreat AmbianceFood and DrinksMouthwatering AppetizersCocktails and MocktailsTurn up the glam, bring ou",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/a14566d1c0eb2b0117e137da4d4fdbf3.png"
+    ],
+    "startDate": "2026-12-20T21:00:00+05:30",
+    "endDate": "2026-12-21T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bombay Adda",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Z1 CONSTRUCTION BUILDING 5TH FLOOR,NEXT TO SAPNA BOOK HOUSE, 6, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560085, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.936208,
+        "longitude": 77.616121
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bombay Adda Bengaluru",
+      "url": "https://highape.com/bangalore/organisers/bombay-adda-bengaluru-1c67df9e0a"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/bombay-talkies-1sv0gh2nw3",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Saket Maskara",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/saket-maskara-lavwqgkolg"
       }
     ]
   },
@@ -2764,6 +2879,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/christmas-brunch-w6f2u154yp",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -2961,6 +3077,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/christmas-night-party-72hcqlooca",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -3029,7 +3146,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Club Astra – Danika Live DJ & Percussion Night",
+    "name": "Saturday catch Danika live at Rooftop Skyye Ub City",
     "url": "https://highape.com/bangalore/events/club-astra-danika-live-dj-percussion-night-vxobxutlb6",
     "description": "HighlightsDanika performing live with DJ and percussion.A dynamic blend of electronic beats and live percussion.Supporting act by VDJ JD.Hosted by Seema Eventua",
     "image": [
@@ -3062,6 +3179,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/club-astra-danika-live-dj-percussion-night-vxobxutlb6",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -3209,6 +3327,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/desi-sunday-ft-dj-savanth-nolimmits-lounge-eh3dfdndko",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -3256,6 +3375,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/dhruv-s-live-music-band-at-don-t-tell-mama-rooftop-lounge-club-6qrf0pkrqx",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -3556,54 +3676,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Dooms – Kollywood Night",
-    "url": "https://highape.com/bangalore/events/dooms-tamil-dj-night-vt6yjs4bkq",
-    "description": "HighlightsA high-energy Tamil DJ night celebrating Kollywood music.Enjoy iconic hits of Thalapathy and Thalaivar.Dance to popular Tamil anthems and mass Kuthu b",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/14/d1e2920b928eaa41f26b959dbf84da97.jpg"
-    ],
-    "startDate": "2026-12-18T19:00:00+05:30",
-    "endDate": "2026-12-19T00:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "GToxe (The Premium Rooftop Vibe)",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "93/ a, 4th Floor, Industrial Layout, Koramangala, South, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.933258,
-        "longitude": 77.613791
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Namma Vibes",
-      "url": "https://highape.com/bangalore/organisers/charles-s-0397758f89"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/dooms-tamil-dj-night-vt6yjs4bkq",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Dj Charlesss",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-charlesss-4qgb"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Dopamine Equation | Christin, Melvin Live at HOD CLUB",
     "url": "https://highape.com/bangalore/events/dopamine-equation-christin-melvin-live-at-hod-club-tgwrndjs1j",
     "description": "HighlightsChristin and Melvin live at HOD ClubAn evening of immersive sounds and elevated nightlifeExperience a curated musical journey in KoramangalaValet park",
@@ -3706,7 +3778,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Echo House Kasol – Electronic Music Experience",
-    "url": "https://highape.com/bangalore/events/echo-house-kasol-electronic-music-experience-m5lvjtihbd",
+    "url": "https://highape.com/delhi-ncr/events/echo-house-kasol-electronic-music-experience-m5lvjtihbd",
     "description": "HighlightsExperience an electrifying electronic music celebration in Kasol.Enjoy immersive soundscapes and captivating visuals.Celebrate amidst the breathtaking",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/a959fbabc5bb19a4d1852c6fd78e3593.png"
@@ -3733,18 +3805,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/echo-house-kasol-electronic-music-experience-m5lvjtihbd",
+      "url": "https://highape.com/delhi-ncr/events/echo-house-kasol-electronic-music-experience-m5lvjtihbd",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -3792,54 +3865,6 @@
         "@type": "Organization",
         "name": "Meghraj Entertainment",
         "url": "https://highape.com/bangalore/organisers/vijayata-tamang-ccb421d5f3"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Elite Tuesday | Nolimmits Brigade",
-    "url": "https://highape.com/bangalore/events/elite-tuesday-nolimmits-brigade-fqwj8s8igs",
-    "description": "HighlightsDJ Night ft&nbsp;DJ HarshBollywood NightDance FloorMouthwatering AppetizersCocktails and MocktailsElevate your Tuesday night with a premium blend of m",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/02/4a8d8b3bef34de323de97a4a91f79e7a.png"
-    ],
-    "startDate": "2026-12-15T20:00:00+05:30",
-    "endDate": "2026-12-16T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "NoLimmits Lounge and Club",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Bengaluru, Ashok Nagar, Bangalore Urban, Karnataka, India, 560025,",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.970303,
-        "longitude": 77.610947
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Nolimmits Lounge & Club",
-      "url": "https://highape.com/bangalore/organisers/nolimmits-lounge--club-a684eceee7"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/elite-tuesday-nolimmits-brigade-fqwj8s8igs",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ Harsh",
-        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/22/9d81d51194f49b0228c1be579d44bdd0.png",
-        "url": "https://highape.com/bangalore/artists/dj-harsh-lavwqgkolg"
       }
     ]
   },
@@ -3926,6 +3951,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/euphoria-nye-2027-lxu9h7p6a1",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -3947,7 +3973,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Evening Pulse Kasol – Sunset Music Experience",
-    "url": "https://highape.com/bangalore/events/evening-pulse-kasol-sunset-music-experience-5nlbwnuv12",
+    "url": "https://highape.com/delhi-ncr/events/evening-pulse-kasol-sunset-music-experience-5nlbwnuv12",
     "description": "HighlightsExperience an electrifying sunset music event in the heart of Kasol.Part of Katagla Carnival 3.0.Enjoy mesmerising views of the Himalayas and Parvati ",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/95c4c058b1b9137c915148de699330c0.png"
@@ -3974,18 +4000,67 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/evening-pulse-kasol-sunset-music-experience-5nlbwnuv12",
+      "url": "https://highape.com/delhi-ncr/events/evening-pulse-kasol-sunset-music-experience-5nlbwnuv12",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Fantastic Fridaze",
+    "url": "https://highape.com/bangalore/events/fantastic-fridaze-pu2k3hr7hn",
+    "description": "HighlightsDJ NightBollywood NightDance FloorGreat AmbeinceNon-Stop MusicStep into a night of electrifying beats and high-energy vibes as Fantastic Fridaaze take",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/cc011f5422d6a5bc67e6c899db9aa593.png"
+    ],
+    "startDate": "2026-12-18T21:00:00+05:30",
+    "endDate": "2026-12-19T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bombay Adda",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Z1 CONSTRUCTION BUILDING 5TH FLOOR,NEXT TO SAPNA BOOK HOUSE, 6, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560085, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.936208,
+        "longitude": 77.616121
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bombay Adda Bengaluru",
+      "url": "https://highape.com/bangalore/organisers/bombay-adda-bengaluru-1c67df9e0a"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/fantastic-fridaze-pu2k3hr7hn",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ SHOME",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-shome-lavwqgkolg"
       }
     ]
   },
@@ -4233,6 +4308,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/friday-nakhra-night-qyfc9cbchf",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -4248,7 +4324,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Frost Echo Kasol – Katagla Carnival 3.0",
-    "url": "https://highape.com/bangalore/events/frost-echo-kasol-katagla-carnival-3-0-91t4oav77d",
+    "url": "https://highape.com/delhi-ncr/events/frost-echo-kasol-katagla-carnival-3-0-91t4oav77d",
     "description": "HighlightsA Winter Music Experience in the HimalayasPart of Katagla Carnival 3.0Electrifying Music and Captivating SoundsStunning Mountain Views and Winter Atmo",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/f2d8d630c6e45632cf85b29547e44ba2.png"
@@ -4275,71 +4351,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/frost-echo-kasol-katagla-carnival-3-0-91t4oav77d",
+      "url": "https://highape.com/delhi-ncr/events/frost-echo-kasol-katagla-carnival-3-0-91t4oav77d",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "FTCU Tuesday | Toca Brigade ",
-    "url": "https://highape.com/bangalore/events/ftcu-tuesday-dj-night-ft-dj-jonas-monterio-7ve958gq7r",
-    "description": "HighlightsDJ Night ft. Jonas MonteiroResident DJ Firex spinning&nbsp;Non-Stop MusicBollywood NightDance FloorMouth-watering AppetizersCocktails and Mocktail&nbs",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/10/ea62038072347d9c845bc0fe4e9b6bb1.jpg"
-    ],
-    "startDate": "2026-12-15T19:30:00+05:30",
-    "endDate": "2026-12-16T00:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Toca Brigade",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "3rd floor, 25, Brigade Rd, above Levi’s showroom, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.974096,
-        "longitude": 77.607694
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Toca",
-      "url": "https://highape.com/bangalore/organisers/toca"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/ftcu-tuesday-dj-night-ft-dj-jonas-monterio-7ve958gq7r",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Jonas Monteiro",
-        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/6507a308/pp62rqrjenanwxd8drid.jpg",
-        "url": "https://highape.com/bangalore/artists/jonas-monteiro"
-      },
-      {
-        "@type": "Person",
-        "name": "DJ Firex",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-firex-lavwqgkolg"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -4668,6 +4692,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/gokarna-new-year-2027-beach-party-stranger-trip-from-bangalore-wg1uq3hkf1",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -4783,7 +4808,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Grand Project Kasol – Katagla Carnival 3.0",
-    "url": "https://highape.com/bangalore/events/grand-project-kasol-katagla-carnival-3-0-029s7d2gvk",
+    "url": "https://highape.com/delhi-ncr/events/grand-project-kasol-katagla-carnival-3-0-029s7d2gvk",
     "description": "HighlightsExperience a grand Himalayan music festival in the scenic mountains of Kasol.Be part of Katagla Carnival 3.0, presented by Sky Heaven.Enjoy electrifyi",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/d87a113b8d1a8198dc2157b9e1358380.png"
@@ -4810,18 +4835,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/grand-project-kasol-katagla-carnival-3-0-029s7d2gvk",
+      "url": "https://highape.com/delhi-ncr/events/grand-project-kasol-katagla-carnival-3-0-029s7d2gvk",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -4927,7 +4953,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Himalayan Echos – The Hidden Himalayan Kingdom",
-    "url": "https://highape.com/bangalore/events/himalayan-echoes-festival-bir-v9ff4woz2e",
+    "url": "https://highape.com/delhi-ncr/events/himalayan-echoes-festival-bir-v9ff4woz2e",
     "description": "HighlightsTwo-day immersive fantasy-themed New Year festival in Bir, Himachal Pradesh.Five themed realms featuring music, art, workshops and unique experiences.",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/07/6a3ea1bffa09e67953ebcca3c3de4b87.jpg",
@@ -4956,18 +4982,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Arya Hospitality & Entertainment",
-      "url": "https://highape.com/bangalore/organisers/arya-hospitality-entertainment-fssqx"
+      "url": "https://highape.com/delhi-ncr/organisers/arya-hospitality-entertainment-fssqx"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/himalayan-echoes-festival-bir-v9ff4woz2e",
+      "url": "https://highape.com/delhi-ncr/events/himalayan-echoes-festival-bir-v9ff4woz2e",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Arya Hospitality & Entertainment",
-        "url": "https://highape.com/bangalore/organisers/arya-hospitality-entertainment-fssqx"
+        "url": "https://highape.com/delhi-ncr/organisers/arya-hospitality-entertainment-fssqx"
       }
     ]
   },
@@ -5022,7 +5049,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Homegrown Echo Kasol - Katagla Carnival 3.0",
-    "url": "https://highape.com/bangalore/events/homegrown-echo-kasol-katagla-carnival-3-0-289vfavmuy",
+    "url": "https://highape.com/delhi-ncr/events/homegrown-echo-kasol-katagla-carnival-3-0-289vfavmuy",
     "description": "HighlightsA mountain music celebration at Katagla Carnival 3.0Set against the breathtaking Himalayan landscape of KasolPowerful beats and immersive electronic s",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/ade5554fb78e6487c3bb12ccecdd22dc.png"
@@ -5049,18 +5076,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/homegrown-echo-kasol-katagla-carnival-3-0-289vfavmuy",
+      "url": "https://highape.com/delhi-ncr/events/homegrown-echo-kasol-katagla-carnival-3-0-289vfavmuy",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -5193,6 +5221,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/hozho-new-year-2027-under-the-stars-into-202-nzs70fcrcb",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -5258,6 +5287,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/hush-hush-mama-s-masquerade-nye-at-don-t-tell-mama-koramangala-803dxk0lkp",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -5356,6 +5386,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/icon-hotels-nye-2027-the-grand-poolside-celebration-6qjk8cft5s",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -5640,6 +5671,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/jamming-night-jo7ggr7ipt",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -5701,7 +5733,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Jungle Music Fest 2027 – JMF | New Year Celebration",
-    "url": "https://highape.com/bangalore/events/jungle-music-fest-2027-best-new-year-party-in-indore-qyxagv2umv",
+    "url": "https://highape.com/delhi-ncr/events/jungle-music-fest-2027-best-new-year-party-in-indore-qyxagv2umv",
     "description": "HighlightsGrand New Year music festival at Royal Resort &amp; Adventure Park, Patalpani.Five unique celebration zones with music, nature and entertainment.DJ pe",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/07/b0c3eb1dbfa7061b5999482be8704dcf.jpg",
@@ -5733,65 +5765,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "TMG Events",
-      "url": "https://highape.com/bangalore/organisers/tmg-events-nxvtn"
+      "url": "https://highape.com/delhi-ncr/organisers/tmg-events-nxvtn"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/jungle-music-fest-2027-best-new-year-party-in-indore-qyxagv2umv",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Organization",
-        "name": "TMG Events",
-        "url": "https://highape.com/bangalore/organisers/tmg-events-nxvtn"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Kalaripayattu Movement Training with Ramakrishnan",
-    "url": "https://highape.com/bangalore/events/kalaripayattu-movement-training-with-ramakrishnan-5l7zb4s5wp",
-    "description": "HighlightsLearn the traditional Indian martial art of Kalaripayattu.Train with Ramakrishnan, Karnataka State Gold Medalist.Improve flexibility, strength, balanc",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/11/8800c912a239425a51818ca1fcab4923.jpg"
-    ],
-    "startDate": "2026-12-16T07:30:00+05:30",
-    "endDate": "2026-12-16T11:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Lourd Vijay’s Dance Studio - LVDS",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "5th floor, 35, Cunningham Road, Chaman Business Centre, Ali Asker Rd, Vasanth Nagar, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.986571,
-        "longitude": 77.595031
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Lourd Vijay",
-      "url": "https://highape.com/bangalore/organisers/lourd-vijay-ea1818cbe5"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/kalaripayattu-movement-training-with-ramakrishnan-5l7zb4s5wp",
+      "url": "https://highape.com/delhi-ncr/events/jungle-music-fest-2027-best-new-year-party-in-indore-qyxagv2umv",
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
-        "name": "Lourd Vijay",
-        "url": "https://highape.com/bangalore/organisers/lourd-vijay-ea1818cbe5"
+        "name": "TMG Events",
+        "url": "https://highape.com/delhi-ncr/organisers/tmg-events-nxvtn"
       }
     ]
   },
@@ -5925,6 +5911,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/karaoke-nights-ft-shreyas-w3u6biiy7w",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -5939,7 +5926,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Kasol Rave – New Year Celebration 2027",
-    "url": "https://highape.com/bangalore/events/kasol-rave-new-year-celebration-5kywagv77e",
+    "url": "https://highape.com/delhi-ncr/events/kasol-rave-new-year-celebration-5kywagv77e",
     "description": "HighlightsCelebrate New Year 2027 in the scenic mountains of Kasol.Experience an electrifying psytrance and underground rave party.Featuring an exciting lineup ",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/12/db188e4f3978061e42c8d44eabcbb89f.jpg"
@@ -5966,18 +5953,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/kasol-rave-new-year-celebration-5kywagv77e",
+      "url": "https://highape.com/delhi-ncr/events/kasol-rave-new-year-celebration-5kywagv77e",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -6304,6 +6292,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/ladies-night-bollywood-dj-party-ft-dj-dhruv-qfan4akt8m",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -6557,6 +6546,54 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Leave Your Boyfriend Home",
+    "url": "https://highape.com/bangalore/events/leave-your-boyfriend-home-yxcyjvumwe",
+    "description": "HighlightsDJ NightLadies NightFree Drinks For LadiesBollywood NightGreat AmbeinceDance FloorLet's have some fun, a little wine, and a lot of dancing. The next b",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/6d5b410b1b968723ddfc050c876a3eeb.png"
+    ],
+    "startDate": "2026-12-17T21:00:00+05:30",
+    "endDate": "2026-12-18T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bombay Adda",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Z1 CONSTRUCTION BUILDING 5TH FLOOR,NEXT TO SAPNA BOOK HOUSE, 6, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560085, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.936208,
+        "longitude": 77.616121
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bombay Adda Bengaluru",
+      "url": "https://highape.com/bangalore/organisers/bombay-adda-bengaluru-1c67df9e0a"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/leave-your-boyfriend-home-yxcyjvumwe",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Kaleem",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/57022560/hvbhg5dwwugginfocfqq.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-kaleem"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Let's Getaway – 2027 NYE Party Whitefield",
     "url": "https://highape.com/bangalore/events/let-s-getaway-2027-nye-party-dr63c35dxp",
     "description": "HighlightsCelebrate New Year's Eve with an exciting party experience.Choose between a dedicated Dining Area or DJ Section.Enjoy Bollywood DJ music and a midnigh",
@@ -6781,6 +6818,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/los-angeles-a-night-beyond-excellence-nye-2027-orqnrkzo10",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -6962,6 +7000,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/malluminati-christmas-edition-the-south-soul-qqxsbsyfvy",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -7104,7 +7143,7 @@
     "url": "https://highape.com/bangalore/events/miami-2027-electronic-city-s-biggest-nye-party-q4nummxlqa",
     "description": "HighlightsElectronic City's biggest New Year's Eve celebrationHosted at The Godown – Bar, Sports &amp; CocktailsCelebrity DJs and electrifying musicHuge dance f",
     "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/08/caad065f3dcad12148e042ec68aef271.jpg"
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/bb32ab08dfd971f5588daf28635c2981.jpg"
     ],
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T00:30:00+05:30",
@@ -7133,6 +7172,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/miami-2027-electronic-city-s-biggest-nye-party-q4nummxlqa",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -7179,6 +7219,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/midi-drummer-live-music-band-at-don-t-tell-mama-rooftop-lounge-club-xz6s922yim",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -7386,6 +7427,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/midnight-werewolf-game-night-y8xgnvbuv5",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -8142,6 +8184,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/new-year-bash-g9titdkh6f",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -8768,6 +8811,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/new-year-party-3quft41e7r",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -8867,6 +8911,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/new-year-party-in-indore-first-morning-at-mahakal-new-year-2027-yl2a8ex9jy",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -9197,6 +9242,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/new-years-eve-gulp-1t73j7k6be",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -9390,6 +9436,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/novaland-2027-web-of-wonder-bangalore-s-biggest-new-year-2j45t3glcq",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -9679,6 +9726,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/nye-dark-knight-theme-2027-new-year-bash-j9s5fuz5pu",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -9692,56 +9740,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Garten Gala 2027 – Church Street NYE Celebration",
-    "url": "https://highape.com/bangalore/events/nye-garten-gala-2027-at-church-street-q205lxvp21",
-    "description": "HighlightsCelebrate New Year's Eve at Highgarten Pub, Church Street.Enjoy an electrifying DJ performance and festive music.Explore a specially curated food and ",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/16/6b2f0fde8de354c809be716d305f4654.jpg"
-    ],
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2027-01-01T00:45:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Highgarten Pub",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "3rd floor, 53, Church St, above Starbucks, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.974516,
-        "longitude": 77.607422
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "VNH Events",
-      "url": "https://highape.com/bangalore/organisers/vnh"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/nye-garten-gala-2027-at-church-street-q205lxvp21",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ Allen",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-allen-lavwqgkolg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Off The Grid Kasol – Katagla Carnival 3.0",
-    "url": "https://highape.com/bangalore/events/off-the-grid-kasol-katagla-carnival-3-0-txyy4cku4u",
+    "url": "https://highape.com/delhi-ncr/events/off-the-grid-kasol-katagla-carnival-3-0-txyy4cku4u",
     "description": "HighlightsExperience Off The Grid Kasol, a unique mountain gathering at Katagla Carnival 3.0.Celebrate amidst breathtaking Himalayan peaks and towering pine for",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/f8c14e3d88697d1bfc76e457e67e96eb.png"
@@ -9768,18 +9768,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/off-the-grid-kasol-katagla-carnival-3-0-txyy4cku4u",
+      "url": "https://highape.com/delhi-ncr/events/off-the-grid-kasol-katagla-carnival-3-0-txyy4cku4u",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -9913,6 +9914,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/opa-2027-nye-at-mykos-7c8se5zoah",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10102,6 +10104,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/papi-sassy-saturday-ft-arvind-singh-369zbh3oxc",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10214,7 +10217,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Parvati Shangri-La Festival Kasol",
-    "url": "https://highape.com/bangalore/events/parvati-shangri-la-festival-kasol-d4vgdzf5rk",
+    "url": "https://highape.com/delhi-ncr/events/parvati-shangri-la-festival-kasol-d4vgdzf5rk",
     "description": "Highlights11th Edition New Year Psytrance FestivalTwo-day psychedelic music celebrationFeaturing international and underground electronic music artistsPsytrance",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/12/30f7a0e637780b2a00057881a08155aa.jpg"
@@ -10241,11 +10244,12 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/parvati-shangri-la-festival-kasol-d4vgdzf5rk",
+      "url": "https://highape.com/delhi-ncr/events/parvati-shangri-la-festival-kasol-d4vgdzf5rk",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10253,7 +10257,7 @@
         "@type": "Person",
         "name": "Stan Kolev",
         "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/stan-kolev"
+        "url": "https://highape.com/delhi-ncr/artists/stan-kolev"
       }
     ]
   },
@@ -10585,6 +10589,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/quiz-night-at-sly-swalpa-quiz-maadi-e23hz5zzl9",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10739,6 +10744,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/rio-carnival-nye-2027-at-blah-blah-x-mall-of-asia-k57867wdjl",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10785,6 +10791,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/rio-carnival-season-12-the-grand-new-year-s-eve-celebratio-rhmoqotam3",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10878,6 +10885,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/rise-of-rism-2027-fk0esrc2mn",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -10925,6 +10933,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/roaring-27-new-year-s-eve-at-don-t-tell-mama-rooftop-club-and-lounge-hsr-layout-driaeeut2g",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -11034,6 +11043,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/sakkath-hot-fridays-ladies-night-ft44l3wfow",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -11097,7 +11107,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Santa Frequency Kasol – Christmas Music Experience 2026",
-    "url": "https://highape.com/bangalore/events/santa-frequency-kasol-christmas-music-experience-2026-blpbd1uih7",
+    "url": "https://highape.com/delhi-ncr/events/santa-frequency-kasol-christmas-music-experience-2026-blpbd1uih7",
     "description": "HighlightsCelebrate Christmas at Santa Frequency Kasol on 25th December 2026.Experience an electrifying Christmas music celebration in the Himalayas.Enjoy pulsa",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/b8ee9f3621049fb2482075ac48f1ef16.png"
@@ -11124,18 +11134,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "Travelling Bee",
-      "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+      "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/santa-frequency-kasol-christmas-music-experience-2026-blpbd1uih7",
+      "url": "https://highape.com/delhi-ncr/events/santa-frequency-kasol-christmas-music-experience-2026-blpbd1uih7",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "Travelling Bee",
-        "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
+        "url": "https://highape.com/delhi-ncr/organisers/akshat-c82a7178ec"
       }
     ]
   },
@@ -11288,6 +11299,60 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Saunyk Circus",
+    "url": "https://highape.com/bangalore/events/saunyk-circus-kgyurkjpwv",
+    "description": "HighlightsDJ NightLadies NightFree Drinks For LadiesBollywood NightGreat AmbeinceDance FloorLet's have some fun, a little wine, and a lot of dancing. The next b",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/125b4375ec1e73446a7fab220844b323.webp"
+    ],
+    "startDate": "2026-12-19T21:00:00+05:30",
+    "endDate": "2026-12-20T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bombay Adda",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Z1 CONSTRUCTION BUILDING 5TH FLOOR,NEXT TO SAPNA BOOK HOUSE, 6, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560085, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.936208,
+        "longitude": 77.616121
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bombay Adda Bengaluru",
+      "url": "https://highape.com/bangalore/organisers/bombay-adda-bengaluru-1c67df9e0a"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/saunyk-circus-kgyurkjpwv",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Saunyk",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-saunyk"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Lucky",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-lucky"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Scary Story Night",
     "url": "https://highape.com/bangalore/events/scary-story-night-lerbljxtt0",
     "description": "HighlightsAn intimate evening of paranormal stories and urban legendsShare personal unexplained encounters and creepy experiencesExchange theories and listen to",
@@ -11321,6 +11386,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/scary-story-night-lerbljxtt0",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -11376,6 +11442,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/sensation-2027-new-year-s-eve-l766iip8lq",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -11691,6 +11758,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/shubhumm-liv-bollywood-sufi-night-v5qahhrxnk",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -11833,6 +11901,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/skyland-2027-bengaluru-s-biggest-open-air-rooftop-new-year-4s8w3lrz4l",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -11988,60 +12057,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Spill The Tea | DJ Melvin and DJ Zia at HOD CLUB",
-    "url": "https://highape.com/bangalore/events/spill-the-tea-dj-melvin-and-dj-zia-at-hod-club-zrh99aq101",
-    "description": "HighlightsDJ Melvin and DJ Zia live at HOD ClubA lively Tuesday night filled with vibrant beatsHigh-energy music and an engaging dance floorA mid-week nightlife",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/02/011eb310f9250bcdddf07ec7c54b5bd5.jpg"
-    ],
-    "startDate": "2026-12-15T20:00:00+05:30",
-    "endDate": "2026-12-16T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "HOD - House Of Dopamine Brewery LLP",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "36, 4th B Cross, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.933648,
-        "longitude": 77.614883
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "HOD - House Of Dopamine",
-      "url": "https://highape.com/bangalore/organisers/khushi-s-g-6b5ce5a5aa"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/spill-the-tea-dj-melvin-and-dj-zia-at-hod-club-zrh99aq101",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Dj melvin",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-melvin-lavwqgkolg"
-      },
-      {
-        "@type": "Person",
-        "name": "Dj zia",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-zia-lavwqgkolg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Sufi Night Ft Polyphonic Souls Band",
     "url": "https://highape.com/bangalore/events/sufi-night-ft-polyphonic-souls-band-zqqqv1rkm4",
     "description": "HighlightsLive Sufi music performance by Polyphonic Souls BandFeaturing Rakesh and VishalSoulful vocals and captivating live instrumentationExperience an evenin",
@@ -12123,6 +12138,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/sufi-night-with-cubbon-jam-live-at-boho-0apmjs0bad",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -12169,6 +12185,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/sufi-night-with-cubbon-jam-live-at-boho-gun7do78gp",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -12263,6 +12280,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/suvi-retreat-new-year-eve-celebration-2027-nuwty8dfqw",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -12309,6 +12327,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/swagath-sunday-c8dwutwo3t",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -12327,7 +12346,6 @@
     "url": "https://highape.com/bangalore/events/taj-odyssey-2027-bangalore-s-biggest-new-year-celebration-rwk6h2s1ru",
     "description": "⭐️&nbsp; HANDPICKED &amp; RECOMMENDED BY HIGHAPEQuick HighFactors: The Most Luxurious Taj in Bangalore - Ultra-Premium New Year 2027 Celebration&nbsp;&nbsp; Unl",
     "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/04/61d19e2e920fb4c849dc3d4a4cb82733.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/wedxqkfhljzjugbcpsib.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/sfycpnkanjh0ixj0r6f4.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/bv29yommmdjjavepkuzn.jpg",
@@ -12339,7 +12357,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/xgybcbxsgks6budjfwok.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/fda3jzxayitl8svv4y8v.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/szejfiffux6gph6pm4nf.jpg",
-      "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/hrjxa7d5stl2akcl0xit.jpg"
+      "https://highape.blr1.cdn.digitaloceanspaces.com/events/f82b4a3b/hrjxa7d5stl2akcl0xit.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/15/e0a49ffae23f08ff020072486f38a61f.jpg"
     ],
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T00:30:00+05:30",
@@ -12368,6 +12387,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/taj-odyssey-2027-bangalore-s-biggest-new-year-celebration-rwk6h2s1ru",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -12900,6 +12920,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/the-final-countdown-the-fixx-g3rxrjl1qu",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -13196,6 +13217,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/the-sphere-wellness-carnival-i95qbst87v",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -13300,53 +13322,6 @@
         "@type": "Organization",
         "name": "POPVERSE PRODUCTION",
         "url": "https://highape.com/bangalore/organisers/popverse-production-owu0s"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Thumka Theory ft Soni-C | Cubora Koramangala ",
-    "url": "https://highape.com/bangalore/events/thumka-theory-ft-soni-c-cubora-koramangala-15-dec-ukx6vg3txm",
-    "description": "HighlightsSoni-C (Beats &amp; Beyond) live at CuboraBollywood thumkas and commercial dance-floor hitsBucket night + food offerFree entry for couples and girlsVa",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/81c29594caf3466b9cc95c149d3ea27c.jpg"
-    ],
-    "startDate": "2026-12-15T20:00:00+05:30",
-    "endDate": "2026-12-16T01:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Cubora - A luxury nightclub experience",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground & 1st floor, Kartan fabrics No.44, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.934042,
-        "longitude": 77.615635
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Cubora - A Luxury Nightclub Experience",
-      "url": "https://highape.com/bangalore/organisers/cubora-blr-7p9s4"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/thumka-theory-ft-soni-c-cubora-koramangala-15-dec-ukx6vg3txm",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Organization",
-        "name": "Cubora - A Luxury Nightclub Experience",
-        "url": "https://highape.com/bangalore/organisers/cubora-blr-7p9s4"
       }
     ]
   },
@@ -13678,6 +13653,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/tomatina-festival-bengaluru-2026-ipckgfue5m",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -13785,54 +13761,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Tuesday Twist",
-    "url": "https://highape.com/bangalore/events/tuesday-twist-bollywood-commercial-dj-night-ft-dj-firex-l88g4qmajr",
-    "description": "HighlightsTuesday midweek party vibesDJ Firex live on decksBollywood, commercial and club anthemsNeon-lit high-energy atmosphereFree drinks for ladiesBreak the ",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/10/3111575fbefefbdd390476d978dfa52c.jpg"
-    ],
-    "startDate": "2026-12-15T19:30:00+05:30",
-    "endDate": "2026-12-16T00:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Toca Koramangala",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "122/A, 105, 1st A Cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.934957,
-        "longitude": 77.61598
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Toca",
-      "url": "https://highape.com/bangalore/organisers/toca"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/tuesday-twist-bollywood-commercial-dj-night-ft-dj-firex-l88g4qmajr",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ Firex",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-firex-lavwqgkolg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Unmask The Night New Year 2027 Fairfield By Marriott",
     "url": "https://highape.com/bangalore/events/unmask-the-night-new-year-2027-fairfield-by-marriott-d3byivyj3b",
     "description": "HighlightsCelebrate New Year’s Eve 2027 at the fifth edition of Unmask The Night.Experience a glamorous masquerade-themed celebration.Enjoy high-energy DJ perfo",
@@ -13913,6 +13841,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/unplugged-saturday-ft-adarsh-0uyxt4shil",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -14007,6 +13936,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/unwind-into-2027-nye-at-kay-koy-dgeqw6gqhu",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -14227,6 +14157,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/vlr-network-national-conclave-expo-2027-lnis6z6gtu",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -14288,7 +14219,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Winter Glow Project 2027 – 90-Day Group Health & Fitness ",
-    "url": "https://highape.com/bangalore/events/winter-glow-project-2027-90-day-group-health-fitness-tra-3w7kk2srtg",
+    "url": "https://highape.com/mumbai/events/winter-glow-project-2027-90-day-group-health-fitness-tra-3w7kk2srtg",
     "description": "Highlights90-day group health and fitness transformation programmeOpen to all age groups900 structured health tasks with 10 daily activitiesFocus on exercise, n",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/e3a13cb4330998e8e227c6c09e92e0c3.png"
@@ -14315,18 +14246,19 @@
     "organizer": {
       "@type": "Organization",
       "name": "HITOHEALTH&U",
-      "url": "https://highape.com/bangalore/organisers/hi-2h-9xrpa"
+      "url": "https://highape.com/mumbai/organisers/hi-2h-9xrpa"
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/winter-glow-project-2027-90-day-group-health-fitness-tra-3w7kk2srtg",
+      "url": "https://highape.com/mumbai/events/winter-glow-project-2027-90-day-group-health-fitness-tra-3w7kk2srtg",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
       {
         "@type": "Organization",
         "name": "HITOHEALTH&U",
-        "url": "https://highape.com/bangalore/organisers/hi-2h-9xrpa"
+        "url": "https://highape.com/mumbai/organisers/hi-2h-9xrpa"
       }
     ]
   },
@@ -14508,6 +14440,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/xmas-unwrapped-christmas-bash-ipl76u4h9b",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
@@ -14555,6 +14488,7 @@
     "offers": {
       "@type": "Offer",
       "url": "https://highape.com/bangalore/events/zero-hour-nye-season-2-5mop7yqwny",
+      "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
     },
     "performer": [
