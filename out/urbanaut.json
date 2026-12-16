@@ -3909,59 +3909,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Chef's table by Michelin-trained chef",
-    "description": "A few weeks ago, a guest walked in feeling a little homesick. By dessert, he wasn’t. Another said it felt like walking into her cousin’s house for a family dinner.That’s exactly what we’re going for. Not Just Dinner is run by two best friends who’ve known each other for over a decade. We built it to feel like a home away from home, except the food is anything but ordinary.This October, we’re bringing you Menu 3.0 a brand-new, fully vegetarian 6 course menu with dishes you’ve genuinely never had before. Our kitchen is led by a Le Cordon Bleu Paris alumna and Michelin-trained chef, with every course designed to surprise you.📅 Saturdays, 5th Dec | 7:30 PM📍 Koramangala — address shared after booking🎟️ Only 8 seats per eveningAllergies? Don’t worry, we’ll check in with you personally.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/349FAA16857D41FAB844C807BBD8092C_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/DE0E9557DF86433FB1E1111642CDB692_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7F2F05F08FE943578FEBFC1BDAD7E579_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D523934D3B684C76AF969B7ADE48CD18_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/444F6C9FFAB74D038F61CB125BCBAB72_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/932F43E843A8494F99B86F45D4B0AAD0_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CD38419510644DC3A4C62947F960F47C_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D9C2E18753444646A1F0CE94ACAB6E82_converted_webp.webp"
-    ],
-    "startDate": "2026-12-19T19:30:00+05:30",
-    "endDate": "2026-12-19T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Koramangala, Bengaluru, Karnataka, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9352403,
-        "longitude": 77.624532
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 6,
-    "remainingAttendeeCapacity": 6,
-    "typicalAgeRange": "21+",
-    "offers": {
-      "@type": "Offer",
-      "price": 3200.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "NOT JUST DINNER",
-      "description": null,
-      "url": "https://urbanaut.app/partner/not-just-dinner",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/22ED04A61DCE41149D4601D729C4498C_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/5thdec",
-    "keywords": [
-      "Leisure",
-      "Premium",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "The Art of Rebellion | Painting Experience by SAR",
     "description": "Break The Rules. Create Your Own.Not everything needs to be perfect. Sometimes, the best things happen when you let go of the rules. Step into an afternoon of colours, creativity, coffee and conversations with SAR. Pick up a paintbrush, experiment with colours, explore your artistic side and create something that is unapologetically yours.Whether you're an experienced artist or someone who hasn't painted since school, this is your space to unwind, express and have fun. And because creativity deserves good coffee, there's more!What's Waiting For You?A guided, hands-on painting experience.All painting materials provided.A relaxed, creative atmosphere. Your very own artwork to take home.An opportunity to meet fellow creative minds.No rules. No pressure. Just art, coffee and a little rebellion.Presented by SAR | Style. Art. Rebel.",
@@ -6350,6 +6297,51 @@
     "keywords": [
       "Leisure",
       "Pop-up Event",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "End of Year Bash!",
+    "description": "Equal Play Collective has always been about bringing people together through sport. But we are also a community that moves together.The EPC End of Year Bash is our annual gala to celebrate the community, the people and everything that makes EPC what it is!This year, we have a Pub Quiz hosted by the sports content creator - Yaman Rekhi, followed by celebrating the incredible women of Athena FC and leaving the floor open to the people.We can't wait for the community to come together and end the year on a high!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/6825F5D2F3AB43AB8871FF4D2CB8294A_converted_webp.webp"
+    ],
+    "startDate": "2026-12-27T16:30:00+05:30",
+    "endDate": "2026-12-27T19:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Plot 118, Seventh Block, 80 Feet Rd, above Bodyworks Spa, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9355632,
+        "longitude": 77.614179
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 100,
+    "remainingAttendeeCapacity": 100,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 413.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Equal Play Collective",
+      "description": "Equal Play Collective (EPC) is a community driven sports initiative, built on the belief that everyone - regardless of age, gender, or skill level - deserves a place on the field.",
+      "url": "https://urbanaut.app/partner/equal-play-collective",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/4602F5255D87428E9D38406F4C28209A_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/epc-end-of-year-bash",
+    "keywords": [
+      "Leisure",
       "Food & drink",
       "URBANAUT"
     ]
