@@ -9,7 +9,8 @@ from ..common.session import get_cached_session
 from ..common.tz import IST
 
 BASE = "https://fillum.in/"
-HOSTS = ["https://fillum.in/user/52"]
+# Bangalore Film Forum, Cinemaghar Bangalore, and the all-city list for new hosts
+HOSTS = ["https://fillum.in/user/52", "https://fillum.in/user/8889", "https://fillum.in/screenings"]
 
 
 def fetch(session, url):
@@ -38,10 +39,12 @@ def offer(session, url):
 
 def screening(session, url, sid):
     page = fetch(session, url)
-    title = page.find(id="filmtitlebox")
-    movie = {"@type": "Movie", "name": text(title.find(id="filmtitletext"))}
-    if director := title.find("i"):
-        movie["director"] = {"@type": "Person", "name": text(director)}
+    # Multi-film event pages (/event/<id>) have no film title box
+    movie, title = None, page.find(id="filmtitlebox")
+    if title:
+        movie = {"@type": "Movie", "name": text(title.find(id="filmtitletext"))}
+        if director := title.find("i"):
+            movie["director"] = {"@type": "Person", "name": text(director)}
     synopsis = page.find(id="filmheadersynopsis")
     # The page repeats this card's id in its other-screenings list, so take the first
     ticket = page.find(id=f"screeningbox{sid}").select_one("a.ticketbtn")
@@ -79,8 +82,9 @@ def card_event(session, card):
             "address": f"{venue}, {text(card.select_one('.sccity'))}",
         },
         "organizer": {"@type": "Organization", "name": text(host), "url": urljoin(BASE, host["href"])},
-        "workPresented": movie,
     }
+    if movie:
+        event["workPresented"] = movie
     if tickets:
         event["offers"] = tickets
     return event
@@ -95,4 +99,5 @@ def host_events(session, url):
 
 def events():
     session = get_cached_session()
-    return [e for url in HOSTS for e in host_events(session, url)]
+    found = {e["url"]: e for url in HOSTS for e in host_events(session, url)}
+    return list(found.values())

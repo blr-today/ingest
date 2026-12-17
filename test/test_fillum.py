@@ -65,6 +65,7 @@ def serve(monkeypatch, *edits, now=(2026, 1, 1)):
 
     monkeypatch.setattr(fillum, "datetime", SimpleNamespace(datetime=Fixed))
     monkeypatch.setattr(fillum, "get_cached_session", lambda: SimpleNamespace(get=get))
+    monkeypatch.setattr(fillum, "HOSTS", [HOST])
     return fetched
 
 
@@ -114,3 +115,15 @@ def test_decimal_price_is_kept(monkeypatch):
     serve(monkeypatch, (TICKET, 'name="productprice" value="200"', 'name="productprice" value="199.50"'))
     [event] = fillum.events()
     assert event["offers"]["price"] == 199.5
+
+
+def test_screening_listed_twice_is_kept_once(monkeypatch):
+    serve(monkeypatch)
+    monkeypatch.setattr(fillum, "HOSTS", [HOST, HOST])
+    assert fillum.events() == [EVENT]
+
+
+def test_event_page_without_film_box_has_no_work(monkeypatch):
+    serve(monkeypatch, (SCREENING, 'id="filmtitlebox"', 'id="eventbox"'))
+    [event] = fillum.events()
+    assert "workPresented" not in event
