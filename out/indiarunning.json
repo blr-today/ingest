@@ -323,6 +323,42 @@
   },
   {
     "@type": "SportsEvent",
+    "name": "5 K 'Run for a Cause' R Day Edition 2027",
+    "url": "https://indiarunning.com/events/5_k_run_for_a_cause_r_day_edition_2027_34477",
+    "startDate": "2027-01-26T05:30:00+05:30",
+    "endDate": "2027-01-26T09:00:00+05:30",
+    "description": "",
+    "image": "https://race-registration-cdn.indiarunning.com/events/2027/01/26/10846/banner1797500285156",
+    "location": {
+      "@type": "Place",
+      "name": "Banjara Residency",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Banjara Residency, Hennur Gardens, Bengaluru, Karnataka 560077, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560077",
+        "addressCountry": "India"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.0454706,
+        "longitude": 77.64506229999999
+      }
+    },
+    "sport": "Running",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "5k",
+        "price": "500",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      }
+    ]
+  },
+  {
+    "@type": "SportsEvent",
     "name": "REVOLUTION RUN 2027",
     "url": "https://indiarunning.com/events/revolution_run_2027_41108",
     "startDate": "2027-01-31T05:00:00+05:30",
@@ -432,7 +468,7 @@
     "@type": "SportsEvent",
     "name": "Bagmane Run 2.0",
     "url": "https://indiarunning.com/events/bagmane_run_20_22923",
-    "startDate": "2027-02-14T06:30:00+05:30",
+    "startDate": "2027-02-14T05:30:00+05:30",
     "endDate": "2027-02-14T05:30:00+05:30",
     "description": "Bagmane Run 2.0 – Move for Wellness, Unity & Impact!\nPresented by Manipal Hospitals | Powered by Trana Sports & Fitness\nA morning run for Bengaluru's running enthusiasts, working professionals and fitness communities, right inside Bagmane Tech Park.\nDate: Sunday, 14 February 2027\nRace start: 6:30 AM onwards\nVenue: WTC, Bagmane Tech Park, Bengaluru\nCategories & entry fee (excl. GST) – Early Bird price (20% off) / Regular price:\n10K Run – Rs 1,119.20 (regular Rs 1,399) | Age 12 to 70\n5K Run – Rs 879.20 (regular Rs 1,099) | Age 12 to 70\n3K Run – Rs 719.20 (regular Rs 899) | Age 5 to 60\nEarly Bird Offer: 20% off on registration, valid till 31 December 2026. Regular prices apply from 1 January 2027.\nRace-day inclusions: Official event jersey, Participant BIB, Finisher medal, Breakfast.\nFor queries: events@trana.co.in | 8217345157",
     "image": "https://race-registration-cdn.indiarunning.com/events/2027/02/14/10648/banner1794896602711",
@@ -457,22 +493,29 @@
     "offers": [
       {
         "@type": "Offer",
+        "name": "Custom",
+        "price": "809",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
         "name": "3K",
-        "price": "719.20",
+        "price": "809",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       },
       {
         "@type": "Offer",
         "name": "5k",
-        "price": "719.20",
+        "price": "809",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       },
       {
         "@type": "Offer",
         "name": "10k",
-        "price": "719.20",
+        "price": "809",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       }
@@ -523,42 +566,6 @@
         "@type": "Offer",
         "name": "10k",
         "price": "999",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      }
-    ]
-  },
-  {
-    "@type": "SportsEvent",
-    "name": "Women's Day Run",
-    "url": "https://indiarunning.com/events/womens_day_run_57318",
-    "startDate": "2027-03-07T06:00:00+05:30",
-    "endDate": "2027-03-07T05:00:00+05:30",
-    "description": "WOMEN'S DAY RUN 2027\nRun • Empower • Inspire\n7th March 2027 | Bengaluru\nMore Than a Run. A Movement with a Purpose.\nThis Women's Day, let's celebrate the strength, courage, determination and achievements of women through the power of running!\nKarunavayu Foundation, in association with the fitness community, is organising the \nWomen's Day Run 2027\n on 7th March 2027 in Bengaluru, bringing together women, men, families, fitness enthusiasts and people from all walks of life for a meaningful cause.\nBut this initiative is about much more than crossing a finish line.\nIt is about encouraging women to prioritise their health, embrace fitness, build confidence and recognise the importance of physical and mental well-being. It is about creating awareness that taking care of oneself is not a luxury but a necessity.",
-    "image": "https://race-registration-cdn.indiarunning.com/events/2027/03/07/10782/banner1796659080311",
-    "location": {
-      "@type": "Place",
-      "name": "Sarjapura",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Sarjapura, Bengaluru, Karnataka 562125, India",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "562125",
-        "addressCountry": "India"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.8575579,
-        "longitude": 77.7864057
-      }
-    },
-    "sport": "Running",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Running",
-        "price": "650",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       }

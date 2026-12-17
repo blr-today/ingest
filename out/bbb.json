@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "LiteraryEvent",
+    "name": "Broke Bibliophiles Bangalore: Re:BBB Meetup #102!",
+    "url": "https://brokebibliophilesbangalore.substack.com/p/rebbb-meetup-102",
+    "description": "Apologies for the typo error in the previous post -\n\nThe date was right, but the day was mentioned erroneously in your mail. I’ve since corrected it in the post . Here’s a repeat of the correct details to set the record straight -\n\n📅 When? Saturday, 19th Dec 2026 | 3 PM – 6 PM\n\n📍 Where? The Bookworm, Church Street\n\nPlease RSVP if you haven’t already ! https://forms.gle/c9wxra5LPW2JgSdW6\n\nOnce you RSVP, please send INR 120 to abhiram.ramesh@icici and mail us with your confirmation at brokebibliophilesbangalore@gmail.com .\n\nIf you fail to confirm your reservation by way of payment (and preferably the mail as well!) within 24 hours of RSVP-ing, your seat will be freed up to accommodate someone else who might want to register. This measure is to avoid last-minute cancellations which makes it difficult to re-fill those slots with people who might have wanted to attend.\n\nOriginal post -",
+    "startDate": "2026-12-19T15:00:00+05:30",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Broke Bibliophiles Bangalore",
+      "url": "https://brokebibliophilesbangalore.substack.com"
+    },
+    "endDate": "2026-12-19T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "The Bookworm, Church Street",
+      "address": "Before, The Bookworm, Brigade Gardens, 62, Church Street, BPL building, Bengaluru, Karnataka 560001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9745339,
+        "longitude": 77.6057811
+      },
+      "hasMap": "https://www.google.com/maps/place/The+Bookworm/@12.9744353,77.6030844,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae167e33dbad29:0xac79800147d9c823!8m2!3d12.9744301!4d77.6056593!16s%2Fg%2F1tczhxz0?entry=tts&shorturl=1"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "120",
+      "priceCurrency": "INR",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdS33XLEZF_PjknOLwCQiKjgVkzMqcHQsV220qQs9AblMpsVA/viewform?usp=send_form"
+    }
+  }
+]

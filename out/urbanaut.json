@@ -70,7 +70,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -252,7 +252,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 45,
-    "remainingAttendeeCapacity": 41,
+    "remainingAttendeeCapacity": 39,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -301,7 +301,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 53,
+    "remainingAttendeeCapacity": 51,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -319,56 +319,6 @@
     "url": "https://urbanaut.app/spot/movie-conversation-coffee",
     "keywords": [
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "KR Market Heritage Trail",
-    "description": "The KR Market Heritage Walk is about exploring one of Bangalore’s oldest and most active neighbourhoods through a guided, story-led experience.The walk takes participants through the flower and trade markets, historic streets, and key landmarks such as Tipu Sultan’s Summer Palace. It focuses on how trade, faith, and power shaped old Bangalore and how these spaces continue to function today.This is not just a sightseeing walk. It is a structured exploration of the city’s history, architecture, communities, and everyday life.- A guided walk through the KR Market and the surrounding historic lanes- Insights into old Bangalore’s trade networks and community life- A visit to Tipu Sultan’s Summer Palace- Stories that connect markets, temples, and political history- Easy-paced walking with regular stops for explanation- A small group setting for better interaction and questions- A deeper understanding of how old Bangalore still shapes the present city",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/FBC6BF1DB8E44ACA92C42E20DB47A2E6_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5DBBC218859A472696A3DD1319A47270_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4B90A9516E464A4989A9B446E9135B7F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0A27B202725B45D185C042BBD9975D28_converted_webp.webp"
-    ],
-    "startDate": "2026-12-20T08:30:00+05:30",
-    "endDate": "2026-12-20T11:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Chickpet Rd, KR Market, Mamulpet, Chickpet, Bengaluru, Karnataka 560002, India",
-      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJ_xC6VOEVrjsRy_ZNwGx87Ac",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9653799,
-        "longitude": 77.57608979999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 5,
-    "remainingAttendeeCapacity": 4,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 900.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bengaluru Prayana",
-      "description": "Bengaluru Prayana was created to position Bengaluru as a cultural and heritage destination. Our mission is to highlight the city’s rich history, layered identity, and everyday diversity beyond its modern image.",
-      "url": "https://urbanaut.app/partner/bengaluru-prayana",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/37AE79BCF8024FBC96A8B8C985D59420_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/kr-market-heritage-trail",
-    "keywords": [
-      "Local",
-      "Walking Tour",
-      "Guided tour",
       "URBANAUT"
     ]
   },
@@ -922,7 +872,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 40,
+    "remainingAttendeeCapacity": 38,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -1265,7 +1215,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 30,
-    "remainingAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 28,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -1599,50 +1549,6 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/CD3549A11060496DB7A22BBB6EF45271_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/D248E9D44AE04509A56F601E82D4908B_converted_webp.webp"
     ],
-    "startDate": "2026-12-17T16:30:00+05:30",
-    "endDate": "2026-12-17T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Coro",
-      "address": "XJ6P+7VC, Kempegowda Service Rd, near Paramahansa Yogananda Road, Domlur I Stage, 1st Stage, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9607824,
-        "longitude": 77.6372145
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 8,
-    "remainingAttendeeCapacity": 8,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 3209.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Coro",
-      "description": null,
-      "url": "https://urbanaut.app/partner/corospace",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0F2E55DAAA19467D96CA7AFC8F33B7A0_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/christmas-special-drama-lab-with-soooo-dramatic#2026-12-17T1630",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Christmas Special Drama Lab with Soooo Dramatic!",
-    "description": "This winter, join Soooo Dramatic for an exclusive, Christmas-special Drama Lab! 🎄Inspired by the Dr. Seuss classic, “How the Grinch Stole Christmas!” we’re taking your kids on a 4-week journey into Whoville, packed with storytelling, prop-making art, a Grinch STEM challenge, and LOTS of drama.Best part? You’re invited to see it all come together at their final showcase performance! ✨When: 3rd to 23rd of December🚨 ONLY 8 SLOTS AVAILABLE.IMPORTANT: When choosing the dates, choose the accurate start date for the programme. For example, if you'd like to attend from the 10th of Dec onward, choose the date 10th of Dec, and the ticket price will automatically calculate the costing for the classes from the 10th till the 23rd of Dec. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CD3549A11060496DB7A22BBB6EF45271_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D248E9D44AE04509A56F601E82D4908B_converted_webp.webp"
-    ],
     "startDate": "2026-12-22T16:30:00+05:30",
     "endDate": "2026-12-22T18:00:00+05:30",
     "location": {
@@ -1854,7 +1760,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 250,
-    "remainingAttendeeCapacity": 226,
+    "remainingAttendeeCapacity": 225,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2583,7 +2489,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 45,
-    "remainingAttendeeCapacity": 43,
+    "remainingAttendeeCapacity": 42,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -3144,50 +3050,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/958DECFB2F5D48EEA9872A436B522C20_converted_webp.webp"
     ],
-    "startDate": "2026-12-25T07:15:00+05:30",
-    "endDate": "2026-12-25T08:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9967759,
-        "longitude": 77.6198683
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 600.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Angala",
-      "description": "Angala, a community third space are the heart centres of human culture. We dreamt of a venue to bridge the gap between homes and workplaces to create Angala - where we engage in discourse, challenge and nourish our bodies, minds and souls.",
-      "url": "https://urbanaut.app/partner/angala",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/gentle-yoga#2026-12-25T0715",
-    "keywords": [
-      "Wellness",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "HATHA VINYASA YOGA",
-    "description": "Gentle Yoga – Breathe, Move & ReconnectLooking for a little time to slow down and reconnect with yourself?Join us for Gentle Yoga, a shared practice rooted in breath, presence and mindful movement, guided by Shanta wellbeing practitioner Anishaa Tavag.It's an opportunity to step away from the everyday rush, make time for yourself and enjoy moving together in a welcoming space.Why join?Make time for mindful movement.Connect with your breath and body.Create a little space for yourself.Enjoy practising alongside a community.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/958DECFB2F5D48EEA9872A436B522C20_converted_webp.webp"
-    ],
     "startDate": "2026-12-29T07:15:00+05:30",
     "endDate": "2026-12-29T08:30:00+05:30",
     "location": {
@@ -3509,7 +3371,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 865,
+    "remainingAttendeeCapacity": 847,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3554,7 +3416,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 865,
+    "remainingAttendeeCapacity": 847,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3599,7 +3461,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 865,
+    "remainingAttendeeCapacity": 847,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4165,7 +4027,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 55,
-    "remainingAttendeeCapacity": 42,
+    "remainingAttendeeCapacity": 30,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4220,7 +4082,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1500,
-    "remainingAttendeeCapacity": 1445,
+    "remainingAttendeeCapacity": 1434,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -4461,7 +4323,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 44,
+    "remainingAttendeeCapacity": 40,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4602,7 +4464,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 47,
+    "remainingAttendeeCapacity": 46,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4920,7 +4782,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 12,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5160,7 +5022,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 8,
-    "remainingAttendeeCapacity": 6,
+    "remainingAttendeeCapacity": 5,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5204,7 +5066,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 12,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -5716,7 +5578,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 100,
+    "remainingAttendeeCapacity": 99,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -5903,7 +5765,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 7,
+    "remainingAttendeeCapacity": 3,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -6087,7 +5949,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 24,
-    "remainingAttendeeCapacity": 24,
+    "remainingAttendeeCapacity": 20,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -6133,7 +5995,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 24,
-    "remainingAttendeeCapacity": 24,
+    "remainingAttendeeCapacity": 16,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -6179,7 +6041,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 100,
+    "remainingAttendeeCapacity": 99,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -6642,7 +6504,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
