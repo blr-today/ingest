@@ -1,6 +1,7 @@
 import datetime
 import json
 import os
+import re
 import sys
 import tempfile
 import time
@@ -42,35 +43,28 @@ def describe(client, r):
     log(client, r.status_code, len(r.content), "bytes", headers)
 
 
-def post(session, body):
-    r = session.post(URL, headers=HEADERS, json=body, timeout=30)
-    describe("requests", r)
-    try:
-        data = r.json()
-        if "EDSResponse" in data:
-            return data
-        log("no EDSResponse:", r.text[:500])
-    except ValueError:
-        log("non-JSON body:", r.text[:500])
+# Akamai answers plain requests with 403, so only the impersonated client is used
+def post(body):
     r = curl_cffi.post(
         URL, headers=HEADERS, json=body, timeout=30, impersonate="chrome"
     )
-    describe("curl_cffi", r)
     try:
         data = r.json()
     except ValueError:
+        describe("curl_cffi", r)
         log("non-JSON body:", r.text[:500])
         raise
     if "EDSResponse" not in data:
+        describe("curl_cffi", r)
         log("no EDSResponse:", r.text[:500])
         raise RuntimeError(f"District returned {r.status_code} without EDSResponse")
     return data
 
 
-def retry(session, body, tries=3):
+def retry(body, tries=3):
     for attempt in range(1, tries + 1):
         try:
-            return post(session, body)
+            return post(body)
         except Exception as e:
             if attempt == tries:
                 raise
@@ -78,20 +72,25 @@ def retry(session, body, tries=3):
             time.sleep(10 * attempt)
 
 
-def pages(session, limit=300):
-    body = {"location": LOCATION, "layout_type": "events_home_v2"}
+def pages(layout="events_home_v2", limit=300):
+    body = {"location": LOCATION, "layout_type": layout}
     for page in range(limit):
-        response = retry(session, body)["EDSResponse"]
-        log("page", page, "has_more", response.get("has_more"))
+        response = retry(body)["EDSResponse"]
         yield response
         if not response.get("has_more"):
+            log(layout, page + 1, "pages")
             break
         body = {
             "location": LOCATION,
-            "layout_type": "events_home_v2",
+            "layout_type": layout,
             "request_type": "load_more",
             "postback_params": response["postback_params"],
         }
+
+
+# The home page stopped paging in Nov 2026, so walk the tag and day pages it links to
+def layouts(home):
+    return sorted(set(re.findall(r"edition://discovery\?layout_type=(\w+)", json.dumps(home))))
 
 
 def event_data(node):
@@ -160,7 +159,8 @@ def upcoming(event):
 
 def slugs():
     found = set()
-    for response in pages(requests.Session()):
+    home = list(pages())
+    for response in home + [r for layout in layouts(home) for r in pages(layout)]:
         for event in event_data(response.get("rails")):
             if event.get("city") in CITIES and event.get("event_slug"):
                 found.add(event["event_slug"])
@@ -183,6 +183,9 @@ def crawl():
     # A partial discovery should not replace a fuller copy
     if old and len(found) < len(old) / 2:
         log(f"Only {len(found)} pages, keeping saved copy with {len(old)} pages")
+        age = time.time() - float(load().get("listed", 0))
+        if age > STALE:
+            raise RuntimeError(f"District discovery has found too few pages for {age / 3600:.0f}h")
         return old
     save(found)
     return found

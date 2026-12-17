@@ -55,30 +55,37 @@ def test_event_data_walks_nested_rails():
     assert events[0]["city"] == "Bengaluru"
 
 
-def test_pages_load_more_until_done(capsys):
-    session = FakeSession([discovery(1), discovery(2)])
-    pages = list(district.pages(session))
+@pytest.fixture
+def api(monkeypatch):
+    session = FakeSession()
+    monkeypatch.setattr(district.curl_cffi, "post", lambda url, headers=None, json=None, **kw: session.post(url, json=json))
+    return session
+
+
+def test_pages_load_more_until_done(api, capsys):
+    api.responses = [discovery(1), discovery(2)]
+    pages = list(district.pages())
     assert len(pages) == 2
-    first, second = session.bodies
+    first, second = api.bodies
     assert first == {"location": district.LOCATION, "layout_type": "events_home_v2"}
     assert second["request_type"] == "load_more"
     assert second["postback_params"] == pages[0]["postback_params"]
-    assert "[DISTRICT] page 1 has_more False" in capsys.readouterr().err
+    assert "[DISTRICT] events_home_v2 2 pages" in capsys.readouterr().err
 
 
-def test_pages_retry_a_timed_out_page(monkeypatch, capsys):
-    session = FakeSession([discovery(1), discovery(2)])
+def test_pages_retry_a_timed_out_page(api, monkeypatch, capsys):
+    api.responses = [discovery(1), discovery(2)]
     replies = [ConnectionError("timeout"), None, None]
 
-    def flaky(session, body):
+    def flaky(body):
         reply = replies.pop(0)
         if reply:
             raise reply
-        return {"EDSResponse": session.post(None, json=body).json()["EDSResponse"]}
+        return {"EDSResponse": api.post(None, json=body).json()["EDSResponse"]}
 
     monkeypatch.setattr(district, "post", flaky)
     monkeypatch.setattr(district.time, "sleep", lambda s: None)
-    assert len(list(district.pages(session))) == 2
+    assert len(list(district.pages())) == 2
     assert "retrying after ConnectionError" in capsys.readouterr().err
 
 
@@ -86,37 +93,38 @@ def test_device_id_is_sent():
     assert len(district.HEADERS["x-device-id"]) == 36
 
 
-def test_pages_stop_at_limit():
-    session = FakeSession([discovery(1), discovery(1)])
-    assert len(list(district.pages(session, limit=2))) == 2
+def test_pages_stop_at_limit(api):
+    api.responses = [discovery(1), discovery(1)]
+    assert len(list(district.pages(limit=2))) == 2
 
 
-def test_post_falls_back_to_curl(monkeypatch, capsys):
-    blocked = FakeResponse("<html>Access Denied</html>", 403)
-    monkeypatch.setattr(district.curl_cffi, "post", lambda *a, **kw: discovery(2))
-    assert district.post(FakeSession([blocked]), {})["EDSResponse"]["has_more"] is False
+def test_layouts_come_from_home_deep_links():
+    home = [{"rails": [{"cta_meta": [{"deeplink": "edition://discovery?layout_type=tag_page_abc"}]},
+                       {"see_all_deep_link": "edition://discovery?layout_type=weekend_events"}]}]
+    assert district.layouts(home) == ["tag_page_abc", "weekend_events"]
+
+
+def test_slugs_walk_every_linked_layout(api, monkeypatch):
+    home = json.loads(discovery(2).text)
+    home["EDSResponse"]["rails"].append({"see_all_deep_link": "edition://discovery?layout_type=weekend_events"})
+    api.responses = [FakeResponse(json.dumps(home)), discovery(1), discovery(2)]
+    found = district.slugs()
+    assert [b["layout_type"] for b in api.bodies] == ["events_home_v2", "weekend_events", "weekend_events"]
+    assert "experience-dosa-and-chutney-making-sep7-2026" in found
+
+
+def test_post_raises_on_blocked_page(api, capsys):
+    api.responses = [FakeResponse("<html>Access Denied</html>", 403)]
+    with pytest.raises(ValueError):
+        district.post({})
     assert "non-JSON body: <html>Access Denied</html>" in capsys.readouterr().err
 
 
-def test_post_raises_when_both_clients_are_blocked(monkeypatch):
-    blocked = FakeResponse("<html>Access Denied</html>", 403)
-    monkeypatch.setattr(district.curl_cffi, "post", lambda *a, **kw: blocked)
-    with pytest.raises(ValueError):
-        district.post(FakeSession([blocked]), {})
-
-
-def test_post_falls_back_when_eds_response_missing(monkeypatch, capsys):
-    denied = FakeResponse('{"error": "unauthorized"}', 401)
-    monkeypatch.setattr(district.curl_cffi, "post", lambda *a, **kw: discovery(2))
-    assert district.post(FakeSession([denied]), {})["EDSResponse"]["has_more"] is False
-    assert "no EDSResponse:" in capsys.readouterr().err
-
-
-def test_post_raises_when_eds_response_missing(monkeypatch):
-    denied = FakeResponse('{"error": "unauthorized"}', 401)
-    monkeypatch.setattr(district.curl_cffi, "post", lambda *a, **kw: denied)
+def test_post_raises_when_eds_response_missing(api, capsys):
+    api.responses = [FakeResponse('{"error": "unauthorized"}', 401)]
     with pytest.raises(RuntimeError):
-        district.post(FakeSession([denied]), {})
+        district.post({})
+    assert "no EDSResponse:" in capsys.readouterr().err
 
 
 def test_page_event_reads_json_ld():
@@ -186,6 +194,14 @@ def test_crawl_keeps_a_fuller_saved_copy(monkeypatch, cache):
     found = district.crawl()
     assert sorted(found) == ["a", "b", "c", "d"]
     assert len(district.load()["pages"]) == 4
+
+
+def test_crawl_fails_when_discovery_stays_short(monkeypatch, cache):
+    district.save({s: page(s, "2026-10-20", district.time.time()) for s in "abcd"})
+    monkeypatch.setattr(district.time, "time", lambda: district.load()["listed"] + 3 * district.DAY)
+    monkeypatch.setattr(district, "slugs", lambda: {"a"})
+    with pytest.raises(RuntimeError, match="too few pages"):
+        district.crawl()
 
 
 def test_builds_read_upcoming_saved_events(monkeypatch, cache):
