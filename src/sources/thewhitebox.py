@@ -4,8 +4,7 @@ from datetime import timedelta
 import sys
 from datetime import datetime
 from src.common.tz import IST
-from src.common.session import get_cached_session
-from src.common.shopify import Shopify, ShopifyProduct, ShopifyVariant
+from src.common.shopify import shopify_session, Shopify, ShopifyProduct, ShopifyVariant
 
 DOMAIN = "thewhiteboxco.in"
 COLLECTION = "events-of-the-month"
@@ -188,7 +187,7 @@ def filter_future_events(events):
 
 
 def events():
-    session = get_cached_session()
+    session = shopify_session()
     white_box = Shopify(DOMAIN, session, COLLECTION)
     events = [
         make_event(p, white_box) for p in filter_products(white_box.products())

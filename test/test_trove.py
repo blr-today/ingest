@@ -89,7 +89,7 @@ def test_make_event_skips_pages_without_date():
 
 
 def test_events(monkeypatch):
-    monkeypatch.setattr(trove, "get_cached_session", FakeSession)
+    monkeypatch.setattr(trove, "shopify_session", FakeSession)
     events = trove.events()
     assert [e["location"]["name"] for e in events] == ["Svadhyaya's Learning Space", "Toscano"]
 
@@ -110,3 +110,10 @@ def test_make_event_without_location():
     event = make_event(products()[0], None, session)
     assert event["name"] == "Summit Seekers"
     assert "location" not in event
+
+
+def test_coming_soon_page_is_skipped(capsys):
+    html = "<div class='custom-field__date'>Coming Soon!</div>"
+    session = SimpleNamespace(get=lambda url: SimpleNamespace(text=html))
+    assert make_event(products()[0], None, session) is None
+    assert "[TROVE] Skipping" in capsys.readouterr().err

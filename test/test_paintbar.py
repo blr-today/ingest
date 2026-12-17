@@ -55,7 +55,7 @@ def test_make_event():
 
 def test_events(monkeypatch):
     data = {"products": [dict(PRODUCTS["products"][0], title=TITLE)]}
-    monkeypatch.setattr(paintbar, "get_cached_session", lambda: session_for(data))
+    monkeypatch.setattr(paintbar, "shopify_session", lambda: session_for(data))
     [event] = paintbar.events()
     assert event["startDate"].endswith("T19:30:00+05:30")
 

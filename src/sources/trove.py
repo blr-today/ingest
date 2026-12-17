@@ -1,8 +1,8 @@
+import sys
 import datefinder
 from bs4 import BeautifulSoup
 from src.common.tz import IST
-from src.common.session import get_cached_session
-from src.common.shopify import Shopify, ShopifyProduct, ShopifyVariant
+from src.common.shopify import shopify_session, Shopify, ShopifyProduct, ShopifyVariant
 
 DOMAIN = "troveexperiences.com"
 COLLECTION = "bangalore"
@@ -24,11 +24,13 @@ def make_offers(product: ShopifyProduct):
 # Fetch timings from the variant.title. It returns start_date and end_date timestamps
 def fetch_timings(date_str: str):
     date_parts = date_str.split(" | ")
-    # We use datefinder coz it finds the closest year automatically
-    event_date = list(datefinder.find_dates(date_parts[1]))[0]
     if len(date_parts) < 3:
-        print(f"Failed parsing {date_str}")
-        raise ValueError("Could not find time in" + date_str)
+        raise ValueError("Could not find date and time in " + date_str)
+    # We use datefinder coz it finds the closest year automatically
+    dates = list(datefinder.find_dates(date_parts[1]))
+    if not dates:
+        raise ValueError("Could not find date in " + date_str)
+    event_date = dates[0]
     time_part = date_parts[2]
     l = None
     for splitter in ["to", "-"]:
@@ -93,7 +95,11 @@ def make_event(product, sp: Shopify, session):
     date_str = get_date_str(soup)
     if not date_str:
         return None
-    start_date, end_date = fetch_timings(date_str)
+    try:
+        start_date, end_date = fetch_timings(date_str)
+    except (ValueError, IndexError) as e:
+        print(f"[TROVE] Skipping {product.url}: {e}", file=sys.stderr)
+        return None
 
     location_name, address = get_location(soup) or (None, None)
     subtitle = get_subtitle(soup)
@@ -118,7 +124,7 @@ def make_event(product, sp: Shopify, session):
 
 
 def events():
-    session = get_cached_session()
+    session = shopify_session()
     trove = Shopify(DOMAIN, session, COLLECTION)
     return [
         event

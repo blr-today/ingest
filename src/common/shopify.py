@@ -2,6 +2,9 @@ import html2text as HT
 import json
 from dataclasses import dataclass
 
+from .fetch import Fetch
+from .throttle import Throttled
+
 
 def html2txt(html):
     h = HT.HTML2Text()
@@ -52,3 +55,8 @@ class Shopify:
                     for v in p["variants"]
                 ],
             )
+
+
+# Shopify sends 429 to plain clients on shared IPs, so impersonate a browser and go slowly
+def shopify_session(delay=2.0):
+    return Throttled(Fetch(cache={"allowable_codes": (200,)}, browser="chrome"), delay=delay)
