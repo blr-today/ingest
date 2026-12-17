@@ -105,42 +105,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Sharavathy Leisure Nature Trails: Backwaters Weekend (19-20 Dec)",
-    "image": "https://cdn-az.allevents.in/events3/banners/5794349dff4dcafd8670acbb6e5cc828bf38d8b5c68c9acd6e88126e4390f2bc-rimg-w1200-h1500-dc182828-gmir?v=1797076785",
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-20T21:30:00+05:30",
-    "url": "https://allevents.in/bangalore/sharavathy-leisure-nature-trails-backwaters-weekend-19-20-dec/200031278588346",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Goraguntepalya Metro Station, Bengaluru (pickup)",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Goraguntepalya Metro Station-Entrance A, Service Road, 2nd Stage Industrial Area, Yeshwanthpur, Bengaluru 560022, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.02784",
-        "longitude": "77.54125"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Swap Bengaluru traffic for the Sharavathy backwaters.\n\nForest walks, a pool session, a viewpoint and a temple visit, with a night at a homestay near Sagara (and hot bajji with evening tea).\n\nPlan\nFri 18 Dec, 11 pm: pickup at Goraguntepalya Metro Station\nDay 1: breakfast at Sagara, homestay check-in,",
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Travel My Routes",
-        "url": "https://allevents.in/org/travel-my-routes/5458176",
-        "description": "Travel My Routes is a premium adventure touring agency which organizes  domestic and international Tours in the field of Trekking,Mountaineering."
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Kodachadri Trek",
     "image": "https://cdn-az.allevents.in/events3/banners/ec100f60-5fb9-11f1-b16f-0f9f4695b0c4-rimg-w1200-h600-dc2a311c-gmir.jpg?v=1780538756",
     "startDate": "2027-01-15T20:00:00+05:30",
@@ -421,6 +385,45 @@
         "availabilityEnds": "2026-12-20T16:45:00+05:30",
         "validFrom": "2026-11-05",
         "url": "https://allevents.in/bangalore/dirty-biryani/3900030977162643"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Empire Heritage Run 2027",
+    "image": "https://cdn-az.allevents.in/events7/banners/e76d5f00-f62a-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc0888f8-gmir.jpg?v=1797079955",
+    "startDate": "2027-01-17T05:15:00+05:30",
+    "endDate": "2027-01-17T08:35:00+05:30",
+    "url": "https://allevents.in/bangalore/empire-heritage-run-2027/3900030977245726",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Cubbon Park: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#42/95 1st temple Road, 11th Corss BJP Office, Vyalikaval, Kodandarampura, Malleshwara, Bengaluru, Karnataka 560003, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9763",
+        "longitude": "77.5945"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "EMPIRE HERITAGE RUN 2027Celebrating 60 Years of Hotel EmpireDate Sunday, 17 January 2027Venue St. Joseph`s School (CBSE), BengaluruRun in the heart of Bengaluru, next to Sree Kanteerava Stadium & opposite iconic UB City Expected Participation 5,000+ participantsAbout the EventCelebrate fitness, comm",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-05",
+        "availabilityEnds": "2027-01-17T08:35:00+05:30",
+        "validFrom": "2026-11-05",
+        "url": "https://allevents.in/bangalore/empire-heritage-run-2027/3900030977245726"
       }
     ]
   },
@@ -3171,45 +3174,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Radhe Radhe - Stand Up Solo by Rahul Robin",
-    "image": "https://cdn-az.allevents.in/events4/banners/c77b5000-f8c1-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dcf8f8e8-gmir.jpg?v=1797364658",
-    "startDate": "2027-01-03T19:00:00+05:30",
-    "endDate": "2027-01-03T20:30:00+05:30",
-    "url": "https://allevents.in/bangalore/radhe-radhe-stand-up-solo-by-rahul-robin/3900031299928138",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Comedy Square: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "219, 9th main, 15th Cross Road, 6th sector, HSR Layout, Bengaluru, Karnataka 560102, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9132",
-        "longitude": "77.6352"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Event OverviewPrepare your funny bone for an absolute rollercoaster ride of laughter as Rahul Robin, the brilliant comedic sensation who skyrocketed to internet fame with his massively viral video \"Radhe Radhe\", takes center stage in his highly anticipated solo stand-up comedy show!This performance",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-15",
-        "availabilityEnds": "2027-01-03T20:30:00+05:30",
-        "validFrom": "2026-12-15",
-        "url": "https://allevents.in/bangalore/radhe-radhe-stand-up-solo-by-rahul-robin/3900031299928138"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "New Year Jashn 2027 at Badmaash Electronic City",
     "image": "https://cdn-az.allevents.in/events8/banners/9121c790-f8c2-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dc281808-gmir.jpg?v=1797364996",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -3243,6 +3207,45 @@
         "availabilityEnds": "2027-01-01T01:00:00+05:30",
         "validFrom": "2026-12-15",
         "url": "https://allevents.in/bangalore/new-year-jashn-2027-at-badmaash-electronic-city/3900031299940117"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "New Years Eve At Plan B Indiranagar",
+    "image": "https://cdn-az.allevents.in/events2/banners/f6a1c010-f90e-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dc080808-gmir.jpg?v=1797397808",
+    "startDate": "2026-12-31T18:00:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/new-years-eve-at-plan-b-indiranagar/3900031301268009",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Plan B x Hangover HSR: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2324, 17th Cross Road, 1st Sector, HSR Layout, Bengaluru, Karnataka 560012, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9121",
+        "longitude": "77.6507"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready to welcome 2027 at Plan B with a night packed with great music, infectious energy, and celebrations that go all night!Celebrate the biggest night of the year with your favourite people, enjoy Plan B's legendary wings, ice-cold beers, and an atmosphere made for unforgettable memories.Whethe",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-16",
+        "availabilityEnds": "2027-01-01T00:00:00+05:30",
+        "validFrom": "2026-12-16",
+        "url": "https://allevents.in/bangalore/new-years-eve-at-plan-b-indiranagar/3900031301268009"
       }
     ]
   },
@@ -3644,6 +3647,59 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Wendy's Superhero Fans Meetup &amp; Cosplay",
+    "image": "https://cdn-az.allevents.in/events1/banners/9d5c5be0-f97d-11f1-9647-0fa87a1e5484-rimg-w1200-h675-dcf8e8c8-gmir.jpg?v=1797445333",
+    "startDate": "2026-12-19T17:00:00+05:30",
+    "endDate": "2026-12-19T20:00:00+05:30",
+    "url": "https://allevents.in/bangalore/wendys-superhero-fans-meetup-and-cosplay/4100031307492813",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "5th Block",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5th Block, Jyoti Nivas College Rd, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9336583",
+        "longitude": "77.6155408"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Bengaluru, it’s time to assemble!Wendy’s India, co-powered by Coca-Cola, is bringing the superhero fandom together for an epic evening of unlimited tasty burgers, crispy fries, Coca-Cola and all things superheroes at its newest outlet in Koramangala.From legendary superhero rivalries and heated fan",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-16",
+        "availabilityEnds": "2026-12-19T20:00:00+05:30",
+        "validFrom": "2026-12-16",
+        "lowPrice": "199.00",
+        "highPrice": "199.00",
+        "price": "199.00",
+        "url": "https://allevents.in/bangalore/wendys-superhero-fans-meetup-and-cosplay/4100031307492813"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/SoldOut",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-16",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-16",
+        "url": "https://allevents.in/bangalore/wendys-superhero-fans-meetup-and-cosplay/4100031307492813",
+        "price": "199.00",
+        "name": "Regular Ticket"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "The Founders X Investors Pitch | 19th December | Banglore | Fortis Origin",
     "image": "https://cdn2.allevents.in/thumbs/thumb6b1ba8ee1e4a9.jpg",
     "startDate": "2026-12-19T15:00:00+05:30",
@@ -3733,66 +3789,6 @@
         "name": "The Founders",
         "url": "https://allevents.in/org/the-founders/25499127",
         "description": "The Founders is a community built for and by entrepreneurs, innovators, and investors who believe in collaboration over competition. Whether you're launching your first startup, scaling your business, or investing in groundbreaking ideas, this is the place where you’ll find the right people, real opportunities, and powerful conversations that fuel growth.\n"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Learn to Meditate – Free Meditation Workshop for Beginners | BTM Layout, Bangalore",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b225c55d9960.jpg",
-    "startDate": "2026-12-19T11:00:00+05:30",
-    "endDate": "2026-12-19T13:00:00+05:30",
-    "url": "https://allevents.in/bangalore/learn-to-meditate-free-meditation-workshop-for-beginners-btm-layout-bangalore-tickets/80002602309025",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Krishna Prakash Apartment – Party Hall ,BTM Layout 1st Stage, Bengaluru, Karnataka",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Krishna Prakash Apartment - Party Hall\r\nLocation\tBTM Layout 1st Stage, Bengaluru, Karnataka",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9715987000",
-        "longitude": "77.5945627000"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Learn to Meditate – Free Meditation Workshop for Beginners in BengaluruDiscover a simple way to relax your mind, reconnect with yourself and experience inner peace.On the occasion of World Meditation Day, we invite you to a FREE introductory Heartfulness Meditation session at BTM Layout, Bengaluru.W",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-16",
-        "availabilityEnds": "2026-12-19T13:00:00+05:30",
-        "validFrom": "2026-12-16",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/learn-to-meditate-free-meditation-workshop-for-beginners-btm-layout-bangalore-tickets/80002602309025"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-16",
-        "availabilityEnds": "2026-12-19T13:00:00+05:30",
-        "validFrom": "2026-12-16",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/learn-to-meditate-free-meditation-workshop-for-beginners-btm-layout-bangalore-tickets/80002602309025",
-        "availability": "https://schema.org/InStock",
-        "name": "HFN "
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "GS Kumar",
-        "url": "https://allevents.in/org/gs-kumar/27905993"
       }
     ]
   },
