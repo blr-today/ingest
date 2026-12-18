@@ -1,32 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "@id": "3720-1797703200-1797710400@iiwc.in",
-    "name": "“Sahitya Sahavasa”  Cultural  Program by Azim Premji University",
-    "startDate": "2026-12-19T18:00:00+05:30",
-    "endDate": "2026-12-19T20:00:00+05:30",
-    "description": "",
-    "url": "https://iiwc.in/event/sahitya-sahavasa-cultural-program-by-azim-premji-university-5/",
-    "keywords": [
-      "Cultural Programs"
-    ],
-    "location": {
-      "@type": "Place",
-      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "560004",
-        "addressCountry": "IN"
-      }
-    },
-    "inLanguage": "en"
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "@id": "3736-1798394400-1798401600@iiwc.in",
     "name": "Karaoke Music Program",
@@ -50,33 +24,6 @@
       }
     },
     "inLanguage": "en"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "TheaterEvent",
-    "@id": "3683-1797530400-1797537600@iiwc.in",
-    "name": "French Film Screening : La Haine",
-    "startDate": "2026-12-17T18:00:00+05:30",
-    "endDate": "2026-12-17T20:00:00+05:30",
-    "description": "",
-    "url": "https://iiwc.in/event/french-film-screening-la-haine/",
-    "keywords": [
-      "Theatre-Play"
-    ],
-    "location": {
-      "@type": "Place",
-      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "560004",
-        "addressCountry": "IN"
-      }
-    },
-    "inLanguage": "en",
-    "image": "https://iiwc.in/wp-content/uploads/2026/12/17Dec-FilmFestival.jpeg"
   },
   {
     "@context": "https://schema.org",
@@ -106,6 +53,33 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3877-1797762600-1797768000@iiwc.in",
+    "name": "Reading Club",
+    "startDate": "2026-12-20T10:30:00+05:30",
+    "endDate": "2026-12-20T12:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/reading-club/",
+    "keywords": [
+      "World Culture Reading Circle"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Reading Room, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/20Dec-Lecture.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "MusicEvent",
     "@id": "3687-1797616800-1797624000@iiwc.in",
     "name": "Poetry, Music and Dance  -  \"Wedding Night – Beyond the Veil\"",
@@ -130,6 +104,60 @@
     },
     "inLanguage": "en",
     "image": "https://iiwc.in/wp-content/uploads/2026/12/18Dec-Music.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "@id": "3870-1797379200-1797897599@iiwc.in",
+    "name": "Prabodha - Art Gallery Show",
+    "startDate": "2026-12-16T05:30:00+05:30",
+    "endDate": "2026-12-22T05:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/prabodha-art-gallery-show/",
+    "keywords": [
+      "Art Gallery"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Art Gallery, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/16-21Dec-ArtGallery.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3720-1797699600-1797710400@iiwc.in",
+    "name": "“Sahitya Sahavasa”  Cultural  Program by Azim Premji University",
+    "startDate": "2026-12-19T17:00:00+05:30",
+    "endDate": "2026-12-19T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/sahitya-sahavasa-cultural-program-by-azim-premji-university-5/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/19Dec-Lecture.jpeg"
   },
   {
     "@context": "https://schema.org",
@@ -208,5 +236,32 @@
       }
     },
     "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3882-1797678000-1797683400@iiwc.in",
+    "name": "Japanese Tea WorkShop",
+    "startDate": "2026-12-19T11:00:00+05:30",
+    "endDate": "2026-12-19T12:30:00+05:30",
+    "description": "https://www.chirantea.in/blogs/events/japanese-tea-workshop-bangalore-december-2026",
+    "url": "https://iiwc.in/event/japanese-tea-workshop/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Reading Room, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/19Dec-Misc.jpeg"
   }
 ]
