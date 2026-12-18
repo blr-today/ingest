@@ -151,6 +151,56 @@
   },
   {
     "@type": "SportsEvent",
+    "name": "BANGALORE 5K CHALLENGE",
+    "url": "https://indiarunning.com/events/bangalore_5k_challenge_23956",
+    "startDate": "2026-12-27T05:30:00+05:30",
+    "endDate": "2026-12-27T05:00:00+05:30",
+    "description": "Your City. Your Pace. Your Personal Best.\nAbout the Event\nGet ready to challenge your limits at the \nBangalore 5K Challenge\n, an exciting timed running event organized by \n4 Athletes Champs\n. Bringing together runners, athletes, fitness enthusiasts, and running enthusiasts from across Bengaluru, this event celebrates speed, endurance, determination, and the spirit of competition.\nWhether you're an experienced runner aiming to achieve your personal best or a fitness enthusiast looking to test your abilities, the Bangalore 5K Challenge offers an exciting opportunity to push your limits and experience the thrill of competitive running.\nChoose your challenge, lace up your running shoes, and get ready to race!\nRace Categories\n5K Timed Run\nChallenge yourself over 5 kilometres, test your endurance, and race against the clock to achieve your personal best.\n3K Timed Run\nTake on 3 kilometres in a timed race designed for runners who want to challenge their speed, improve their performance, and experience the excitement of competitive running.\nEvent Highlights\nOfficial timed 5K and 3K running categories\nAn energetic and competitive race-day atmosphere\nAn opportunity to challenge your personal best\nParticipation opportunities for runners of different experience levels\nA celebration of fitness, sportsmanship, and running\nOrganized by 4 Athletes Champs",
+    "image": "https://race-registration-cdn.indiarunning.com/events/2026/12/27/10850/banner1797576182949",
+    "location": {
+      "@type": "Place",
+      "name": "Chikkajala",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "78/10, Bellary Rd, Chikkajala, Bengaluru, Karnataka 562157, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "562157",
+        "addressCountry": "India"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.1689717,
+        "longitude": 77.63225059999999
+      }
+    },
+    "sport": "Running",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Running",
+        "price": "399",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "3K",
+        "price": "399",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "5k",
+        "price": "399",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      }
+    ]
+  },
+  {
+    "@type": "SportsEvent",
     "name": "Green Heartfulness Run Bengaluru - 4th Edition",
     "url": "https://indiarunning.com/events/green_heartfulness_run_bengaluru__4th_editio_36558",
     "startDate": "2027-01-09T07:30:00+05:30",
@@ -516,56 +566,6 @@
         "@type": "Offer",
         "name": "10k",
         "price": "809",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      }
-    ]
-  },
-  {
-    "@type": "SportsEvent",
-    "name": "Racefor7 2027 Bengaluru 12th Edition",
-    "url": "https://indiarunning.com/events/racefor7_2027_bengaluru_12th_edition_43497",
-    "startDate": "2027-02-28T06:15:00+05:30",
-    "endDate": "2027-02-28T11:00:00+05:30",
-    "description": "Racefor7 is India's rare disease run, organised by the Organization for Rare Diseases India (ORDI). It began in Bengaluru in 2016, and 2027 is the 12th edition. The 7 KM stands for the 7,000 rare diseases. About 70 million people in India live with a rare disease. Run, walk or cheer to give them a voice.\nSunday, 28 February 2027. On-Ground at St. Joseph's Indian High School Grounds, Bengaluru, plus a Virtual run you can do from anywhere in India.\nCategories: 3.5 KM, 7 KM Timed, 10 KM Timed, Virtual.\nRegistration from Rs 999 + GST.\nEvery participant gets a T-shirt, finisher medal, e-certificate and running bib. Breakfast at the venue (on-ground participants only).\nRegister: registration.racefor7.com\nEnquiries: +91 8892 555 000. Sponsorships and groups: +91 99344 42352.\nFlag off: 10 KM Timed at 6:15 AM and 7 KM at 7:00 AM (report 1 hour early for T-shirt and bib collection).",
-    "image": "https://race-registration-cdn.indiarunning.com/events/2027/02/28/10781/banner1797438043249",
-    "location": {
-      "@type": "Place",
-      "name": "D' Souza Layout",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "St Joseph Indian High School, D' Souza Layout, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "560001",
-        "addressCountry": "India"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9704029,
-        "longitude": 77.5952527
-      }
-    },
-    "sport": "Running",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "3.5K",
-        "price": "999",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "7K",
-        "price": "999",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "10k",
-        "price": "999",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       }
