@@ -437,6 +437,53 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "ABV Waterfront NYE 2027 Countdown Party",
+    "url": "https://highape.com/bangalore/events/abv-waterfront-nye-2027-countdown-party-i4gnf7q8c4",
+    "description": "HighlightsCelebrate New Year’s Eve 2027 at ABV Artisanal Bier Village, Whitefield.Experience a spectacular waterfront celebration in front of a stunning 60-foot",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/51652ad7a320168f267218c6b2652732.jpg"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ABV - Artisanal Bier Village",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ABV, Previously known as The Pallet Brewhouse & Kitchen, Hoodi, Whitefield Main Road, Thigalarapalya, Mahadevpura, Krishnarajapuram, Bengaluru, Karnataka 560048, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.991833,
+        "longitude": 77.719911
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Artisanal Bier Village -ABV",
+      "url": "https://highape.com/bangalore/organisers/artisnal-bier-village-abv-ggk41"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/abv-waterfront-nye-2027-countdown-party-i4gnf7q8c4",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Artisanal Bier Village -ABV",
+        "url": "https://highape.com/bangalore/organisers/artisnal-bier-village-abv-ggk41"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Adiyogi and Lepakshi Temple One Day Trip By e2e",
     "url": "https://highape.com/bangalore/events/adiyogi-and-lepakshi-temple-one-day-trip-from-bangalore-by-e2e-6pyv8vzfcc",
     "description": "HighlightsVisit the iconic Adiyogi Shiva StatueExplore the historic Lepakshi Temple and its architectureWitness the famous hanging pillarSee the massive monolit",
@@ -734,8 +781,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/04/16/83d4c04899dba6321a08f4fa4e3cd67f.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/07/22/29bbd549c67c53a0980b6b5ce04d12f1.png"
     ],
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-19T11:00:00+05:30",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-20T11:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -769,53 +816,6 @@
         "@type": "Organization",
         "name": "escape2explore",
         "url": "https://highape.com/bangalore/organisers/escape--explore---cd63a3eec3"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Art Of Cake Baking Workshop With Neelima Sinha",
-    "url": "https://highape.com/bangalore/events/art-of-cake-baking-workshop-with-neelima-sinha-u7rtxgwkm1",
-    "description": "HighlightsExperience a live cake baking demonstration by Neelima Sinha of Piece of Cake.Discover the art of baking, layering and decorating cakes.Watch the comp",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/19/6fda4e6f00bc113f53498b4c5041f2d3.png"
-    ],
-    "startDate": "2026-12-19T11:00:00+05:30",
-    "endDate": "2026-12-19T15:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Posh Creative Studio",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "House of Hiranandani Devanahalli, near Bangalore International Airport, Bengaluru, Devanahalli, Karnataka 562110, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 13.228506,
-        "longitude": 77.701
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Posh Creative Studio",
-      "url": "https://highape.com/bangalore/organisers/posh-creative-studii-9tepz"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/art-of-cake-baking-workshop-with-neelima-sinha-u7rtxgwkm1",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Organization",
-        "name": "Posh Creative Studio",
-        "url": "https://highape.com/bangalore/organisers/posh-creative-studii-9tepz"
       }
     ]
   },
@@ -1239,60 +1239,6 @@
         "@type": "Organization",
         "name": "WanderOn",
         "url": "https://highape.com/bangalore/organisers/wanderon-b139aeda1c"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": " BEYOND 41° – New Year’s Eve 2027",
-    "url": "https://highape.com/bangalore/events/beyond-41-north-new-year-eve-2650m75y7w",
-    "description": "HighlightsDJ Curley M spinning high-energy tracks.Live band performances.Unlimited drinks.Stunning rooftop views.Midnight countdown celebration.Premium New Year",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/18/e4a1aa97525a8140b229e51bf6d43736.jpg"
-    ],
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2027-01-01T00:10:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Era by Masterpiece",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1st Floor, Prestige Featherlite Tech Hub, Panathur Main Rd, Kadubeesanahalli, Panathur, Bengaluru, Karnataka 560103, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.937796,
-        "longitude": 77.700775
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Masterpiece Food And Beverages Privet Limited",
-      "url": "https://highape.com/bangalore/organisers/era-by-masterpiece-xlyaq"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/beyond-41-north-new-year-eve-2650m75y7w",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "DJ CURLY M",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/dj-curly-m-lavwqgkolg"
-      },
-      {
-        "@type": "Person",
-        "name": "DJ Sai",
-        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/22/608d17e66bee925a7f8116e9a7713401.png",
-        "url": "https://highape.com/bangalore/artists/dj-sai"
       }
     ]
   },
@@ -1938,8 +1884,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/08/03/2dbe5e364346e9bf93ea40d63e5a7893.jpg"
     ],
-    "startDate": "2026-12-19T09:00:00+05:30",
-    "endDate": "2026-12-19T12:33:00+05:30",
+    "startDate": "2026-12-26T09:00:00+05:30",
+    "endDate": "2026-12-26T12:33:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -1986,8 +1932,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/16/43b1b9fd2616c180165870e9d4c2dc83.png"
     ],
-    "startDate": "2026-12-19T20:00:00+05:30",
-    "endDate": "2026-12-19T21:00:00+05:30",
+    "startDate": "2026-12-19T20:30:00+05:30",
+    "endDate": "2026-12-20T00:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -2792,6 +2738,60 @@
         "@type": "Organization",
         "name": "Shane Events",
         "url": "https://highape.com/bangalore/organisers/shane-events-5iebg"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "A Little Christmas Magic – The Cozy Christmas Gathering",
+    "url": "https://highape.com/bangalore/events/christmas-dinner-house-party-a-pet-friendly-christmas-5kv6ndathx",
+    "description": "HighlightsIntimate Christmas celebration with limited seating for 16 guestsChristmas special food spread with snacks, fries and non-alcoholic beveragesBYOB (Bri",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/d297bdba30e34f8c9021b797c22e804c.png",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/ebdfbce189745f248bee5f0b1368181a.png",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/5f032560f3ff1801c446fbb39d5bfe76.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/43d2de87083ffeb768b277b35e6c047c.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/4790beb0d2ec0654bce25acedd89b48d.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/68afa95491137e843243eef9baf3c236.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/ebb3907c36f4c8e1c28d4788a9dec7f4.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/2dab9d5f95d61aaf585f4c9e1519890b.jpg"
+    ],
+    "startDate": "2026-12-25T19:00:00+05:30",
+    "endDate": "2026-12-26T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Sai Poorna Premier",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Parappana Agrahara Main Rd, Kudlu, Bengaluru, Karnataka 560068, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.885485,
+        "longitude": 77.65496
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sanchari chakrabarty",
+      "url": "https://highape.com/bangalore/organisers/sanchari-chakrabarty-k3vrs"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/christmas-dinner-house-party-a-pet-friendly-christmas-5kv6ndathx",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Sanchari chakrabarty",
+        "url": "https://highape.com/bangalore/organisers/sanchari-chakrabarty-k3vrs"
       }
     ]
   },
@@ -3929,8 +3929,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/21/90e9526c417a4fb28b0e992626d3448c.jpg"
     ],
-    "startDate": "2026-12-18T20:00:00+05:30",
-    "endDate": "2026-12-19T01:00:00+05:30",
+    "startDate": "2026-12-25T20:00:00+05:30",
+    "endDate": "2026-12-26T01:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -4090,8 +4090,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/10/01/20b4f05bfa42ad666467619fc2633d8d.jpg"
     ],
-    "startDate": "2026-12-18T11:30:00+05:30",
-    "endDate": "2026-12-19T03:30:00+05:30",
+    "startDate": "2026-12-25T11:30:00+05:30",
+    "endDate": "2026-12-26T03:30:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -4158,7 +4158,7 @@
     },
     "organizer": {
       "@type": "Organization",
-      "name": "Travelling Bee",
+      "name": "TB",
       "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
     },
     "offers": {
@@ -4170,7 +4170,7 @@
     "performer": [
       {
         "@type": "Organization",
-        "name": "Travelling Bee",
+        "name": "TB",
         "url": "https://highape.com/bangalore/organisers/akshat-c82a7178ec"
       }
     ]
@@ -4184,8 +4184,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/09/22/4211099ff891a619c6807295482c04c9.jpg"
     ],
-    "startDate": "2026-12-18T19:30:00+05:30",
-    "endDate": "2026-12-19T00:30:00+05:30",
+    "startDate": "2026-12-25T19:30:00+05:30",
+    "endDate": "2026-12-26T00:30:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -4423,8 +4423,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/05/d74a8934f04076cfa43efb94dd43dfe8.png"
     ],
-    "startDate": "2026-12-19T12:00:00+05:30",
-    "endDate": "2026-12-19T15:00:00+05:30",
+    "startDate": "2026-12-19T16:00:00+05:30",
+    "endDate": "2026-12-19T19:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -4666,8 +4666,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/4fd977f9c0b95f6b02208e74f3e6616c.png",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/78f5180de763d6b51b59ca565c4738b2.png"
     ],
-    "startDate": "2026-12-19T01:00:00+05:30",
-    "endDate": "2026-12-19T01:30:00+05:30",
+    "startDate": "2026-12-19T12:30:00+05:30",
+    "endDate": "2026-12-20T01:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -4907,8 +4907,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/11/04/94f3613079035cdce9821ef0984b9f17.jpg"
     ],
-    "startDate": "2026-12-19T06:00:00+05:30",
-    "endDate": "2026-12-19T07:00:00+05:30",
+    "startDate": "2026-12-19T17:00:00+05:30",
+    "endDate": "2026-12-19T18:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -5592,8 +5592,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/06/01/7a71fd16df695cf89eb948a070647527.jpg"
     ],
-    "startDate": "2026-12-19T06:30:00+05:30",
-    "endDate": "2026-12-19T07:00:00+05:30",
+    "startDate": "2026-12-19T16:30:00+05:30",
+    "endDate": "2026-12-19T17:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -5925,8 +5925,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/04/16/fad8f25fdd8ab4046ea2cf04b4449b84.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/07/22/6238f8ac919fcf1330d7d74e3ca14d20.png"
     ],
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-19T13:00:00+05:30",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-20T13:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -5968,7 +5968,7 @@
     "@type": "Event",
     "name": "La Noche Celeste 2027",
     "url": "https://highape.com/bangalore/events/la-noche-celeste-2027-csi0xtt50v",
-    "description": "HighlightsBengaluru’s premier open-sky New Year’s Eve celebrationLuxury nightclub experience at FINN – The Luxury Club, KoramangalaLive high-energy DJ set by DJ",
+    "description": "HighlightsBengaluru’s premier open-sky New Year’s Eve celebrationHigh-energy DJ performance by DJ SYE!Special celebrity appearance by Arun Sharma, Celebrity Sin",
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/09/40e6006094ce0c779a04389568cbb2fd.png"
     ],
@@ -6003,6 +6003,12 @@
       "availability": "https://schema.org/InStock"
     },
     "performer": [
+      {
+        "@type": "Person",
+        "name": "Arun Sharma",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/26/b5f9f3268b86f1f683b6ea9f743f6501.jpg",
+        "url": "https://highape.com/bangalore/artists/arun-sharma-lavwqgkolg"
+      },
       {
         "@type": "Person",
         "name": "DJ SYE!",
@@ -6356,8 +6362,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/10/08/115a5772ac89285cb5348532ebd78aa2.jpg"
     ],
-    "startDate": "2026-12-19T14:00:00+05:30",
-    "endDate": "2026-12-19T17:00:00+05:30",
+    "startDate": "2026-12-20T14:00:00+05:30",
+    "endDate": "2026-12-20T17:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -6444,8 +6450,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/04/16/1577acd461e18b802640be96a32eded5.jpg"
     ],
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-19T11:00:00+05:30",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-20T11:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -6610,6 +6616,53 @@
         "@type": "Organization",
         "name": "WanderOn",
         "url": "https://highape.com/delhi-ncr/organisers/wanderon-b139aeda1c"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Memories Of Tonight 2027 – NYE Party at Brick & Brew",
+    "url": "https://highape.com/bangalore/events/memories-of-tonight-2027-nye-party-at-brick-brew-87lefse7wk",
+    "description": "HighlightsCelebrate New Year’s Eve 2027 at Brick &amp; Brew, Kalyan Nagar, Bengaluru.Experience Memories Of Tonight 2027 with an exciting night of music, dance ",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/c713f14681d1cef20b0e7e6434e6871a.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Brick & Brew Kalyan Nagar",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4th and 5th Floor, Plot No. 408, 5th Main Rd, above Pizza Bakery, HRBR Layout 2nd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.02297,
+        "longitude": 77.639524
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Brick & Brew",
+      "url": "https://highape.com/bangalore/organisers/brick-brew-jydg5"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/memories-of-tonight-2027-nye-party-at-brick-brew-87lefse7wk",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Brick & Brew",
+        "url": "https://highape.com/bangalore/organisers/brick-brew-jydg5"
       }
     ]
   },
@@ -7401,8 +7454,8 @@
     "image": [
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/03/9bcdc0c0050692be94b87cdc82c0b69f.jpg"
     ],
-    "startDate": "2026-12-18T20:00:00+05:30",
-    "endDate": "2026-12-19T00:45:00+05:30",
+    "startDate": "2026-12-25T20:00:00+05:30",
+    "endDate": "2026-12-26T00:45:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -9552,6 +9605,54 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "NYE Carnival 2027 – DJ Savanth Live at Baadshaah",
+    "url": "https://highape.com/bangalore/events/nye-carnival-2027-dj-savanth-live-at-baadshaah-gu31w9mk8h",
+    "description": "HighlightsCelebrate New Year’s Eve 2027 at one of Marathahalli’s most beautiful venues in Bengaluru.Experience a spectacular NYE Carnival featuring world-famous",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/ff91971e73e7778052f6281888b98fb7.jpg"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "The Big Baadshaah",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "88, 2nd Floor, Dr Puneeth Rajkumar Rd, near More Supermarket, Marathahalli Village, Marathahalli, Bangalore, Karnataka 560037, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.948431,
+        "longitude": 77.698773
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "THE BIG BAADSHAAH",
+      "url": "https://highape.com/bangalore/organisers/the-big-baadshaah-42c8938e4c"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/nye-carnival-2027-dj-savanth-live-at-baadshaah-gu31w9mk8h",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Savanth",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/d2297d7c/vcpd1dt2gatneusmotlz.png",
+        "url": "https://highape.com/bangalore/artists/dj-savanth-4-4qkbmzdwbl"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Off The Grid Kasol – Katagla Carnival 3.0",
     "url": "https://highape.com/bangalore/events/off-the-grid-kasol-katagla-carnival-3-0-txyy4cku4u",
     "description": "HighlightsExperience Off The Grid Kasol, a unique mountain gathering at Katagla Carnival 3.0.Celebrate amidst breathtaking Himalayan peaks and towering pine for",
@@ -9835,6 +9936,53 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Panache 2027 – New Year’s Eve Party at JW Marriott Bengaluru",
+    "url": "https://highape.com/bangalore/events/panache-2027-new-year-s-eve-party-at-jw-marriott-bengaluru-1p7mwjeyc4",
+    "description": "HighlightsBengaluru’s prestigious New Year’s Eve celebration returns for its 14th edition.An exclusive luxury celebration at the iconic JW Marriott, Bengaluru.E",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/5980cb3afb579ef5c91a23f489e5e3ac.jpg"
+    ],
+    "startDate": "2026-12-31T21:00:00+05:30",
+    "endDate": "2027-01-01T00:45:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "JW Marriott Hotel Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "24/1, Vittal Mallya Rd, KG Halli, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.972006,
+        "longitude": 77.594871
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Eclipse Media",
+      "url": "https://highape.com/bangalore/organisers/eclipse"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/panache-2027-new-year-s-eve-party-at-jw-marriott-bengaluru-1p7mwjeyc4",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Eclipse Media",
+        "url": "https://highape.com/bangalore/organisers/eclipse"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Papi Sassy Saturday ft. Arvind Singh",
     "url": "https://highape.com/bangalore/events/papi-sassy-saturday-ft-arvind-singh-369zbh3oxc",
     "description": "HighlightsSassy Saturday party at Papi – The Cocktail Club.Special DJ performance by Arvind Singh.High-energy music and an exciting nightlife experience.Experie",
@@ -9939,8 +10087,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/b6c3a71301aeb2c38baaba24051fcb00.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/01/7a8af209036fe67ce0280a8fa4d2ec18.jpg"
     ],
-    "startDate": "2026-12-19T07:00:00+05:30",
-    "endDate": "2026-12-19T09:00:00+05:30",
+    "startDate": "2026-12-19T16:30:00+05:30",
+    "endDate": "2026-12-19T18:30:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -11358,8 +11506,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/04/16/d38f93a4a59dbc84e2c76fea95769156.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/07/22/26235e65a5df49c1101cf5b9c4717c10.png"
     ],
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-19T11:00:00+05:30",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-20T11:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -11596,8 +11744,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/04/15/9b1d6c9e87e106eea4c2778a1ac08f1d.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/07/22/5198b9c865330e12519044239db3b1e5.png"
     ],
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-19T12:00:00+05:30",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-20T12:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -11867,6 +12015,53 @@
         "@type": "Organization",
         "name": "TUC Experiences",
         "url": "https://highape.com/bangalore/organisers/tuc-events-pmii6"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": " Sunburn Union NYE 2027 – The Final Countdown",
+    "url": "https://highape.com/bangalore/events/sunburn-union-nye-2027-the-final-countdown-gjrl325ic0",
+    "description": "HighlightsCelebrate New Year's Eve 2027 at Skydance ArenaAn electrifying night of music, entertainment and celebrationHigh-energy sounds and an immersive party ",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/6948d06d9e29474fe595071b11629d84.jpg"
+    ],
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Sunburn Union",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "passport office, Mantri Avenue, next to Koramangala, KHB Games Village, Koramangala, Bengaluru, Karnataka 560047, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.945166,
+        "longitude": 77.620135
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Vibha Entertainment",
+      "url": "https://highape.com/bangalore/organisers/vineeth-91a4d5c9c7"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/sunburn-union-nye-2027-the-final-countdown-gjrl325ic0",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Vibha Entertainment",
+        "url": "https://highape.com/bangalore/organisers/vineeth-91a4d5c9c7"
       }
     ]
   },
@@ -12824,6 +13019,54 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Final Drop – New Year’s Eve 2027",
+    "url": "https://highape.com/bangalore/events/the-final-drop-new-year-s-eve-2027-dunwkxisou",
+    "description": "HighlightsNew Year’s Eve celebration at Yeda Republic BengaluruCurated by URBN EntertainmentFeaturing a special performance by SukantCountdown celebration to we",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/cbf4ce6958c14a5dd792f30a4d787df5.png"
+    ],
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Yeda Republic Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100, 4th B Cross Rd, nearby Hipitch, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.934342,
+        "longitude": 77.615545
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "YEDA REPUBLIC",
+      "url": "https://highape.com/bangalore/organisers/yeda-republic-bengaluru-u8d09"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/the-final-drop-new-year-s-eve-2027-dunwkxisou",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Sukant",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/018330af/figiwq0vpqlpenvbyd5j.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-sukant"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "The Founders Circle",
     "url": "https://highape.com/bangalore/events/the-founders-circle-18ielqa3a2",
     "description": "HighlightsA community meetup for founders, entrepreneurs, business owners and aspiring entrepreneurs2-minute business pitch to introduce your business, idea or ",
@@ -12912,54 +13155,6 @@
         "@type": "Organization",
         "name": "AE Food & Beverages Pvt Ltd",
         "url": "https://highape.com/bangalore/organisers/ae-food-beverages-pvt-ltd-tgqgi"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Grand Soiree",
-    "url": "https://highape.com/bangalore/events/the-grand-soiree-q5mq9p24yr",
-    "description": "HighlightsElegant New Year’s Eve celebration at ERA by Masterpiece – 41°NLive 2-piece band performanceLavish buffet spreadUnlimited drinksExclusive first-floor ",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/18/108e848a094f418492efaf5242b76e58.jpg"
-    ],
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2027-01-01T00:00:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Era by Masterpiece",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1st Floor, Prestige Featherlite Tech Hub, Panathur Main Rd, Kadubeesanahalli, Panathur, Bengaluru, Karnataka 560103, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.937796,
-        "longitude": 77.700775
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Masterpiece Food And Beverages Privet Limited",
-      "url": "https://highape.com/bangalore/organisers/era-by-masterpiece-xlyaq"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/the-grand-soiree-q5mq9p24yr",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Live Banned",
-        "image": "https://www.highape.com/highape_logo_header.png",
-        "url": "https://highape.com/bangalore/artists/live-banned"
       }
     ]
   },
@@ -13157,56 +13352,6 @@
         "@type": "Organization",
         "name": "Shane Events",
         "url": "https://highape.com/bangalore/organisers/shane-events-5iebg"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Weaving Room - Wall Tapestry Artsy Workshop",
-    "url": "https://highape.com/bangalore/events/the-weaving-room-wall-tapestry-artsy-workshop-ely71lrm47",
-    "description": "Come spend a few slow hours exploring yarn, fibre, texture and the meditative rhythm of weaving.This workshop is a tactile introduction to weaving, where you’ll",
-    "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/10/38569246881cca208c2075d4096d9d72.jpg",
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/10/02/cb79d430fc3e98a60e8e5138892cb74f.png",
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/10/bac0db7e80088891fad6071da77265ae.heic"
-    ],
-    "startDate": "2026-12-19T12:00:00+05:30",
-    "endDate": "2026-12-19T14:30:00+05:30",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "Pinball",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "524, 16th Main Rd, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034, India",
-        "addressLocality": "Bangalore",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.929482,
-        "longitude": 77.62466
-      }
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Pinball labs",
-      "url": "https://highape.com/bangalore/organisers/pinball"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": "https://highape.com/bangalore/events/the-weaving-room-wall-tapestry-artsy-workshop-ely71lrm47",
-      "priceCurrency": "INR",
-      "availability": "https://schema.org/InStock"
-    },
-    "performer": [
-      {
-        "@type": "Person",
-        "name": "Sanskruti Landage",
-        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/a6285458/y7t72wpew2igpzuxuklc.jpg",
-        "url": "https://highape.com/bangalore/artists/sanskruti-landage-lavwqgkolg"
       }
     ]
   },
@@ -13868,8 +14013,8 @@
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/04/16/426ec1eeb511548f289a56e9ce8eb9a0.jpg",
       "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/07/22/17bd21848473fb158b5524dfb2d65ef0.png"
     ],
-    "startDate": "2026-12-18T23:00:00+05:30",
-    "endDate": "2026-12-19T12:00:00+05:30",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-20T12:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -14438,6 +14583,54 @@
         "name": "Dj Esha",
         "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/22/1ee44650b9540bd574186423dcefb92b.png",
         "url": "https://highape.com/bangalore/artists/dj-esha"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Xmas Unwrapped – Christmas Edition",
+    "url": "https://highape.com/bangalore/events/xmas-unwrapped-christmas-edition-z47jbgpuyu",
+    "description": "HighlightsChristmas-themed party at Yeda Republic, BengaluruFeaturing DJ KyzerSpecial appearance by DJ SukantCurated by URBN EntertainmentFreebies for all ladie",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/19/4e75b57eddfa767f50e8da39013d1123.png"
+    ],
+    "startDate": "2026-12-25T20:00:00+05:30",
+    "endDate": "2026-12-26T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Yeda Republic Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100, 4th B Cross Rd, nearby Hipitch, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.934342,
+        "longitude": 77.615545
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "YEDA REPUBLIC",
+      "url": "https://highape.com/bangalore/organisers/yeda-republic-bengaluru-u8d09"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/xmas-unwrapped-christmas-edition-z47jbgpuyu",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Sukant",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/018330af/figiwq0vpqlpenvbyd5j.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-sukant"
       }
     ]
   },
