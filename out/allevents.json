@@ -105,6 +105,93 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Christmas Mass Timing",
+    "image": "https://cdn-az.allevents.in/events2/banners/b3e7b7e46057bf75697dcfe410960e17c0e84f08be1f3e881ee953323343028e-rimg-w1200-h675-dcf8f8f8-gmir?v=1797688185",
+    "startDate": "2026-12-24T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/christmas-mass-timing/200031325909845",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bellandur",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Outer Ring Road,Bengaluru, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.926088",
+        "longitude": "77.675778"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "🎄✨ Christmas & New Year 2027 – Holy Mass Timings ✨\n\nAs we joyfully celebrate the birth of our Lord Jesus Christ and welcome the New Year 2027, we invite all our parishioners and families to join us for the Holy Eucharist and seek God’s blessings.\n\nMay the Infant Jesus fill our hearts and homes with",
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "OLSH Church Bangalore",
+        "url": "https://allevents.in/org/olsh-church-bangalore/772895",
+        "description": "We are a vibrant community of Catholics held together by the MSC community of priests."
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Kodachadri Trek",
+    "image": "https://cdn-az.allevents.in/events3/banners/ec100f60-5fb9-11f1-b16f-0f9f4695b0c4-rimg-w1200-h600-dc2a311c-gmir.jpg?v=1780538756",
+    "startDate": "2027-01-15T20:00:00+05:30",
+    "endDate": "2027-01-15T22:00:00+05:30",
+    "url": "https://allevents.in/bangalore/kodachadri-trek/3900030139688824",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Silk Board Bus Stand: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Central Silk Board Colony, Stage 2, BTM Layout, Bengaluru, Karnataka 560068, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9181396",
+        "longitude": "77.6233327"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "escape2explore presents \"Kodachadri Trek from Bangalore\"Activity location: Kodachadri, ShimogaStart Day: FridayEnd Day: SundayNights/Days: 2 Nights | 2 DaysKodachadri Hill Height: 5,735 ft. (1,343 m)Kodachadri Trek Distance: 10 km (One Way)Trek Difficulty: Moderate to Difficult About Kodachadri Trek",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": "2027-01-15T22:00:00+05:30",
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/kodachadri-trek/3900030139688824",
+        "lowPrice": "4499.00",
+        "price": "4499.00"
+      },
+      {
+        "@type": "Offer",
+        "availability": "",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": null,
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/kodachadri-trek/3900030139688824",
+        "price": "4499.00",
+        "name": "SINGLE ENTRY"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Silly Papa By Angad Singh Ranyal",
     "image": "https://cdn-az.allevents.in/events2/banners/dbe1dce0-d3e5-11f1-8288-c1a43ad99f69-rimg-w1200-h600-dc181858-gmir.jpg?v=1793311986",
     "startDate": "2026-12-20T18:00:00+05:30",
@@ -222,6 +309,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "One On One Dhamaal - Bengaluru Theatre Festival",
+    "image": "https://cdn-az.allevents.in/events8/banners/b04c8b90-fae4-11f1-8e4c-6383a2c31669-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1797599554",
+    "startDate": "2026-12-18T20:00:00+05:30",
+    "endDate": "2026-12-20T22:00:00+05:30",
+    "url": "https://allevents.in/bangalore/one-on-one-dhamaal-bengaluru-theatre-festival/3900030977061806",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Jnana Jyoti Auditorium: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "11, Palace Rd, Ambedkar Veedhi, Gandhi Nagar, Bengaluru, Karnataka 560009, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9757",
+        "longitude": "77.5837"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "A Collage of Modern India. ONE ON ONE is a unique theatrical evening that brings together Bombay’s finest actors, written by some of India’s most talented playwrights and directed by a lineup of our best-known directors. From arranged marriages to marriages of convenience; from exhausted housewives",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-05",
+        "availabilityEnds": "2026-12-20T22:00:00+05:30",
+        "validFrom": "2026-11-05",
+        "url": "https://allevents.in/bangalore/one-on-one-dhamaal-bengaluru-theatre-festival/3900030977061806"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Dirty Biryani",
     "image": "https://cdn-az.allevents.in/events4/banners/62f16230-fae4-11f1-8e4c-6383a2c31669-rimg-w1200-h600-dcf8f868-gmir.jpg?v=1797599424",
     "startDate": "2026-12-20T15:00:00+05:30",
@@ -333,45 +459,6 @@
         "availabilityEnds": "2026-12-20T22:00:00+05:30",
         "validFrom": "2026-11-06",
         "url": "https://allevents.in/bangalore/bollywood-night-live-with-arunita-kanjilal-and-nihal/3900030982640903"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "name": "Madhavas Rock Band Live - Bengaluru",
-    "image": "https://cdn-az.allevents.in/events8/banners/f0022130-d9b7-11f1-8ed8-ab03d89c84bc-rimg-w1200-h600-dc180808-gmir.jpg?v=1793951945",
-    "startDate": "2026-12-19T18:00:00+05:30",
-    "endDate": "2026-12-19T22:00:00+05:30",
-    "url": "https://allevents.in/bangalore/madhavas-rock-band-live-bengaluru/3900030982650105",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Princess Shrine: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground, Gate No 9, Princess Academy Palace, Mekhri Circle, Bellary Road,Mekri, Bengaluru, Karnataka 560083, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "13.004",
-        "longitude": "77.5847"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Bengaluru, get ready for an electrifying LIVE DEVOTIONAL ROCK CONCERT featuring the sensational MADHAVAS ROCK BAND (VRINDAVAN)!One Stage. Divine Music. Thousands of Voices. An Unforgettable Experience!Experience the magic of live music as Madhavas Rock Band brings its unique fusion of soulful bhajan",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-06",
-        "availabilityEnds": "2026-12-19T22:00:00+05:30",
-        "validFrom": "2026-11-06",
-        "url": "https://allevents.in/bangalore/madhavas-rock-band-live-bengaluru/3900030982650105"
       }
     ]
   },
@@ -1126,6 +1213,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "ANNANA NENAPU",
+    "image": "https://cdn-az.allevents.in/events2/banners/945a0a70-ec25-11f1-8327-ff1fab342f7a-rimg-w1200-h600-dcf8c808-gmir.jpg?v=1795978157",
+    "startDate": "2026-12-29T19:00:00+05:30",
+    "endDate": "2026-12-29T20:50:00+05:30",
+    "url": "https://allevents.in/bangalore/annana-nenapu/3900031169396417",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "KEA Prabhath Rangamandira: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "CA Site No 1, 8th Main Road, 2nd Cross, Kamalanagar, Behind Ganesha Temple, Basaveshwara Nagar, Bengaluru, Karnataka 560079, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9946",
+        "longitude": "77.533"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "\"Annana Nenapu\" (Docu-Play), presented by Pravara Theatre, is a critically acclaimed stage production adapted from the renowned work by K. P. Poornachandra Tejaswi, and has been performed across several parts of the state, receiving widespread appreciation from audiences and commendation from litera",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-29",
+        "availabilityEnds": "2026-12-29T20:50:00+05:30",
+        "validFrom": "2026-11-29",
+        "url": "https://allevents.in/bangalore/annana-nenapu/3900031169396417"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "ASCEND 2027 - NYE at The Golden Circle, Sarjapur",
     "image": "https://cdn-az.allevents.in/events4/banners/ce5f8380-f80f-11f1-94c2-1735034e98cf-rimg-w1200-h600-dce8f8e8-gmir.jpg?v=1797288219",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -1867,6 +1993,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "LITMIC Bengaluru Open Mic- Edition 107",
+    "image": "https://cdn-az.allevents.in/events1/banners/c5b04a00-f92f-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dc080808-gmir.jpg?v=1797411900",
+    "startDate": "2026-12-20T16:00:00+05:30",
+    "endDate": "2026-12-20T19:00:00+05:30",
+    "url": "https://allevents.in/bangalore/litmic-bengaluru-open-mic-edition-107/3900031250415533",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bloom Creative Zone, HSR: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd and 3rd floor, AJ Towers, 1174, Bloom Creative Zone - HSR, 24th Main Road, Above Axis Bank, Sector 2, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9068",
+        "longitude": "77.6489"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "LITMIC Open Mic by do.with.lit - Bengaluru.Step into LITMIC, do.with.lit's signature open mic experience - a warm, expressive space where words, music, laughter, and stories find their moment under the spotlight.From poetry and storytelling to music, comedy, and heartfelt performances, LITMIC brings",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-09",
+        "availabilityEnds": "2026-12-20T19:00:00+05:30",
+        "validFrom": "2026-12-09",
+        "url": "https://allevents.in/bangalore/litmic-bengaluru-open-mic-edition-107/3900031250415533"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "A Festival 2027 , Biggest Open Air NYE Celebration",
     "image": "https://cdn-az.allevents.in/events10/banners/b4630e40-f970-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dc081838-gmir.jpg?v=1797439788",
     "startDate": "2026-12-31T19:00:00+05:30",
@@ -2140,11 +2305,11 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "LOS ANGELES A NIGHT BEYOND EXCELLENCE NYE 2027",
-    "image": "https://cdn-az.allevents.in/events2/banners/980a9c50-f55a-11f1-a977-4f16693c52a3-rimg-w1200-h600-dc080808-gmir.jpg?v=1796990487",
+    "name": "New Year Party LOS ANGELES 2027",
+    "image": "https://cdn-az.allevents.in/events3/banners/7ac28f80-fae2-11f1-8e4c-6383a2c31669-rimg-w1200-h600-dc080808-gmir.jpg?v=1797598605",
     "startDate": "2026-12-31T19:25:00+05:30",
     "endDate": "2027-01-01T02:25:00+05:30",
-    "url": "https://allevents.in/bangalore/los-angeles-a-night-beyond-excellence-nye-2027/3900031272580927",
+    "url": "https://allevents.in/bangalore/new-year-party-los-angeles-2027/3900031272580927",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
@@ -2163,7 +2328,7 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Event Description﻿Get ready to experience a spectacular New Year's Eve celebration inspired by the glamour, energy and extravagance of Los AngelesWelcome 2027 with an extraordinary night of music, entertainment, glamour and unlimited celebrations at Three Monkeys Brewpub, Bengaluru.LOS ANGELES  A Ni",
+    "description": "Event Description﻿Get ready to experience a spectacular New Year Party celebration inspired by the glamour, energy and extravagance of Los AngelesWelcome 2027 with an extraordinary night of music, entertainment, glamour and unlimited celebrations at Three Monkeys Brewpub, Bengaluru.LOS ANGELES  A Ni",
     "offers": [
       {
         "@type": "AggregateOffer",
@@ -2172,7 +2337,46 @@
         "availabilityStarts": "2026-12-11",
         "availabilityEnds": "2027-01-01T02:25:00+05:30",
         "validFrom": "2026-12-11",
-        "url": "https://allevents.in/bangalore/los-angeles-a-night-beyond-excellence-nye-2027/3900031272580927"
+        "url": "https://allevents.in/bangalore/new-year-party-los-angeles-2027/3900031272580927"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Canvas Painting workshop",
+    "image": "https://cdn-az.allevents.in/events2/banners/0e53d480-f55b-11f1-a977-4f16693c52a3-rimg-w1200-h600-dc281808-gmir.jpg?v=1796990685",
+    "startDate": "2026-12-20T14:00:00+05:30",
+    "endDate": "2026-12-20T17:00:00+05:30",
+    "url": "https://allevents.in/bangalore/canvas-painting-workshop/3900031272622346",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Koramangala Social: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Seventh Block, Plot 118, 80 Feet Road, above Bodyworks Spa, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9355",
+        "longitude": "77.6141"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Celebrate the essence of winter and creativity with Kreativehue  canvas painting Workshop! Whether you are an absolute beginner or an art enthusiast, this guided workshop offers a relaxing and immersive environment to express your artistic side.This workshop is suitable for beginners as well as art",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-11",
+        "availabilityEnds": "2026-12-20T17:00:00+05:30",
+        "validFrom": "2026-12-11",
+        "url": "https://allevents.in/bangalore/canvas-painting-workshop/3900031272622346"
       }
     ]
   },
@@ -2180,7 +2384,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "SCC SkyCinema - Elf",
-    "image": "https://cdn-az.allevents.in/events4/banners/a8161eb0-f629-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080808-gmir.jpg?v=1797079419",
+    "image": "https://cdn-az.allevents.in/events10/banners/97e5ae10-fbcf-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc080808-gmir.jpg?v=1797700445",
     "startDate": "2026-12-20T19:00:00+05:30",
     "endDate": "2026-12-20T21:00:00+05:30",
     "url": "https://allevents.in/bangalore/scc-skycinema-elf/3900031278697240",
@@ -2218,47 +2422,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Dessert Candle Workshop",
-    "image": "https://cdn-az.allevents.in/events1/banners/59a32740-f62a-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dcc8b8a8-gmir.jpg?v=1797079717",
-    "startDate": "2026-12-19T16:00:00+05:30",
-    "endDate": "2026-12-19T19:00:00+05:30",
-    "url": "https://allevents.in/bangalore/dessert-candle-workshop/3900031278707938",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "URU Whitefield: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Pattandur Agrahara Road, Siddapura, Brookefield, Bengaluru, Karnataka 560066, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9613",
-        "longitude": "77.7325"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "LetsGetaway is a community platform that brings people together through different kinds of offline experiences across cities. From creative workshops to social experiences, we create spaces for people to meet, connect and try something new.What to expectCandles that look good enough to eat (but plea",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-12",
-        "availabilityEnds": "2026-12-19T19:00:00+05:30",
-        "validFrom": "2026-12-12",
-        "url": "https://allevents.in/bangalore/dessert-candle-workshop/3900031278707938"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Chapter 27 : The Yard New Year Carnival",
-    "image": "https://cdn-az.allevents.in/events10/banners/8d63bde0-f640-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080808-gmir.jpg?v=1797089253",
+    "image": "https://cdn-az.allevents.in/events8/banners/32434ef0-fbcf-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc080808-gmir.jpg?v=1797700274",
     "startDate": "2026-12-31T20:00:00+05:30",
     "endDate": "2027-01-01T01:00:00+05:30",
     "url": "https://allevents.in/bangalore/chapter-27-the-yard-new-year-carnival/3900031279118234",
@@ -2280,7 +2445,7 @@
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "CHAPTER 27 - THE YARD NEW YEAR CARNIVAL 2027WHITEFIELD'S BIGGEST OPEN-AIR NEW YEAR CELEBRATION!ONE NIGHT. ONE GRAND CARNIVAL. AN UNFORGETTABLE START TO 2027!This New Year's Eve, Whitefield is about to witness something extraordinary!Get ready for CHAPTER 27 - The Yard New Year Carnival, an extravaga",
+    "description": "CHAPTER 27 - THE YARD NEW YEAR CARNIVAL 2027WHITEFIELD`S BIGGEST OPEN-AIR NEW YEAR CELEBRATION!ONE NIGHT. ONE GRAND CARNIVAL. AN UNFORGETTABLE START TO 2027!This New Year`s Eve, Whitefield is about to witness something extraordinary!Get ready for CHAPTER 27 - The Yard New Year Carnival, an extravaga",
     "offers": [
       {
         "@type": "AggregateOffer",
@@ -2329,6 +2494,45 @@
         "availabilityEnds": "2026-12-21T00:00:00+05:30",
         "validFrom": "2026-12-13",
         "url": "https://allevents.in/bangalore/anirudh-fever-the-ultimate-newyear-bash-2027-final/3900031281749731"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Christmas Cookie Decorating Workshop for Kids",
+    "image": "https://cdn-az.allevents.in/events8/banners/a7198a60-f796-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc780808-gmir.jpg?v=1797236184",
+    "startDate": "2026-12-24T15:00:00+05:30",
+    "endDate": "2026-12-24T17:00:00+05:30",
+    "url": "https://allevents.in/bangalore/christmas-cookie-decorating-workshop-for-kids/3900031289660025",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Offbeat Cafe: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "25, 3rd Main Road, 7th Block, Jayanagar, Bengaluru, Karnataka 560070, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9298",
+        "longitude": "77.5796"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Make this Christmas extra sweet with a fun-filled Christmas Cookie Decorating Workshop for Kids at Offbeat Cafe!Looking for exciting Christmas activities for kids in Bangalore? Celebrate the festive season with a creative and delicious experience where children can decorate their very own Christmas",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-14",
+        "availabilityEnds": "2026-12-24T17:00:00+05:30",
+        "validFrom": "2026-12-14",
+        "url": "https://allevents.in/bangalore/christmas-cookie-decorating-workshop-for-kids/3900031289660025"
       }
     ]
   },
@@ -2927,45 +3131,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "SATURDAY GLOW PARTY FREE ENTRY AT NIGHT VOLT",
-    "image": "https://cdn-az.allevents.in/events9/banners/da2a54a0-f9ff-11f1-b69d-b3e8e1430f26-rimg-w1200-h600-dc081828-gmir.jpg?v=1797501269",
-    "startDate": "2026-12-19T21:30:00+05:30",
-    "endDate": "2026-12-20T03:35:00+05:30",
-    "url": "https://allevents.in/bangalore/saturday-glow-party-free-entry-at-night-volt/3900031311346330",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Night Volt Pub and Resto Bar: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "2nd Floor, 146, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9338",
-        "longitude": "77.6198"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "SATURDAY Ready to Party ? Join us for the most BOLLYWOOD NIGHT at NIGHT VOLT KORMANGALA FREE ENTRY TO ALLFree drinks for ladies Free Glowsticks Ft: DJ Shams in mix Host : Saamir Highspinn Event by : KAZZI",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-17",
-        "availabilityEnds": "2026-12-20T03:35:00+05:30",
-        "validFrom": "2026-12-17",
-        "url": "https://allevents.in/bangalore/saturday-glow-party-free-entry-at-night-volt/3900031311346330"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Christmas Celebrations at Novotel Bengaluru",
     "image": "https://cdn-az.allevents.in/events9/banners/29866c30-fa02-11f1-b69d-b3e8e1430f26-rimg-w1200-h600-dc880808-gmir.jpg?v=1797502261",
     "startDate": "2026-12-24T19:00:00+05:30",
@@ -3161,6 +3326,162 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Countdown 2027 - New Year's Eve Celebration",
+    "image": "https://cdn-az.allevents.in/events7/banners/21584830-fae3-11f1-8e4c-6383a2c31669-rimg-w1200-h600-dc181808-gmir.jpg?v=1797598884",
+    "startDate": "2026-12-31T18:30:00+05:30",
+    "endDate": "2026-12-31T19:06:00+05:30",
+    "url": "https://allevents.in/bangalore/countdown-2027-new-years-eve-celebration/3900031319529725",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Sports N Eats: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Survey 85/2, Magadi Main Road, Behind Podar Intl School, Kodigehalli, Bengaluru, Karnataka 560091, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9705",
+        "longitude": "77.4672"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Welcome 2027 in style at Countdown 2027 - New Year`s Eve Celebration, presented by Laksha Events, Three Knots Weddings & Dinakara Kuvara Enterprises at Sports N Eats, Magadi Road, Bengaluru.A full night of celebrity guests, live music, spectacular dance performances, unlimited food and a grand firew",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2026-12-31T19:06:00+05:30",
+        "validFrom": "2026-12-18",
+        "url": "https://allevents.in/bangalore/countdown-2027-new-years-eve-celebration/3900031319529725"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Best In English Stand Up - Indiranagar",
+    "image": "https://cdn-az.allevents.in/events2/banners/a6ffe390-fb96-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dce89898-gmir.jpg?v=1797675989",
+    "startDate": "2026-12-20T18:55:00+05:30",
+    "endDate": "2026-12-20T20:25:00+05:30",
+    "url": "https://allevents.in/bangalore/best-in-english-stand-up-indiranagar/3900031325491929",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Rangasthala Auditorium: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rangoli Art Centre, M G Road Boulevard, Near Metro Station, Shivaji Nagar, Near Anil Kumble Circle, Bengaluru, Karnataka 560001, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9763",
+        "longitude": "77.6038"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Best In English Standup is organized by the English Comedy Collective of Bengaluru, with some of the most renowned and seasoned English Comedians from the Indian Stand Up Scene, most of whom are viral stars on Youtube and Instagram. With an average experience of 8 years, all the performers at this s",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-19",
+        "availabilityEnds": "2026-12-20T20:25:00+05:30",
+        "validFrom": "2026-12-19",
+        "url": "https://allevents.in/bangalore/best-in-english-stand-up-indiranagar/3900031325491929"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Neem Hakeem Khatra-e-Jaan",
+    "image": "https://cdn-az.allevents.in/events9/banners/5a492b30-fbd0-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc080808-gmir.jpg?v=1797700771",
+    "startDate": "2027-01-05T19:30:00+05:30",
+    "endDate": "2027-01-05T20:55:00+05:30",
+    "url": "https://allevents.in/bangalore/neem-hakeem-khatra-e-jaan/3900031326325831",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Ranga Shankara: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9116",
+        "longitude": "77.5871"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "What happens when a father starts behaving like a child just when his daughter is growing up? Meet Bhalla Sahab, a lovable, innocent and rather gullible man who is easily swayed by people around him and often lands himself in the most hilarious troubles! His daughter Anjali is in love with Rajat, bu",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-19",
+        "availabilityEnds": "2027-01-05T20:55:00+05:30",
+        "validFrom": "2026-12-19",
+        "url": "https://allevents.in/bangalore/neem-hakeem-khatra-e-jaan/3900031326325831"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Bangalore Biggest New Year Party - The Goa Escape",
+    "image": "https://cdn-az.allevents.in/events3/banners/3ea0b520-fbe8-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc080828-gmir.jpg?v=1797711032",
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/bangalore-biggest-new-year-party-the-goa-escape/3900031326904733",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Wild Pour: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "New Airport Road, Hennur, Main Road, Bagalur, Bengaluru, Karnataka 562149, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.1134",
+        "longitude": "77.6674"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Experience the craziest Goa-style New Year Eve party in Yelahanka, Bengaluru, with unlimited food and liquor!Presenting New Year at Wild Pour, one of Bengaluru`s biggest and most magical open-air venues, bringing you the much-hyped and trending Goa Night NYE party everyone`s talking about! One of th",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-19",
+        "availabilityEnds": "2027-01-01T00:00:00+05:30",
+        "validFrom": "2026-12-19",
+        "url": "https://allevents.in/bangalore/bangalore-biggest-new-year-party-the-goa-escape/3900031326904733"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Christmas Bash 2026",
     "image": "https://cdn-az.allevents.in/events2/banners/29641bc0-efbd-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc280808-gmir.jpg?v=1796373114",
     "startDate": "2026-12-25T20:00:00+05:30",
@@ -3322,59 +3643,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Wendy's Superhero Fans Meetup &amp; Cosplay",
-    "image": "https://cdn-az.allevents.in/events1/banners/9d5c5be0-f97d-11f1-9647-0fa87a1e5484-rimg-w1200-h675-dcf8e8c8-gmir.jpg?v=1797445333",
-    "startDate": "2026-12-19T17:00:00+05:30",
-    "endDate": "2026-12-19T20:00:00+05:30",
-    "url": "https://allevents.in/bangalore/wendys-superhero-fans-meetup-and-cosplay/4100031307492813",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "5th Block",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "5th Block, Jyoti Nivas College Rd, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9336583",
-        "longitude": "77.6155408"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Bengaluru, it’s time to assemble!Wendy’s India, co-powered by Coca-Cola, is bringing the superhero fandom together for an epic evening of unlimited tasty burgers, crispy fries, Coca-Cola and all things superheroes at its newest outlet in Koramangala.From legendary superhero rivalries and heated fan",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-16",
-        "availabilityEnds": "2026-12-19T20:00:00+05:30",
-        "validFrom": "2026-12-16",
-        "lowPrice": "199.00",
-        "highPrice": "199.00",
-        "price": "199.00",
-        "url": "https://allevents.in/bangalore/wendys-superhero-fans-meetup-and-cosplay/4100031307492813"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/SoldOut",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-16",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-16",
-        "url": "https://allevents.in/bangalore/wendys-superhero-fans-meetup-and-cosplay/4100031307492813",
-        "price": "199.00",
-        "name": "Regular Ticket"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "An Asian Send-Off To The Year",
     "image": "https://cdn-az.allevents.in/events1/banners/5ef86b10-fa12-11f1-b69d-b3e8e1430f26-rimg-w1200-h675-dc480808-gmir.jpg?v=1797509223",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -3433,6 +3701,171 @@
         "url": "https://allevents.in/bangalore/an-asian-send-off-to-the-year/4100031313518403",
         "price": "11800.00",
         "name": "Adult Ticket"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Festival",
+    "name": "Wonderwild 2027- the family day",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b251ad1871f4.jpg",
+    "startDate": "2027-01-01T09:00:00+05:30",
+    "endDate": "2027-01-01T17:00:00+05:30",
+    "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Legends Cricket ground 2, Kachamaranahalli, Halasahalli Thippasandra, Bengaluru, Karnataka, India",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Legends Cricket ground 2, Kachamaranahalli, Halasahalli Thippasandra, Bengaluru, Karnataka, India 560087",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.8990579",
+        "longitude": "77.7379643"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Step into the wildest way to welcome 2027! TAARA Events, in association with F&B Partner Yutori Grounds, presents Wonder Wild 2027 – The Great Family Day, a full-day New Year celebration and family carnival at Legends Cricket Ground 2, Bengaluru.Designed for families, couples, kids, and groups of fr",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T17:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "lowPrice": "499.00",
+        "highPrice": "19999.00",
+        "price": "499.00",
+        "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T17:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "price": "499.00",
+        "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132",
+        "availability": "https://schema.org/InStock",
+        "name": "Below 5 Years(EARLY BIRD)"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T17:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "price": "999.00",
+        "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132",
+        "availability": "https://schema.org/InStock",
+        "name": "5 to 12 Years(EARLY BIRD)"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T17:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "price": "2499.00",
+        "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132",
+        "availability": "https://schema.org/InStock",
+        "name": "12+ Years(EARLY BIRD)"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T17:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "price": "4499.00",
+        "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132",
+        "availability": "https://schema.org/InStock",
+        "name": "Couple(EARLY BIRD)"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T17:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "price": "19999.00",
+        "url": "https://allevents.in/bangalore/wonderwild-2027-the-family-day-tickets/80003138648132",
+        "availability": "https://schema.org/InStock",
+        "name": "Group of 10"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "TAARA Events ",
+        "url": "https://allevents.in/org/taara-events/28613722"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Big Bash 2027 – New Year’s Eve Celebrations at Eagleton The Golf Resort",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b2519052d39d.jpg",
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Eagleton The Golf Resort",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "off Bangalore - Mysore Highway, Shyanamangala Cross, Bidadi, Mysore Rd, Shyanumangala, Karnataka 562109, India",
+        "postalCode": "562109",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.7979759",
+        "longitude": "77.4127733"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "EVENT DESCRIPTION:Step into an evening of grandeur, glamour, and high-energy entertainment at The Big Bash 2027, the flagship New Year Eve gala at Eagleton - The Golf Resort. Set against a stunning poolside backdrop, this celebration brings together live music, gourmet dining, and festive extravagan",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T01:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "lowPrice": "5999.00",
+        "highPrice": "5999.00",
+        "price": "5999.00",
+        "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-18",
+        "availabilityEnds": "2027-01-01T01:00:00+05:30",
+        "validFrom": "2026-12-18",
+        "price": "5999.00",
+        "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993",
+        "availability": "https://schema.org/InStock",
+        "name": "Entry For Couples"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Eagleton - The Golf Resort",
+        "url": "https://allevents.in/org/eagleton-the-golf-resort/23605094"
       }
     ]
   },
@@ -3570,34 +4003,6 @@
         "description": "Organized by The Tatami CenterAuthentic Kyoto tatami master | Live full-mat crafting | Hands-on wreath & coaster workshops | Traditional tools display | Demon Slayer costume photo corner | Free entry, drop-in anytimeContact: ammogh.kv@gmail.com | mu.masahito@gmail.com | +91 89510 28121 | +81 90427 89258"
       }
     ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "A Very Merry 3D Christmas",
-    "image": "https://cdn-az.allevents.in/events1/banners/544c49c0-ec84-11f1-8327-ff1fab342f7a-rimg-w1200-h1200-dcf8e8d8-gmir.png?v=1796018852",
-    "startDate": "2026-12-19T14:00:00+00:00",
-    "endDate": "2026-12-19T17:00:00+00:00",
-    "url": "https://allevents.in/bengaluru/a-very-merry-3d-christmas/4700031172691232",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "name": "Bengaluru, India",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.97712949037",
-        "longitude": "77.642050886679"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "A Very Merry 3D Christmas 🎄\n\nA hands-on 3D printing workshop & Christmas party\n\nBengaluru’s in sweater weather, the rum cake is out, and we’re firing up the 3D printer.\n\nJoin Paper Crane Lab, AI Collective Bengaluru and Women in Product Marketing for a cosy Christmas get-together where you’ll design"
   },
   {
     "@context": "https://schema.org",
