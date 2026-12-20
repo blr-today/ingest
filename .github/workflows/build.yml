@@ -28,8 +28,8 @@ jobs:
       contents: write
     name: Update data
     outputs:
-      built: ${{ steps.upload.outputs.artifact-id != '' }}
-      artifact-url: ${{ steps.upload.outputs.artifact-url }}
+      built: ${{ (steps.upload.outputs.artifact-id || steps.upload-retry.outputs.artifact-id) != '' }}
+      artifact-url: ${{ steps.upload.outputs.artifact-url || steps.upload-retry.outputs.artifact-url }}
     runs-on: ${{ fromJSON(inputs.runs-on) }}
     steps:
     # This needs to come before the checkout, since checkout depends on git
@@ -168,6 +168,7 @@ jobs:
     - name: Upload Artifacts
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       id: upload
+      continue-on-error: true
       with:
         name: events-db
         path: |
@@ -177,12 +178,24 @@ jobs:
         retention-days: ${{ github.ref == 'refs/heads/main' && 1 || 7 }}
         overwrite: true
 
+    - name: Retry upload artifacts
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      id: upload-retry
+      if: steps.upload.outcome == 'failure'
+      with:
+        name: events-db
+        path: |
+          events.db
+        if-no-files-found: error
+        retention-days: ${{ github.ref == 'refs/heads/main' && 1 || 7 }}
+        overwrite: true
+
     # Commit back some data so we can keep track of diffs, on main only
     - name: Commit
       if: github.ref == 'refs/heads/main'
       env:
         GH_TOKEN: ${{ github.token }}
-        ARTIFACT_URL: ${{ steps.upload.outputs.artifact-url }}
+        ARTIFACT_URL: ${{ steps.upload.outputs.artifact-url || steps.upload-retry.outputs.artifact-url }}
         RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       run: |
         git add --ignore-removal --update out/
