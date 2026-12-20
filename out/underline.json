@@ -72,7 +72,25 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "PowerPoint Roulette by Improv Lore",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 399,
+      "offerCount": 1,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-27T15:00:00.000Z",
+          "name": "Regular Ticket",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/powerpoint-roulette-by-improv-lore-may1-2026-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/powerpoint-roulette-by-improv-lore-may1-2026-buy-tickets"
+    },
     "sameAs": [
       "https://district.in/powerpoint-roulette-by-improv-lore-may1-2026/event"
     ],
@@ -112,7 +130,34 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "The Hunger Games (rerun) by Tasty Trivia",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 499,
+      "lowPrice": 449,
+      "offerCount": 2,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-25T17:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 449,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-25T17:30:00.000Z",
+          "name": "Walk-in",
+          "price": 499,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/the-hunger-games-by-tasty-trivia-apr11-2026/event"
     ],
@@ -152,7 +197,34 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "The Silliest Show Tonight by Improv Lore",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 249,
+      "lowPrice": 199,
+      "offerCount": 2,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-25T15:30:00.000Z",
+          "name": "Early Bird",
+          "price": 199,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/the-silliest-show-tonight-by-improv-lore-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-25T17:00:00.000Z",
+          "name": "Regular Ticket",
+          "price": 249,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/the-silliest-show-tonight-by-improv-lore-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/the-silliest-show-tonight-by-improv-lore-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/the-silliest-show-tonight-by-improv-lore/event"
     ],
@@ -192,7 +264,43 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "Jigsaw Junkies by Playful Pursuits",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 449,
+      "lowPrice": 349,
+      "offerCount": 3,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/SoldOut",
+          "availabilityEnds": "2026-12-25T08:30:00.000Z",
+          "name": "Early Bird",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-25T08:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-25T13:30:00.000Z",
+          "name": "Late Bird Ticket",
+          "price": 449,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/jigsaw-junkies-by-playful-pursuits/event",
       "https://playfulpursuits.in/chat"
@@ -233,7 +341,43 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "Tabletop Thursday with ReRoll Board Games",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 299,
+      "offerCount": 3,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-24T13:30:00.000Z",
+          "name": "Early Bird ",
+          "price": 299,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-24T13:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-24T17:30:00.000Z",
+          "name": "Walk-In",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/tabletop-thursday-with-reroll-board-games/event"
     ],
@@ -273,7 +417,25 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "Make Friends with the Stage: Open Stage Jam by Improv Lore",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 499,
+      "lowPrice": 499,
+      "offerCount": 1,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-23T16:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 499,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026-buy-tickets"
+    },
     "sameAs": [
       "https://district.in/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026/event"
     ],
@@ -313,7 +475,43 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "Bangalore Puzzle Pals with Playful Pursuits",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 299,
+      "offerCount": 3,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/SoldOut",
+          "availabilityEnds": "2026-12-21T13:00:00.000Z",
+          "name": "Early Bird",
+          "price": 299,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/SoldOut",
+          "availabilityEnds": "2026-12-21T13:00:00.000Z",
+          "name": "Regular Ticket",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-21T17:00:00.000Z",
+          "name": "Walk-in",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/bangalore-puzzle-pals-with-playful-pursuits/event"
     ],
@@ -353,7 +551,25 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "And Then?: An Improv Show by Improv Lore",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 399,
+      "offerCount": 1,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-20T15:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/and-then-an-improv-show-by-improv-lore-jul26-2026-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/and-then-an-improv-show-by-improv-lore-jul26-2026-buy-tickets"
+    },
     "sameAs": [
       "https://district.in/and-then-an-improv-show-by-improv-lore-jul26-2026/event"
     ],
