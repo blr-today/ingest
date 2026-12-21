@@ -23,7 +23,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 33,
+    "remainingAttendeeCapacity": 27,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -270,7 +270,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 70,
-    "remainingAttendeeCapacity": 68,
+    "remainingAttendeeCapacity": 67,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -360,7 +360,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 180,
-    "remainingAttendeeCapacity": 91,
+    "remainingAttendeeCapacity": 88,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -454,7 +454,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 180,
-    "remainingAttendeeCapacity": 105,
+    "remainingAttendeeCapacity": 104,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2168,7 +2168,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 804,
+    "remainingAttendeeCapacity": 794,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2213,7 +2213,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 804,
+    "remainingAttendeeCapacity": 794,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2258,7 +2258,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 804,
+    "remainingAttendeeCapacity": 794,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3008,7 +3008,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 194,
+    "remainingAttendeeCapacity": 190,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -3103,7 +3103,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 39,
+    "remainingAttendeeCapacity": 38,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3246,7 +3246,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 88,
+    "remainingAttendeeCapacity": 87,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3806,7 +3806,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 93,
+    "remainingAttendeeCapacity": 92,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3992,7 +3992,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 14,
-    "remainingAttendeeCapacity": 6,
+    "remainingAttendeeCapacity": 4,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4010,51 +4010,6 @@
     "url": "https://urbanaut.app/spot/nerd-out-with-ganga-the-christmas-history-pour",
     "keywords": [
       "Food & drink",
-      "COURTYARD",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Movie Under The Stars - The Holiday (2006)",
-    "description": "About the movie:The Holiday follows Iris (Kate Winslet) and Amanda (Cameron Diaz), two women on opposite sides of the Atlantic looking to escape their romantic troubles. An impulsive Christmas house swap takes Iris to sunny Los Angeles and Amanda to a charming countryside cottage in Surrey. What begins as an escape turns into an unexpected journey of friendship, self-discovery and new romance. Filled with warmth, humour and festive charm, The Holiday is a timeless Christmas favourite about finding love when you least expect it.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/45F57BE885E8458A9221C2902232E0F0_converted_webp.webp"
-    ],
-    "startDate": "2026-12-24T20:00:00+05:30",
-    "endDate": "2026-12-24T22:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Courtyard",
-      "address": "105, Kengal Hanumanthaiah Rd, opp. Corporation Bank, Raja Ram Mohanroy Extension, Shanti Nagar, Bengaluru, Karnataka 560027, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9584305,
-        "longitude": 77.59289509999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 1,
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2950.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Courtyard",
-      "description": "COURTYARD is a gathering of ideas and experiences in  the heart of Bangalore. We are an open space for curated  culinary, cultural and creative exchanges, in any form they  choose to take",
-      "url": "https://urbanaut.app/partner/courtyard",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/gn2bb9hgso-1701340813979cycircularlogoblack01png.png"
-    },
-    "url": "https://urbanaut.app/spot/now-showing-at-wip-the-holiday-2006",
-    "keywords": [
-      "Leisure",
       "COURTYARD",
       "URBANAUT"
     ]
@@ -4277,12 +4232,12 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
+    "maximumAttendeeCapacity": 60,
+    "remainingAttendeeCapacity": 60,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": 3149.0,
+      "price": 4723.0,
       "availability": "LimitedAvailability",
       "priceCurrency": "INR"
     },
@@ -4587,7 +4542,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 150,
-    "remainingAttendeeCapacity": 59,
+    "remainingAttendeeCapacity": 55,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4630,7 +4585,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 410,
+    "remainingAttendeeCapacity": 409,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5000,7 +4955,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 12,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -5072,6 +5027,51 @@
       "Leisure",
       "Premium",
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "✩ The Ultimate Christmas Bar Crawl ✩",
+    "description": "5 bars. Festive drinks. 1 party bus. A whole lot of Christmas cheer!Because one day of Christmas is just not enough!BLR Crawl Club, an initiative by The Drawing Room Club in collaboration with The Locatr, presents the ultimate feel-good Christmas bar crawl, hosted by Ashish, Palak & Shweta.For our last crawl of the year, we're going bigger, merrier and a whole lot more festive. We're taking you to Indiranagar's most fun nightlife spots for an evening of festive drinks, great music, Christmas games and even better company.And the best part? We're bringing a party bus along! Think singalongs, festive shenanigans and a party on wheels that keeps the celebrations going between bars.Whether you're new to Bengaluru, looking to expand your social circle or simply want to make the most of the festive season, this is your excuse to dress up, let loose and end the year on a high note.Come solo or bring your favourite people. We've got an entire evening of festive fun planned for you!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/7527BE15D9544E118935915F55DD8127_converted_webp.webp"
+    ],
+    "startDate": "2026-12-26T18:00:00+05:30",
+    "endDate": "2026-12-26T21:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Indiranagar, Bengaluru, Karnataka, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9783692,
+        "longitude": 77.6408356
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 30,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 2999.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Drawing Room",
+      "description": "Welcome to The Drawing Room, a delightful gathering of art lovers, travel enthusiasts and wellness seekers. Here, we share experiences and embark on journeys together.",
+      "url": "https://urbanaut.app/partner/thedrawingroom",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/3AB69D423A3741E4B6FEF64317072F8B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/the-ultimate-christmas-bar-crawl",
+    "keywords": [
+      "Local",
+      "Festival",
       "URBANAUT"
     ]
   }
