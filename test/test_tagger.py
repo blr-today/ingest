@@ -30,7 +30,7 @@ REPLIES = {
         0.8,
     ),
     "Horn OK Quiz | India-Themed Trivia Game Show by Tasty Trivia": (
-        {"GAMES/QUIZ": 0.95, "EXPO": 0.7},
+        {"GAMES/QUIZ": 0.95, "EXPO": 0.8},
         "SocialEvent",
         0.4,
     ),
@@ -202,7 +202,7 @@ def test_thresholds():
     assert jev_tags(
         {"ART-CRAFT/POTTERY": 0.69, "ART-CRAFT/PAINTING": 0.5, "NOPE": 1, "@type": ["Event", 1]}
     ) == {"ART-CRAFT/PAINTING"}
-    assert not jev_tags({"ART-CRAFT/KINTSUGI": 1})
+    assert not jev_tags({"ART-CRAFT/KINTSUGI": 1, "EXPO": 0.7})
     assert jev_type({"@type": ["EducationEvent", 0.5]}) == "EducationEvent"
     assert jev_type({"@type": ["EducationEvent", 0.4]}) is None
     assert jev_type({"@type": ["Event", 0.9]}) is None

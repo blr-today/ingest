@@ -387,7 +387,7 @@ def test_clef_goes_through_openrouter(monkeypatch):
     monkeypatch.setenv("OPENROUTER_API_KEY", "key")
     config = jev.clef()._config
     assert config.base_url == "https://openrouter.ai/api"
-    assert config.default_model == "cloudflare/clef"
+    assert config.default_model == "cloudflare/clef-flash"
     assert jev.enabled()
 
 

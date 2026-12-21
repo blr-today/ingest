@@ -1,5 +1,5 @@
 # Bump VERSION whenever a tag or question changes, so cached answers are asked again
-VERSION = 8
+VERSION = 9
 
 # Watching, listening or tasting, versus doing it yourself
 WATCH, DO = "experiential", "participatory"
@@ -270,7 +270,8 @@ def with_parents(tags):
 QUESTIONS = {tag: q for tag, (_, q) in TAGS.items() if q}
 
 
-# Tuned on eight weeks of events against hand labels; every other tag uses 0.5
+# Tuned on eight weeks of events against hand labels, then checked against Clef Flash;
+# every other tag uses 0.5
 THRESHOLDS = {
     "ART-CRAFT": 0.7,
     "ART-CRAFT/POTTERY": 0.7,
@@ -283,6 +284,8 @@ THRESHOLDS = {
     "MOVIE-SCREENING": 0.8,
     "GAMES/PUZZLES": 0.7,
     "FITNESS": 0.85,
+    # Clef Flash is less sure of dancing than Clef was
+    "DANCING": 0.3,
     "FITNESS/TEAM-SPORTS": 0.8,
     "OUTDOORS/NATURE-WALK": 0.75,
     "TASTING/FOOD": 0.3,
@@ -295,7 +298,8 @@ THRESHOLDS = {
     "BUSINESS/SKILLS": 0.7,
     "COUPLES": 0.7,
     # Demoting tags hide events, so they need more certainty
-    "EXPO": 0.6,
+    # Clef Flash calls craft markets expos below this
+    "EXPO": 0.75,
 }
 
 # Asked of every event, but only fills a missing or plain Event type

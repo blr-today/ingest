@@ -25,11 +25,12 @@ def enabled():
 
 
 def clef():
-    # Cloudflare's Clef answers System One questions through OpenRouter
+    # Clef Flash answers System One questions through OpenRouter, at a fifth of Clef's price
     return TypeSafeClient(
         api_key=os.environ.get(KEY),
         base_url="https://openrouter.ai/api",
-        model="cloudflare/clef",
+        model="cloudflare/clef-flash",
+        timeout=30,
     )
 
 
