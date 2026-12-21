@@ -209,17 +209,22 @@ def by_jev(events):
     todo = {url: event for url, event in events.items() if url not in cached}
     log.info("%d events cached, %d to ask", len(events) - len(todo), len(todo))
     if todo and enabled():
+        failed = 0
         with clef() as client, ThreadPoolExecutor(8) as pool:
             for url, nouls in zip(
                 todo, pool.map(lambda e: ask(client, e), todo.values())
             ):
-                if nouls:
-                    cached[url] = nouls
-                    db.execute(
-                        "INSERT OR REPLACE INTO answers VALUES (?, ?, ?)",
-                        (url, VERSION, json.dumps(nouls)),
-                    )
+                if not nouls:
+                    failed += 1
+                    continue
+                cached[url] = nouls
+                db.execute(
+                    "INSERT OR REPLACE INTO answers VALUES (?, ?, ?)",
+                    (url, VERSION, json.dumps(nouls)),
+                )
         db.commit()
+        if failed:
+            print(f"::warning title=Jev tagger::{failed} of {len(todo)} events got no answers")
     return {url: answers for url, answers in cached.items() if url in events}
 
 

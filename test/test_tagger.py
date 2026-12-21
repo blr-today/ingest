@@ -240,9 +240,10 @@ def test_merge_takes_answers_other_runners_paid_for(jev, tmp_path, monkeypatch):
     assert restore.activities(str(tmp_path / "none")) == "no answers"
 
 
-def test_failed_calls_are_retried(jev):
+def test_failed_calls_are_retried(jev, capsys):
     url, event = ROWS[5]
     assert by_jev({url: event}) == {}
+    assert "::warning title=Jev tagger::1 of 1 events" in capsys.readouterr().out
     assert by_jev({url: event}) == {}
     assert jev.asked == [event["name"]] * 2
 
