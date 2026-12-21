@@ -96,8 +96,24 @@ jobs:
     if: ${{ !cancelled() && (needs.update.outputs.built == 'true' || needs.fallback.result == 'success') }}
     runs-on: ubuntu-26.04
     name: Publish Website
+    timeout-minutes: 30
     steps:
       - name: trigger build on netlify
-        run: curl -X POST -d '{}' "https://api.netlify.com/build_hooks/${BUILD_HOOK_SECRET}"
+        run: |
+          echo "TRIGGERED=$(date +%s)" >> "$GITHUB_ENV"
+          curl --fail-with-body -sS -X POST -d '{}' "https://api.netlify.com/build_hooks/${BUILD_HOOK_SECRET}"
         env:
           BUILD_HOOK_SECRET: ${{secrets.NETLIFY_BUILD_HOOK_SECRET}}
+      # Netlify shows failed builds only on its dashboard, so wait for the live site to change
+      - name: Wait for blr.today to rebuild
+        run: |
+          for i in $(seq 1 50); do
+            built=$(curl -fsS "https://blr.today/metrics?run=${GITHUB_RUN_ID}-$i" | awk '/^site_build_timestamp_seconds/ {print $2}') || true
+            if [ -n "$built" ] && [ "$built" -ge "$TRIGGERED" ]; then
+              echo "blr.today rebuilt at $(date -ud "@$built")"
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "::error::blr.today was not rebuilt in 25 minutes, see https://app.netlify.com/projects/blr-today/deploys"
+          exit 1
