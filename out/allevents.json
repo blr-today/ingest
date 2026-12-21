@@ -2379,6 +2379,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Insecure by Gokul Kumar",
+    "image": "https://cdn-az.allevents.in/events5/banners/5a53e400-f606-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080808-gmir.jpg?v=1797064257",
+    "startDate": "2027-01-09T19:00:00+05:30",
+    "endDate": "2027-01-09T20:30:00+05:30",
+    "url": "https://allevents.in/bangalore/insecure-by-gokul-kumar/3900031277994157",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "The Comedy Theatre, Indiranagar: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3rd floor, 950, Bayt Towers, 12th Main Road, HAL, Indiranagar, Bengaluru, Karnataka 560008, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9701",
+        "longitude": "77.6393"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Insecure is Gokul Kumar s latest comedy hour. New tour with new jokes.This show is about confidence, or rather the lack of it and all the stories that display his insecurities! He is touring the country with his new hour, so come experience the funny LIVE!",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-12",
+        "availabilityEnds": "2027-01-09T20:30:00+05:30",
+        "validFrom": "2026-12-12",
+        "url": "https://allevents.in/bangalore/insecure-by-gokul-kumar/3900031277994157"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Chapter 27 : The Yard New Year Carnival",
     "image": "https://cdn-az.allevents.in/events8/banners/32434ef0-fbcf-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc080808-gmir.jpg?v=1797700274",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -2692,6 +2731,84 @@
         "availabilityEnds": "2026-12-25T16:00:00+05:30",
         "validFrom": "2026-12-15",
         "url": "https://allevents.in/bangalore/christmas-brunch-a-festive-affair-at-shiro/3900031298879818"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Bhajan Clubbing - The Band Sumiran",
+    "image": "https://cdn-az.allevents.in/events1/banners/c6aa39d0-f8c0-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dc080838-gmir.jpg?v=1797364227",
+    "startDate": "2027-01-09T18:30:00+05:30",
+    "endDate": "2027-01-09T21:00:00+05:30",
+    "url": "https://allevents.in/bangalore/bhajan-clubbing-the-band-sumiran/3900031299915028",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Samarthanam Auditorium-TheatreNama: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "CA: 39, 16th Main Road, 15th Cross Road, Sector 4, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9149",
+        "longitude": "77.6415"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Bangalore, get ready for Bhajan Clubbing with The Band Sumiran featuring Bijli, live as part of the All India Tour. Sing along to your favourite bhajans, clap to the beat of live drums, guitar, keys and flute, and join the whole room in chanting Radha Naam. Bring your friends and family and book you",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-15",
+        "availabilityEnds": "2027-01-09T21:00:00+05:30",
+        "validFrom": "2026-12-15",
+        "url": "https://allevents.in/bangalore/bhajan-clubbing-the-band-sumiran/3900031299915028"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Radhe Radhe - Stand Up Solo by Rahul Robin",
+    "image": "https://cdn-az.allevents.in/events4/banners/c77b5000-f8c1-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dcf8f8e8-gmir.jpg?v=1797364658",
+    "startDate": "2027-01-03T19:00:00+05:30",
+    "endDate": "2027-01-03T20:30:00+05:30",
+    "url": "https://allevents.in/bangalore/radhe-radhe-stand-up-solo-by-rahul-robin/3900031299928138",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Comedy Square: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "219, 9th main, 15th Cross Road, 6th sector, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9132",
+        "longitude": "77.6352"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Event OverviewPrepare your funny bone for an absolute rollercoaster ride of laughter as Rahul Robin, the brilliant comedic sensation who skyrocketed to internet fame with his massively viral video \"Radhe Radhe\", takes center stage in his highly anticipated solo stand-up comedy show!This performance",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-15",
+        "availabilityEnds": "2027-01-03T20:30:00+05:30",
+        "validFrom": "2026-12-15",
+        "url": "https://allevents.in/bangalore/radhe-radhe-stand-up-solo-by-rahul-robin/3900031299928138"
       }
     ]
   },
@@ -3244,6 +3361,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Midnight Madness 2027 At Queen Club Koramangala",
+    "image": "https://cdn-az.allevents.in/events10/banners/108ee980-fc84-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc380808-gmir.jpg?v=1797777956",
+    "startDate": "2026-12-31T20:30:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/midnight-madness-2027-at-queen-club-koramangala/3900031334443857",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Queen - The Club: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "105, 1st A cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9345",
+        "longitude": "77.6162"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready to unleash the madness as QUEEN brings you an electrifying New Year`s Eve celebration!Step into a world of glamour, music and unforgettable nightlife. Experience an explosive night featuring premium food and beverages, spectacular belly dance performances, pulsating DJ beats and a high-ene",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": "2027-01-01T00:00:00+05:30",
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/midnight-madness-2027-at-queen-club-koramangala/3900031334443857"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Christmas Bash 2026",
     "image": "https://cdn-az.allevents.in/events2/banners/29641bc0-efbd-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc280808-gmir.jpg?v=1796373114",
     "startDate": "2026-12-25T20:00:00+05:30",
@@ -3543,84 +3699,250 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "name": "Super Star South -",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6af6e6767fe97.jpg",
-    "startDate": "2026-12-12T21:00:00+05:30",
-    "endDate": "2026-12-13T00:00:00+05:30",
-    "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
+    "@type": "SportsEvent",
+    "name": "MG ISL 2026-27",
+    "image": "https://cdn-az.allevents.in/events9/banners/5a536d80-fc56-11f1-baab-9be2dea46ec2-rimg-w1200-h675-dcf8f8f8-gmir.jpg?v=1797758323",
+    "startDate": "2026-12-22T17:00:00+05:30",
+    "endDate": "2026-12-22T19:00:00+05:30",
+    "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Boche Club - Brigade Road",
+      "name": "Sri Kanteerava Stadium",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Level 4, EVA Mall, Brigade Rd, Ashok Nagar, Bengaluru, Karnataka 560025, India",
-        "postalCode": "560025",
+        "streetAddress": "23, Fort Rd, near by kanteerava stadium, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560027, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9709371",
-        "longitude": "77.6072212"
+        "latitude": "12.9696087",
+        "longitude": "77.5934928"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "✨ Get ready for an unforgettable night of music and celebration at Super Star South! This is a special DJ night concert dedicated to all the Rajini fans out there, celebrating a phenomenal 75 years of being Rajinified, as well as honoring the amazing VDJ Andy's 50th milestone. It’s a night to dance,",
+    "description": "Bengaluru FC lock horns with Punjab FC at the iconic Sree Kanteerava Stadium, and this one has all the makings of a thriller. The Blues feed off the roar of the West Block, while Punjab FC arrive as the league's fearless troublemakers, never afraid to rattle the giants and steal the spotlight. High",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": "2026-12-22T19:00:00+05:30",
+        "validFrom": "2026-12-20",
+        "lowPrice": "99.00",
+        "highPrice": "7499.00",
+        "price": "99.00",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "1349.00",
+        "name": "VIP A"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "1049.00",
+        "name": "VIP B"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "499.00",
+        "name": "West Block A"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "499.00",
+        "name": "West Platinum Stand"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "249.00",
+        "name": "Century Real Estate Stand"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "249.00",
+        "name": "East Lower B"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "349.00",
+        "name": "PUMA Stand"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "349.00",
+        "name": "White Gold Stand"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "99.00",
+        "name": "North Upper"
+      },
+      {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-20",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-20",
+        "url": "https://allevents.in/bangalore/mg-isl-2026-27/4100031330753544",
+        "price": "7499.00",
+        "name": "JSW VVIP Box"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Dj Curl Pre New year India Tour",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b17e16fbdc47.jpg",
+    "startDate": "2026-12-26T19:00:00+05:30",
+    "endDate": "2026-12-27T01:00:00+05:30",
+    "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India, Bangalore, India",
+        "postalCode": "560095",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9340421",
+        "longitude": "77.6156348"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready to kick off the holiday season in style! Join us for the electrifying Dj Curl Pre New Year India Tour in the heart of Bengaluru. This is not just an event; it’s an experience filled with the best south banger music that'll keep you dancing all night long!   🎉 Date: 26th December 2026  🕖 Ti",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "INR",
         "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "availabilityEnds": "2026-12-27T01:00:00+05:30",
         "validFrom": "2026-11-11",
-        "lowPrice": "299.00",
-        "highPrice": "549.00",
-        "price": "299.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613"
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895"
       },
       {
         "@type": "Offer",
         "priceCurrency": "INR",
         "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
+        "availabilityEnds": "2026-12-27T01:00:00+05:30",
         "validFrom": "2026-11-11",
-        "price": "299.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
         "availability": "https://schema.org/InStock",
-        "name": "Early Bird Ladies "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "399.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Bird stags "
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-13T00:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "549.00",
-        "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
-        "availability": "https://schema.org/InStock",
-        "name": "Early Couple entry "
+        "name": "Party Peoples Guest List 🥂"
       }
     ],
     "organizer": [
       {
         "@type": "Organization",
-        "name": "Trisha Anand",
-        "url": "https://allevents.in/org/trisha-anand/25326442"
+        "name": "Party Peoples ",
+        "url": "https://allevents.in/org/party-peoples/28071943"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Christmas on the Coast – Mangalore &amp; Udupi from Bengaluru",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b201215ba277.jpg",
+    "startDate": "2026-12-24T22:00:00+05:30",
+    "endDate": "2026-12-28T06:30:00+05:30",
+    "url": "https://allevents.in/bangalore/christmas-on-the-coast-mangalore-and-udupi-from-bengaluru/80006057990925",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru pickup points",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Multiple Bengaluru pickup points; exact pickup details shared with booked travelers.",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0228169",
+        "longitude": "77.6521034"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Spend Christmas on the Karnataka coast with Away Olé. Join a small group from Bengaluru for three days and two nights in Mangalore and Udupi, with beaches, mangrove kayaking, St Mary’s Island and a beginner surf lesson.Dates: 24–28 December 2026. Depart Bengaluru between 10 and 11 PM; return around",
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Away Ol",
+        "url": "https://allevents.in/org/away-olé/28599351",
+        "description": "Away Olé is a Bengaluru-based group travel company organizing trips across Karnataka. Join us for coastal escapes, shared adventures and time away with new people. Explore our upcoming trips, itinerary, prices and direct booking at https://awayole.in."
       }
     ]
   },
@@ -3817,6 +4139,68 @@
         "name": "The Tatami Center",
         "url": "https://allevents.in/org/the-tatami-center/27155683",
         "description": "Organized by The Tatami CenterAuthentic Kyoto tatami master | Live full-mat crafting | Hands-on wreath & coaster workshops | Traditional tools display | Demon Slayer costume photo corner | Free entry, drop-in anytimeContact: ammogh.kv@gmail.com | mu.masahito@gmail.com | +91 89510 28121 | +81 90427 89258"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "North Bengaluru Startups Meetup by CEDAT",
+    "image": "https://cdn-az.allevents.in/events8/banners/ae6adfb359e4d08a6ed20041f2c30178ba92993d94087fee38265fd6deb17663-rimg-w1200-h900-dcf8f8f8-gmir.jpg?v=1796620984",
+    "startDate": "2027-01-08T18:00:00+05:30",
+    "endDate": "2027-01-08T20:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/north-bengaluru-startups-meetup-by-cedat/100002005767324060",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Cortis Medtech Pvt.Ltd",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "36 14th Main Road",
+        "postalCode": "560092",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0587118",
+        "longitude": "77.5923206"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "North Bengaluru Startups Circle is a gathering for people who are creating, building, and growing businesses.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-07",
+        "availabilityEnds": "2027-01-08T20:00:00+05:30",
+        "validFrom": "2026-12-07",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/north-bengaluru-startups-meetup-by-cedat/100002005767324060"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-07",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-07",
+        "url": "https://allevents.in/bengaluru/north-bengaluru-startups-meetup-by-cedat/100002005767324060",
+        "price": 0,
+        "name": "North Bengaluru Startups Meetup by CEDAT"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "CEDAT",
+        "url": "https://allevents.in/org/cedat/25486355",
+        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
       }
     ]
   },
