@@ -7,7 +7,7 @@ import sys
 from src.common import bookmyshow
 from src.sources import district
 
-USAGE = "Usage: python -m src.common.restore bms|district <folder>"
+USAGE = "Usage: python -m src.common.restore bms|district|activities <folder>"
 
 
 def stamp(path, key):
@@ -50,8 +50,18 @@ def pages(source):
     return f"pages {'taken' if taken else 'kept'}"
 
 
+def activities(source):
+    # Imported here, since the tagger sets up logging for the whole process
+    from src import tagger
+
+    path = os.path.join(source, tagger.CACHE.name)
+    if not os.path.isfile(path):
+        return "no answers"
+    return f"{tagger.merge(path)} answers taken"
+
+
 if __name__ == "__main__":
-    merge = {"bms": bms, "district": pages}
+    merge = {"bms": bms, "district": pages, "activities": activities}
     if len(sys.argv) != 3 or sys.argv[1] not in merge:
         sys.exit(USAGE)
     if os.path.isdir(sys.argv[2]):

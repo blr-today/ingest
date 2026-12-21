@@ -174,11 +174,32 @@ def ask(client, event):
     return answers | {"@type": [kind.choice, kind.confidence]}
 
 
-def by_jev(events):
+def connect():
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(CACHE)
     db.execute(
         "CREATE TABLE IF NOT EXISTS answers (url TEXT PRIMARY KEY, version INTEGER, nouls TEXT)"
     )
+    return db
+
+
+def merge(path):
+    """Copies the current answers another runner has and we lack, and returns how many"""
+    db = connect()
+    db.execute("ATTACH DATABASE ? AS theirs", (str(path),))
+    taken = db.execute(
+        "INSERT OR REPLACE INTO answers SELECT t.url, t.version, t.nouls FROM theirs.answers t"
+        " LEFT JOIN answers m ON m.url = t.url AND m.version = t.version"
+        " WHERE t.version = ? AND m.url IS NULL",
+        (VERSION,),
+    ).rowcount
+    db.commit()
+    db.close()
+    return taken
+
+
+def by_jev(events):
+    db = connect()
     cached = {
         u: json.loads(n)
         for u, n in db.execute(

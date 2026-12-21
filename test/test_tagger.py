@@ -7,6 +7,7 @@ import pytest
 from typesafe_sdk import TypeSafeError
 
 from src import tagger
+from src.common import restore
 from src.common.activities import EXCLUDE, QUESTIONS, TAGS, THRESHOLDS, VERSION, with_parents
 from src.tagger import (
     RULES,
@@ -218,6 +219,25 @@ def test_answers_are_cached(jev):
     db.commit()
     by_jev(events)
     assert len(jev.asked) == 6
+
+
+def test_merge_takes_answers_other_runners_paid_for(jev, tmp_path, monkeypatch):
+    theirs = tmp_path / "theirs" / tagger.CACHE.name
+    monkeypatch.setattr(tagger, "CACHE", theirs)
+    by_jev({u: e for u, e in (ROWS[0], ROWS[1])})
+    db = sqlite3.connect(theirs)
+    db.execute("INSERT INTO answers VALUES ('https://old', ?, '{}')", (VERSION - 1,))
+    db.execute("UPDATE answers SET nouls = '{\"theirs\": 1}' WHERE url = ?", (ROWS[1][0],))
+    db.commit()
+    monkeypatch.setattr(tagger, "CACHE", tmp_path / "mine" / tagger.CACHE.name)
+    by_jev({ROWS[1][0]: ROWS[1][1]})
+    assert tagger.merge(theirs) == 1
+    assert tagger.merge(theirs) == 0
+    events = {u: e for u, e in (ROWS[0], ROWS[1])}
+    assert by_jev(events)[ROWS[1][0]] != {"theirs": 1}
+    assert set(by_jev(events)) == set(events) and len(jev.asked) == 3
+    assert restore.activities(str(theirs.parent)) == "0 answers taken"
+    assert restore.activities(str(tmp_path / "none")) == "no answers"
 
 
 def test_failed_calls_are_retried(jev):
