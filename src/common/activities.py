@@ -4,8 +4,8 @@ VERSION = 8
 # Watching, listening or tasting, versus doing it yourself
 WATCH, DO = "experiential", "participatory"
 
-# tag: (mode, question asked of every event); a slash names the parent, and
-# parents without a question only group their children
+# tag: (mode, question asked of every event); a slash names the parent. Tags
+# without a question group their children or come from rules, sources and SQL
 TAGS = {
     "ART-CRAFT": (
         DO,
@@ -15,32 +15,20 @@ TAGS = {
         DO,
         "Is painting, drawing or sketching the main activity at this event, such as sip-and-paint or a canvas painting workshop?",
     ),
-    "ART-CRAFT/CALLIGRAPHY": (
-        DO,
-        "Is this event about calligraphy, hand lettering or typography?",
-    ),
-    "ART-CRAFT/PRINTMAKING": (
-        DO,
-        "Is this event about printmaking, such as linocut, block printing, woodcut or cyanotype?",
-    ),
+    "ART-CRAFT/CALLIGRAPHY": (DO, None),
+    "ART-CRAFT/PRINTMAKING": (DO, None),
     "ART-CRAFT/POTTERY": (
         DO,
         "At this event, do attendees work with clay, such as wheel pottery, hand-building or clay modelling?",
     ),
-    "ART-CRAFT/RESIN": (DO, "At this event, do attendees make resin or epoxy art?"),
-    "ART-CRAFT/KINTSUGI": (
-        DO,
-        "Is this event about kintsugi, the Japanese art of mending pottery with gold?",
-    ),
-    "ART-CRAFT/CANDLES": (DO, "At this event, do attendees make candles?"),
+    "ART-CRAFT/RESIN": (DO, None),
+    "ART-CRAFT/KINTSUGI": (DO, None),
+    "ART-CRAFT/CANDLES": (DO, None),
     "ART-CRAFT/JEWELLERY": (
         DO,
         "At this event, do attendees make wearable jewellery such as earrings, necklaces or bracelets?",
     ),
-    "ART-CRAFT/PERFUMERY": (
-        DO,
-        "At this event, do attendees make perfume, soap or skincare products?",
-    ),
+    "ART-CRAFT/PERFUMERY": (DO, None),
     "ART-CRAFT/PLANTS": (
         DO,
         "Is this event about terrariums, gardening, plants or flower arranging?",
@@ -72,10 +60,7 @@ TAGS = {
         "Is this event an improv comedy or improvised theatre show for an audience?",
     ),
     "SHOW/MAGIC": (WATCH, "Is this event a magic or mentalism show?"),
-    "SHOW/STORYTELLING": (
-        WATCH,
-        "Is this event a storytelling session, such as folk tales or personal stories told aloud, rather than stand-up comedy?",
-    ),
+    "SHOW/STORYTELLING": (WATCH, None),
     "SHOW/POETRY": (
         WATCH,
         "Is this event a poetry reading or recital, where poets perform for an audience?",
@@ -85,10 +70,7 @@ TAGS = {
         "Is this event an experimental or multidisciplinary performance mixing movement, video, music or spoken word?",
     ),
     "ON-STAGE": (DO, None),
-    "ON-STAGE/OPEN-MIC": (
-        DO,
-        "Is this event an open mic where attendees can sign up to perform?",
-    ),
+    "ON-STAGE/OPEN-MIC": (DO, None),
     "ON-STAGE/ACTING": (
         DO,
         "At this event, do attendees act themselves, such as in a theatre or acting workshop?",
@@ -105,21 +87,14 @@ TAGS = {
         WATCH,
         "Is this event a Carnatic or Hindustani classical music performance?",
     ),
-    "LIVE-MUSIC/JAZZ": (WATCH, "Is this event a jazz performance?"),
-    "LIVE-MUSIC/ROCK-METAL": (
-        WATCH,
-        "Is this event a gig by a rock, metal or punk band?",
-    ),
+    "LIVE-MUSIC/JAZZ": (WATCH, None),
+    "LIVE-MUSIC/ROCK-METAL": (WATCH, None),
     "LIVE-MUSIC/SUFI-QAWWALI": (
         WATCH,
         "Is this event a sufi, qawwali or ghazal performance?",
     ),
-    "LIVE-MUSIC/FOLK": (WATCH, "Is this event a performance of folk music?"),
-    "LIVE-MUSIC/DEVOTIONAL": (
-        WATCH,
-        "Is devotion the main purpose of this event, like a kirtan, bhajan, satsang or chanting "
-        "session, rather than a concert of music with devotional roots, like qawwali?",
-    ),
+    "LIVE-MUSIC/FOLK": (WATCH, None),
+    "LIVE-MUSIC/DEVOTIONAL": (WATCH, None),
     "LISTENING-SESSION": (
         WATCH,
         "Is this event an album or vinyl listening session?",
@@ -129,34 +104,22 @@ TAGS = {
         DO,
         "Is this event a music jam, sing-along or choir where attendees make music together?",
     ),
-    "MUSIC-MAKING/LESSON": (
-        DO,
-        "Is this event a class to learn an instrument or singing?",
-    ),
+    "MUSIC-MAKING/LESSON": (DO, None),
     "NIGHTLIFE": (None, None),
     "NIGHTLIFE/DJ": (None, "Is this event a DJ set, club night or party?"),
     "NIGHTLIFE/BOLLYWOOD": (
         None,
         "Is this event a DJ night or party that plays Bollywood or other Indian film music?",
     ),
-    "NIGHTLIFE/KARAOKE": (None, "Is this event a karaoke night?"),
+    "NIGHTLIFE/KARAOKE": (None, None),
     "MOVIE-SCREENING": (WATCH, "Is a film or documentary screened at this event?"),
     "SPORTS-SCREENING": (
         WATCH,
         "Is this event a screening of a live sports broadcast for people to watch together?",
     ),
-    "SPORTS-SCREENING/F1": (
-        WATCH,
-        "Is this event a screening of a Formula 1 Grand Prix broadcast?",
-    ),
-    "SPORTS-SCREENING/FOOTBALL": (
-        WATCH,
-        "Is this event a screening of a football match broadcast?",
-    ),
-    "SPORTS-SCREENING/CRICKET": (
-        WATCH,
-        "Is this event a screening of a cricket match broadcast, such as an IPL or international match?",
-    ),
+    "SPORTS-SCREENING/F1": (WATCH, None),
+    "SPORTS-SCREENING/FOOTBALL": (WATCH, None),
+    "SPORTS-SCREENING/CRICKET": (WATCH, None),
     "LIVE-SPORTS": (
         WATCH,
         "At this event, do attendees watch a live sports match or fight in the stadium or arena?",
@@ -170,12 +133,9 @@ TAGS = {
         DO,
         "At this event, do attendees play social deduction games such as Mafia, Werewolf or Blood on the Clocktower?",
     ),
-    "GAMES/TTRPG": (
-        DO,
-        "At this event, do attendees play tabletop role-playing games such as Dungeons & Dragons?",
-    ),
-    "GAMES/CHESS": (DO, "Is this event about chess?"),
-    "GAMES/QUIZ": (DO, "Is this event a quiz or trivia night?"),
+    "GAMES/TTRPG": (DO, None),
+    "GAMES/CHESS": (DO, None),
+    "GAMES/QUIZ": (DO, None),
     "GAMES/PUZZLES": (
         DO,
         "At this event, do attendees solve jigsaws, crosswords, Rubik's cubes or other puzzles?",
@@ -188,20 +148,14 @@ TAGS = {
         DO,
         "At this event, do attendees go running, such as a run club, fun run or marathon?",
     ),
-    "FITNESS/CYCLING": (
-        DO,
-        "At this event, do attendees cycle, such as a group ride?",
-    ),
+    "FITNESS/CYCLING": (DO, None),
     "FITNESS/YOGA": (DO, "Is this event a yoga session?"),
-    "FITNESS/PILATES": (DO, "Is this event a pilates session?"),
+    "FITNESS/PILATES": (DO, None),
     "FITNESS/MARTIAL-ARTS": (
         DO,
         "Is this event martial arts, boxing or self-defence training?",
     ),
-    "FITNESS/CLIMBING": (
-        DO,
-        "At this event, do attendees climb, such as bouldering or wall climbing?",
-    ),
+    "FITNESS/CLIMBING": (DO, None),
     "FITNESS/RACKET-SPORTS": (
         DO,
         "At this event, do attendees play badminton, pickleball, padel, squash or tennis?",
@@ -222,28 +176,16 @@ TAGS = {
         DO,
         "At this event, do attendees dance swing, lindy hop, tango, waltz or another ballroom dance?",
     ),
-    "DANCING/BOLLYWOOD": (
-        DO,
-        "At this event, do attendees learn or dance Bollywood choreography?",
-    ),
-    "DANCING/HIPHOP": (
-        DO,
-        "At this event, do attendees dance hip-hop, street dance or K-pop choreography?",
-    ),
+    "DANCING/BOLLYWOOD": (DO, None),
+    "DANCING/HIPHOP": (DO, None),
     "DANCING/CONTEMPORARY": (
         DO,
         "At this event, do attendees dance contemporary, jazz dance or ballet?",
     ),
-    "DANCING/INDIAN-CLASSICAL": (
-        DO,
-        "At this event, do attendees learn Bharatanatyam, Kathak or another Indian classical dance?",
-    ),
-    "DANCING/GARBA": (DO, "At this event, do attendees dance garba or dandiya?"),
+    "DANCING/INDIAN-CLASSICAL": (DO, None),
+    "DANCING/GARBA": (DO, None),
     "OUTDOORS": (DO, None),
-    "OUTDOORS/ADVENTURE": (
-        DO,
-        "Is this event an adventure activity such as karting, paintball, kayaking, horse riding or shooting?",
-    ),
+    "OUTDOORS/ADVENTURE": (DO, None),
     "OUTDOORS/HERITAGE-WALK": (
         DO,
         "Is this event a heritage, history or city walk or tour?",
@@ -252,7 +194,7 @@ TAGS = {
         DO,
         "Is this event a guided walk in nature, such as a tree, butterfly or lake walk?",
     ),
-    "OUTDOORS/BIRDING": (DO, "Is this event birdwatching?"),
+    "OUTDOORS/BIRDING": (DO, None),
     "OUTDOORS/TREK": (DO, "Is this event a trek or hike?"),
     "OUTDOORS/STARGAZING": (DO, "Is this event about stargazing or astronomy?"),
     "TASTING": (WATCH, None),
@@ -260,24 +202,15 @@ TAGS = {
         WATCH,
         "Is this event a tasting menu, food pop-up, chef's table, food trail or special meal?",
     ),
-    "TASTING/DRINKS": (
-        WATCH,
-        "Is this event a wine, beer, whisky or other spirits tasting?",
-    ),
+    "TASTING/DRINKS": (WATCH, None),
     "TASTING/COFFEE-TEA": (
         WATCH,
         "Is this event a coffee or tea tasting or cupping?",
     ),
     "COOKING": (DO, None),
     "COOKING/CLASS": (DO, "At this event, do attendees cook or bake in a class?"),
-    "COOKING/MIXOLOGY": (
-        DO,
-        "At this event, do attendees mix cocktails or other drinks themselves?",
-    ),
-    "COOKING/COFFEE": (
-        DO,
-        "At this event, do attendees brew coffee or tea, or make latte art, themselves?",
-    ),
+    "COOKING/MIXOLOGY": (DO, None),
+    "COOKING/COFFEE": (DO, None),
     "BOOKS": (None, None),
     "BOOKS/BOOK-CLUB": (DO, "Is this event a book club or group reading session?"),
     "BOOKS/AUTHOR-TALK": (
@@ -312,18 +245,9 @@ TAGS = {
         None,
         "Is this event a trade expo, education fair, property show or jewellery show selling to visitors?",
     ),
-    "ATTRACTION": (
-        None,
-        "Is this a ticket to a permanent venue such as a play zone, arcade, go-karting track, amusement park or shooting range, rather than a one-off event?",
-    ),
-    "PROMOTION": (
-        None,
-        "Is this a promotion for a pub, restaurant or store, such as drink deals or happy hours, rather than an event?",
-    ),
-    "TRIP": (
-        None,
-        "Does this event take attendees on a trip or tour to a place outside Bangalore?",
-    ),
+    "ATTRACTION": (None, None),
+    "PROMOTION": (None, None),
+    "TRIP": (None, None),
 }
 # Hidden events are neither tagged nor merged; the website's excludeTags has these too
 EXCLUDE = {"BUSINESS", "LOW-QUALITY", "NOTINBLR", "DANDIYA", "WOOWOO"}
@@ -350,27 +274,20 @@ QUESTIONS = {tag: q for tag, (_, q) in TAGS.items() if q}
 THRESHOLDS = {
     "ART-CRAFT": 0.7,
     "ART-CRAFT/POTTERY": 0.7,
-    "ART-CRAFT/CANDLES": 0.85,
     "ART-CRAFT/JEWELLERY": 0.3,
-    "ART-CRAFT/PERFUMERY": 0.3,
     "ART-CRAFT/PLANTS": 0.75,
     "SHOW/THEATER": 0.7,
-    "SHOW/STORYTELLING": 0.85,
-    "LIVE-MUSIC/ROCK-METAL": 0.9,
     "LIVE-MUSIC/SUFI-QAWWALI": 0.75,
-    "LIVE-MUSIC/FOLK": 0.8,
     "NIGHTLIFE/DJ": 0.75,
     "NIGHTLIFE/BOLLYWOOD": 0.75,
     "MOVIE-SCREENING": 0.8,
     "GAMES/PUZZLES": 0.7,
     "FITNESS": 0.85,
     "FITNESS/TEAM-SPORTS": 0.8,
-    "OUTDOORS/ADVENTURE": 0.75,
     "OUTDOORS/NATURE-WALK": 0.75,
     "TASTING/FOOD": 0.3,
     "COOKING/CLASS": 0.3,
     "TASTING/COFFEE-TEA": 0.7,
-    "TASTING/DRINKS": 0.35,
     "BOOKS/AUTHOR-TALK": 0.9,
     "PETS": 0.7,
     "SOCIAL/STRANGERS-MEETUP": 0.9,
@@ -379,9 +296,6 @@ THRESHOLDS = {
     "COUPLES": 0.7,
     # Demoting tags hide events, so they need more certainty
     "EXPO": 0.6,
-    "ATTRACTION": 0.6,
-    "PROMOTION": 0.55,
-    "TRIP": 0.9,
 }
 
 # Asked of every event, but only fills a missing or plain Event type

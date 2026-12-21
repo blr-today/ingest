@@ -100,8 +100,7 @@ def test_club_nights_are_hidden():
     social = {"name": "Resin Geode Art Date", "location": {"name": "Koramangala Social"}}
     assert "LOW-QUALITY" in event_tags(social, {"ART-CRAFT": 0.9})
     assert "LOW-QUALITY" not in event_tags(social | {"name": "Gig"}, {})
-    devotional = {"LIVE-MUSIC/DEVOTIONAL": 0.9}
-    assert "LOW-QUALITY" in event_tags({"name": "Kirtan"}, devotional)
+    assert "LOW-QUALITY" in event_tags({"name": "Kirtan Evening"}, {})
     skills = event_tags({"name": "Marketing 101"}, {"BUSINESS/SKILLS": 0.9})
     assert skills == {"BUSINESS", "BUSINESS/SKILLS"}
     pilates = event_tags({"name": "Reformer Pilates"}, {})
@@ -190,8 +189,8 @@ def test_keywords_and_state():
 
 def test_ask_parses_answers(jev):
     answers = ask(jev, ROWS[0][1])
+    # Kintsugi comes from a rule now, so Clef is not asked about it
     assert answers == {
-        "ART-CRAFT/KINTSUGI": 0.9,
         "ART-CRAFT": 0.8,
         "ART-CRAFT/POTTERY": 0.6,
         "@type": ["EducationEvent", 0.8],
@@ -201,8 +200,9 @@ def test_ask_parses_answers(jev):
 
 def test_thresholds():
     assert jev_tags(
-        {"ART-CRAFT/POTTERY": 0.69, "ART-CRAFT/KINTSUGI": 0.5, "NOPE": 1, "@type": ["Event", 1]}
-    ) == {"ART-CRAFT/KINTSUGI"}
+        {"ART-CRAFT/POTTERY": 0.69, "ART-CRAFT/PAINTING": 0.5, "NOPE": 1, "@type": ["Event", 1]}
+    ) == {"ART-CRAFT/PAINTING"}
+    assert not jev_tags({"ART-CRAFT/KINTSUGI": 1})
     assert jev_type({"@type": ["EducationEvent", 0.5]}) == "EducationEvent"
     assert jev_type({"@type": ["EducationEvent", 0.4]}) is None
     assert jev_type({"@type": ["Event", 0.9]}) is None

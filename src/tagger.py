@@ -101,6 +101,7 @@ RULES = [
     ("OUTDOORS/HERITAGE-WALK", r"\bheritage walk\b|\bwalking tour\b"),
     ("BOOKS/BOOK-CLUB", r"\bbook club\b|\bread together\b"),
     ("BOOKS/AUTHOR-TALK", r"\bbook (launch|signing)\b"),
+    ("LIVE-MUSIC/DEVOTIONAL", r"\bkirtan|\bbhajan|\bsatsang|\bdevotional\b"),
 ]
 SPORTS = {"SPORTS-SCREENING/F1", "SPORTS-SCREENING/CRICKET", "SPORTS-SCREENING/FOOTBALL"}
 
