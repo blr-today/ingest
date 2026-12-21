@@ -76,6 +76,25 @@ def test_stage_and_books():
     assert "BOOKS/BOOK-CLUB" in tags("The Quiet Library: Read Together")
 
 
+def test_backup_rules():
+    assert "LIVE-MUSIC/JAZZ" in tags("Slice of Jazz at Serious Slice")
+    assert "LIVE-MUSIC/ROCK-METAL" in tags("Classic Rock Night ft. Wooden Shield")
+    assert not tags("A Daft Punk Listening Session")
+    assert tags("Summit Seekers - A Rock Climbing Experience") == {"FITNESS/CLIMBING"}
+    assert "DANCING/BOLLYWOOD" in tags("Bollywood Dance Workshop by Niveditha")
+    assert not tags("Bollywood Night ft. DJ Ash")
+    assert "DANCING/INDIAN-CLASSICAL" in tags("Kathak Workshop for Beginners")
+    assert not tags("Bharatanatyam Dance Recital")
+    assert "FITNESS/CYCLING" in tags("Sunday Morning Bike Ride")
+    assert "COOKING/COFFEE" in tags("Coffee Brewing & Tasting")
+    assert not tags("Crochet & Coffee Workshop")
+    assert "COOKING/MIXOLOGY" in tags("The Craft of Mixology - Making a Fine Cocktail")
+    assert "TASTING/DRINKS" in tags("Single Malt Whisky Tasting")
+    assert "MUSIC-MAKING/LESSON" in tags("Learn To Play Ukulele In 90 Minutes")
+    assert "OUTDOORS/ADVENTURE" in tags("Horse Riding with Zippy | JP Nagar")
+    assert not tags("Ocean Appreciation Workshop with Fleetfoot Scuba")
+
+
 def test_games_are_not_theatre():
     botc = {"@type": "TheaterEvent", "name": "Blood on the Clocktower"}
     assert event_tags(botc, {"SHOW/THEATER": 0.9}) == {"GAMES", "GAMES/SOCIAL-DEDUCTION"}

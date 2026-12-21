@@ -51,6 +51,7 @@ REPLACED = {"TECH"}
 CRAFT_SPAM_VENUES = ("koramangala social", "indiranagar social")
 CACHE = Path.home() / ".cache" / "ingest-activities.sqlite"
 CLASS = r"(workshop|class|jam|intensive|lab)"
+LESSON = r"(class(es)?|workshop|lessons?|intensive|course|bootcamp|basics|masterclass)"
 SCREENING = r"\b(screening|live on|watch party|screened)\b"
 RULES = [
     (
@@ -102,6 +103,56 @@ RULES = [
     ("BOOKS/BOOK-CLUB", r"\bbook club\b|\bread together\b"),
     ("BOOKS/AUTHOR-TALK", r"\bbook (launch|signing)\b"),
     ("LIVE-MUSIC/DEVOTIONAL", r"\bkirtan|\bbhajan|\bsatsang|\bdevotional\b"),
+    # Backups for tags Jev is no longer asked about
+    ("LIVE-MUSIC/JAZZ", r"\bjazz\b(?! ?(dance|funk))"),
+    (
+        "LIVE-MUSIC/FOLK",
+        r"\bfolk (music|songs?|night|band|concert|gig|fusion|ensemble)\b|\bbaul\b",
+    ),
+    (
+        "LIVE-MUSIC/ROCK-METAL",
+        r"(?<!daft )\bpunk\b|\b(heavy|death|thrash|black) metal\b|\bmetal (night|gig|concert|show|band|fest)|\b(classic|prog|indie|alt|hard) rock\b|\brock (night|gig|concert|show|band|fest|music)\b",
+    ),
+    (
+        "DANCING/BOLLYWOOD",
+        rf"\bbollywood (dance|dancing|choreography|zumba)\b|\bdance {LESSON}\b.*\bbollywood\b",
+    ),
+    (
+        "DANCING/HIPHOP",
+        rf"\bhip[ -]?hop (dance|dancing|choreography|{LESSON})\b|\bk-?pop (dance|choreography|cover)|\bbreak ?danc|\bkrump|\bstreet dance\b",
+    ),
+    (
+        "DANCING/INDIAN-CLASSICAL",
+        rf"\b(bharatanatyam|kathak|kuchipudi|odissi|mohiniyattam|kathakali)\b.*\b{LESSON}\b|\b{LESSON}\b.*\b(bharatanatyam|kathak|kuchipudi|odissi|mohiniyattam|kathakali)\b",
+    ),
+    (
+        "FITNESS/CLIMBING",
+        r"\bboulder(ing)?\b|\b(rock|wall|indoor|sport) climbing\b|\bclimbing (wall|gym|session|night)\b",
+    ),
+    (
+        "FITNESS/CYCLING",
+        r"\bcycl(ing|othon)\b|\bcycle (ride|tour|rally|school)\b|\b(bike|bicycle) ride\b",
+    ),
+    (
+        "COOKING/COFFEE",
+        r"\blatte art\b|\b(coffee|espresso|pour[ -]?over) (brewing|making|masterclass)\b|\bbrew(ing)? (your own )?(coffee|tea)\b|\bcoffee cupping\b",
+    ),
+    (
+        "COOKING/MIXOLOGY",
+        rf"\bmixology\b|\b(cocktail|mocktail) (making|{LESSON})\b|\bbartending\b",
+    ),
+    (
+        "TASTING/DRINKS",
+        r"\b(wine|whiske?y|beer|gin|rum|sake|mezcal|tequila|spirits?|cider|mead) (tasting|pairing|appreciation)\b|\btasting flight\b",
+    ),
+    (
+        "MUSIC-MAKING/LESSON",
+        rf"\b(guitar|piano|ukulele|drum(s|ming)?|singing|vocal|keyboard|violin|flute|tabla|sitar|beatbox(ing)?) {LESSON}\b|\blearn (to play )?(the )?(guitar|piano|ukulele|drums|tabla|violin)\b|\b(beginners?'?|intro to) (guitar|piano|ukulele|singing|drums)\b",
+    ),
+    (
+        "OUTDOORS/ADVENTURE",
+        r"\bkayak|\brafting\b|\bparaglid|\bzip ?lin(e|ing)\b|\brappel|\bcaving\b|\bscuba div|\bsnorkel|\bbungee|\bhorse ?riding\b|\barchery\b",
+    ),
 ]
 SPORTS = {"SPORTS-SCREENING/F1", "SPORTS-SCREENING/CRICKET", "SPORTS-SCREENING/FOOTBALL"}
 
