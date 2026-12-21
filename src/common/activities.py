@@ -284,11 +284,11 @@ THRESHOLDS = {
     "MOVIE-SCREENING": 0.8,
     "GAMES/PUZZLES": 0.7,
     "FITNESS": 0.85,
-    # Clef Flash is less sure of dancing than Clef was
-    "DANCING": 0.3,
+    # Below these, Clef Flash tags New Year parties as dancing or as special meals
+    "DANCING": 0.85,
     "FITNESS/TEAM-SPORTS": 0.8,
     "OUTDOORS/NATURE-WALK": 0.75,
-    "TASTING/FOOD": 0.3,
+    "TASTING/FOOD": 0.9,
     "COOKING/CLASS": 0.3,
     "TASTING/COFFEE-TEA": 0.7,
     "BOOKS/AUTHOR-TALK": 0.9,

@@ -102,6 +102,10 @@ RULES = [
     ("OUTDOORS/HERITAGE-WALK", r"\bheritage walk\b|\bwalking tour\b"),
     ("BOOKS/BOOK-CLUB", r"\bbook club\b|\bread together\b"),
     ("BOOKS/AUTHOR-TALK", r"\bbook (launch|signing)\b"),
+    (
+        "TASTING/FOOD",
+        r"\bfood (trail|walk|tour|crawl)\b|\b(tasting menu|chef'?s table|supper club)\b|\bfood pop[- ]?up\b",
+    ),
     ("LIVE-MUSIC/DEVOTIONAL", r"\bkirtan|\bbhajan|\bsatsang|\bdevotional\b"),
     # Backups for tags Jev is no longer asked about
     ("LIVE-MUSIC/JAZZ", r"\bjazz\b(?! ?(dance|funk))"),

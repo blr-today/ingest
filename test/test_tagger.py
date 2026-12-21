@@ -92,6 +92,8 @@ def test_backup_rules():
     assert "TASTING/DRINKS" in tags("Single Malt Whisky Tasting")
     assert "MUSIC-MAKING/LESSON" in tags("Learn To Play Ukulele In 90 Minutes")
     assert "OUTDOORS/ADVENTURE" in tags("Horse Riding with Zippy | JP Nagar")
+    assert "TASTING/FOOD" in tags("Korean Banchan - Supper Club")
+    assert "TASTING/FOOD" in tags("Basavanagudi Thindi food walk.")
     assert not tags("Ocean Appreciation Workshop with Fleetfoot Scuba")
 
 
