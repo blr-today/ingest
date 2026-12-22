@@ -3361,6 +3361,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Flying Dose Fest!",
+    "image": "https://cdn-az.allevents.in/events5/banners/f7199fe0-fd87-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc482888-gmir.jpg?v=1797889583",
+    "startDate": "2027-01-09T10:00:00+05:30",
+    "endDate": "2027-01-09T20:00:00+05:30",
+    "url": "https://allevents.in/bangalore/flying-dose-fest/3900031346414923",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Suchitra Cinema & Cultural Academy: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 36, 9th Main, B V Karanth Road, Near Post Office, 9th Main Road, Banashankari Stage II, Bengaluru, Karnataka 560070, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9262",
+        "longitude": "77.5699"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Cinema, music, comedy, conversations and a whole lot of Luru!Flying Dose Fest is Luru`s Kannada Youth Festival celebrating the city`s emerging talent and independent creative culture. Three stages, a whole day of entertainment, good food, good company and that and all!Come discover new artists, watc",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-21",
+        "availabilityEnds": "2027-01-09T20:00:00+05:30",
+        "validFrom": "2026-12-21",
+        "url": "https://allevents.in/bangalore/flying-dose-fest/3900031346414923"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Christmas Bash 2026",
     "image": "https://cdn-az.allevents.in/events2/banners/29641bc0-efbd-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc280808-gmir.jpg?v=1796373114",
     "startDate": "2026-12-25T20:00:00+05:30",
@@ -4321,67 +4360,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "The Big Bash 2027 – New Year’s Eve Celebrations at Eagleton The Golf Resort",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b2519052d39d.jpg",
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2027-01-01T01:00:00+05:30",
-    "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Eagleton The Golf Resort",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "off Bangalore - Mysore Highway, Shyanamangala Cross, Bidadi, Mysore Rd, Shyanumangala, Karnataka 562109, India",
-        "postalCode": "562109",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.7979759",
-        "longitude": "77.4127733"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "EVENT DESCRIPTION:Step into an evening of grandeur, glamour, and high-energy entertainment at The Big Bash 2027, the flagship New Year Eve gala at Eagleton - The Golf Resort. Set against a stunning poolside backdrop, this celebration brings together live music, gourmet dining, and festive extravagan",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-18",
-        "availabilityEnds": "2027-01-01T01:00:00+05:30",
-        "validFrom": "2026-12-18",
-        "lowPrice": "5999.00",
-        "highPrice": "5999.00",
-        "price": "5999.00",
-        "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-18",
-        "availabilityEnds": "2027-01-01T01:00:00+05:30",
-        "validFrom": "2026-12-18",
-        "price": "5999.00",
-        "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993",
-        "availability": "https://schema.org/InStock",
-        "name": "Entry For Couples"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Eagleton - The Golf Resort",
-        "url": "https://allevents.in/org/eagleton-the-golf-resort/23605094"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Christmas on the Coast – Mangalore &amp; Udupi from Bengaluru",
     "image": "https://cdn2.allevents.in/thumbs/thumb6b201215ba277.jpg",
     "startDate": "2026-12-24T22:00:00+05:30",
@@ -4479,68 +4457,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Startup Stories by Bengaluru Founders",
-    "image": "https://cdn-az.allevents.in/events10/banners/9cad193942110e0f5b1ceb1f364e75e55b62387ef2eba34f3ed067f9e2b48ef1-rimg-w1200-h900-dc181818-gmir.jpg?v=1794529924",
-    "startDate": "2026-12-21T18:00:00+05:30",
-    "endDate": "2026-12-21T20:00:00+05:30",
-    "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002004570538442",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Institute of Product Leadership | Executive MBA, Product Management Certification",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "KDP Building",
-        "postalCode": "560029",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9345742",
-        "longitude": "77.6094961"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready for an exciting evening with Startup Stories by Bengaluru Founders. An event where ideas, inspiration and meaningful connects",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-13",
-        "availabilityEnds": "2026-12-21T20:00:00+05:30",
-        "validFrom": "2026-11-13",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002004570538442"
-      },
-      {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-11-13",
-        "availabilityEnds": null,
-        "validFrom": "2026-11-13",
-        "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002004570538442",
-        "price": 0,
-        "name": "Startup Stories by Bengaluru Founders"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "CEDAT",
-        "url": "https://allevents.in/org/cedat/25486355",
-        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Japanese Craft Workshops by The Tatami Center at Japan Habba 2027",
     "image": "https://cdn-az.allevents.in/events7/banners/318916cbe3e245636373c5c40b568c5ccb5c717e0a2dabfed26a25fd1b83744e-rimg-w1200-h600-dce8d8a8-gmir.jpg?v=1794963688",
     "startDate": "2027-01-09T09:00:00+05:30",
@@ -4608,6 +4524,68 @@
         "name": "The Tatami Center",
         "url": "https://allevents.in/org/the-tatami-center/27155683",
         "description": "Organized by The Tatami CenterAuthentic Kyoto tatami master | Live full-mat crafting | Hands-on wreath & coaster workshops | Traditional tools display | Demon Slayer costume photo corner | Free entry, drop-in anytimeContact: ammogh.kv@gmail.com | mu.masahito@gmail.com | +91 89510 28121 | +81 90427 89258"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Startup Stories by Bengaluru Founders",
+    "image": "https://cdn-az.allevents.in/events7/banners/d22708b010c8e6cf7775e4140ac4df5453b064fd8e4851da6e5132c64be1b623-rimg-w1200-h900-dc181818-gmir.jpg?v=1796210172",
+    "startDate": "2027-01-06T18:00:00+05:30",
+    "endDate": "2027-01-06T20:00:00+05:30",
+    "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "KDP Building",
+        "postalCode": "560029",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9345742",
+        "longitude": "77.6094961"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready for an exciting evening with Startup Stories by Bengaluru Founders. An event where ideas, inspiration and meaningful connects",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-02",
+        "availabilityEnds": "2027-01-06T20:00:00+05:30",
+        "validFrom": "2026-12-02",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-02",
+        "availabilityEnds": null,
+        "validFrom": "2026-12-02",
+        "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359",
+        "price": 0,
+        "name": "Startup Stories by Bengaluru Founders"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "CEDAT",
+        "url": "https://allevents.in/org/cedat/25486355",
+        "description": "CEDAT - The dynamic community for Entrepreneurs, Professionals, Investors, Consultants, Mentors, Freelancers & Learners"
       }
     ]
   },
