@@ -215,7 +215,43 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "Bangalore Puzzle Pals with Playful Pursuits",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 299,
+      "offerCount": 3,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-28T13:00:00.000Z",
+          "name": "Early Bird",
+          "price": 299,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-28T13:00:00.000Z",
+          "name": "Regular Ticket",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-28T17:00:00.000Z",
+          "name": "Walk-in",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/bangalore-puzzle-pals-with-playful-pursuits-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/bangalore-puzzle-pals-with-playful-pursuits/event"
     ],
@@ -392,15 +428,15 @@
     "offers": {
       "@type": "AggregateOffer",
       "highPrice": 499,
-      "lowPrice": 449,
+      "lowPrice": 399,
       "offerCount": 2,
       "offers": [
         {
           "@type": "Offer",
           "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-25T17:30:00.000Z",
-          "name": "Regular Ticket",
-          "price": 449,
+          "availabilityEnds": "2026-12-25T15:30:00.000Z",
+          "name": "Regular",
+          "price": 399,
           "priceCurrency": "INR",
           "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
         },
@@ -608,7 +644,7 @@
       "offers": [
         {
           "@type": "Offer",
-          "availability": "http://schema.org/InStock",
+          "availability": "http://schema.org/SoldOut",
           "availabilityEnds": "2026-12-24T13:30:00.000Z",
           "name": "Early Bird ",
           "price": 299,
