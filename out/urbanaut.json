@@ -865,6 +865,56 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Botany in the Bazaar",
+    "description": "What can the trees tell us about Gandhi Bazaar and Basavanagudi? Between the bustle of the market and familiar eateries, is tucked away a fascinating story of the city’s natural and cultural history.Walk with us through Gandhi Bazaar, and see what you can spot. This may be an old haunt or a neighbourhood you grew up in. But this time, you can let trees (and us) be your guides!Walk past bustling markets and beloved eateriesListen to stories of natural history and local historyDiscover Gandhi Bazaar’s large tree-canopiesSee trees like you’ve never seen them before!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/F5C95A24BB0948A8B701B81665032677_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1DE4FAA91C374FD0855CFAFBE5DAE8A1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/184AF197CB6D44D1980527F06A644005_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/0960D48556B14D0BAEE378193294D660_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/C4E5779871034DC9B51E79A9B51962C9_converted_webp.webp"
+    ],
+    "startDate": "2027-01-03T07:30:00+05:30",
+    "endDate": "2027-01-03T09:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9454492,
+        "longitude": 77.5713234
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 30,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1038.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Garden City Walks",
+      "description": "Slow, unhurried nature walks in Bangalore's prettiest neighbourhoods, led by writers and naturalists",
+      "url": "https://urbanaut.app/partner/gardencitywalks",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/9CD5AC0638EB40A29C915C8583F685EB_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/botanyinthebazaar",
+    "keywords": [
+      "Eco Friendly",
+      "Walking Tour",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Turtle Forum 2027: Storytelling Bootcamp",
     "description": "Turtle Forum is a slow, immersive 3-day residential bootcamp in Whitefield, Bengaluru for people who tell stories for social change: communications, social media, fundraising and programme staff at NGOs, CSR foundations and social enterprises, as well as founders and independent storytellers.This is not a space of lectures or gyaan. Across three days of reflection circles, critique, writing labs, humour exercises, design thinking and live creation, you'll learn storytelling, social media strategy, participatory campaign design and how to build online communities that stand with your cause. You leave with real content, templates and systems, not just notes.Facilitators come from media, journalism, satire and democracy work: Nihal Parashar, DevRupa Rakshit, Shriya Roy (IDR), Dr. Anjor Bhaskar (Azim Premji University) and curator Sushant Kumar.Evenings are for movie night, open mic, music and conversations under the trees. Our first cohort, Bengaluru'26, brought together 25 practitioners from 17 organisations including The Akanksha Foundation, Quest Alliance, SBI Foundation and WELL Labs.Only 25 seats. Early bird fee Rs 19,990 (or Rs 10,000 to hold your seat). To register, visit turtleforum.org/register-now or write to info@turtleforum.org.More about the bootcamp, facilitators and FAQs: turtleforum.org",
@@ -2855,50 +2905,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Gerard Machado Trio",
-    "description": "About the Artist:Masters in their own right, The band is known for delivering the best to Jazz enthusiasts and connoisseurs of music. Their music is a blend of Bebop Jazz, Blues, Funk & Latin Grooves.The Trio comprises of Gerard Machado on Guitar & Vocals, Joshua Costa on Keyboards, Jeoraj George on Drums. Gerard Machado based in Bangalore is one of India’s ­­­-­ most accomplished Jazz /Blues & Fusion Guitarists. He has represented Bangalore at several Indian & International Music Festivals. Besides being a virtuoso Guitarist, he is also a prolific composer & music producer with original music albums to his credit.The Humming Tree:The Humming Tree - A grassroots performance venue in Bangalore, running from 2013 to 2019 and in the process becoming a cornerstone of Bangalore’s independent music, art, and cultural ecosystem. Now, in 2026, The Humming Tree is back in a brand-new, purpose-designed space in Indiranagar. Built across 12,000 sq. ft., the venue features a 600+ capacity performance space, world-class sound and lighting systems, and a diverse F&B proposition. More than just a venue, it’s a hub for creativity, culture and collaboration.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/55F94B23F7574A3189BC3F95E24B72A9_converted_webp.webp"
-    ],
-    "startDate": "2026-12-27T12:30:00+05:30",
-    "endDate": "2026-12-27T14:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "The Humming Tree",
-      "address": "763, 100 Feet Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9711178,
-        "longitude": 77.6410673
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2000.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Humming Tree",
-      "description": "The Humming Tree, a cornerstone of Bangalore’s independent music, art, and culture (2013–2019), returns in 2026 with a purpose-built Indiranagar space. With 600+ capacity, world-class sound and lighting, and diverse F&B, it’s a hub for creativity and collaboration.",
-      "url": "https://urbanaut.app/partner/thehummingtree",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/203368D76E7346A98A12879ECDCDF0AD_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/gerard-machado-trio",
-    "keywords": [
-      "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Frank Sinatra Tribute with Final Vinyl",
     "description": "The Sinatra Christmas SpecialCelebrate Christmas with an evening of timeless music inspired by the unmistakable charm and style of Frank Sinatra. From beloved Christmas classics to the swinging standards and signature songs that made Sinatra an icon, expect an evening of warmth, nostalgia and good old-fashioned swing.Live at The Humming Tree on Christmas Day, featuring Diptangshu Bhowmik on piano and vocals, joined by Ashwin Shekhar on drums and Joshua Lance on bass.About the ArtistMaking waves in Bangalore’s music scene, Diptangshu Bhowmik is a pianist, vocalist and composer whose musical sensibilities span jazz, contemporary sounds and popular music. Known for his distinctive approach to the piano, instinctive flair for improvisation and expressive vocal style, he brings a fresh perspective to the music he plays.The Humming Tree:The Humming Tree - A grassroots performance venue in Bangalore, running from 2013 to 2019 and in the process becoming a cornerstone of Bangalore’s independent music, art, and cultural ecosystem.Now, in 2026, The Humming Tree is back in a brand-new, purpose-designed space in Indiranagar. Built across 12,000 sq. ft., the venue features a 600+ capacity performance space, world-class sound and lighting systems, and a diverse F&B proposition. More than just a venue, it’s a hub for creativity, culture and collaboration.",
     "image": [
@@ -4112,55 +4118,6 @@
     "url": "https://urbanaut.app/spot/oud-odyssey#2027-01-23T2130",
     "keywords": [
       "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Merry Little Christmas",
-    "description": "Christmas Brunch,Live Music and Special Goodies for the little ones. Curate Brunch menu paired with cocktails and beer. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0E8169FD59984025AF9FACD7AC5E9E16_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/B175D1CBE8B54FB1B240F9B5C0A24835_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7CACAE6DA9CE4EABBBF86053A60D195B_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6EE3B798AB614FCF8BE055EAF0989A03_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/687067FEB46043BCA50A4685DE19D01D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5B55669E2B614F3D9D1A583F5F0B68B0_converted_webp.webp"
-    ],
-    "startDate": "2026-12-25T12:00:00+05:30",
-    "endDate": "2026-12-25T16:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "16, Wood St, near Karnataka Bank, Ashok Nagar, Bengaluru, Karnataka 560025, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9668525,
-        "longitude": 77.608074
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 60,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 4723.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Olive Beach",
-      "description": null,
-      "url": "https://urbanaut.app/partner/manifestovermatcha",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/587F00D10E824886AF551C8F855B6097_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/merry-little-xmas",
-    "keywords": [
       "Food & drink",
       "URBANAUT"
     ]
