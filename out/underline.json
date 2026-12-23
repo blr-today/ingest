@@ -653,7 +653,7 @@
       "offers": [
         {
           "@type": "Offer",
-          "availability": "http://schema.org/InStock",
+          "availability": "http://schema.org/SoldOut",
           "availabilityEnds": "2026-12-25T15:30:00.000Z",
           "name": "Early Bird",
           "price": 199,
@@ -729,7 +729,7 @@
         },
         {
           "@type": "Offer",
-          "availability": "http://schema.org/InStock",
+          "availability": "http://schema.org/SoldOut",
           "availabilityEnds": "2026-12-25T08:30:00.000Z",
           "name": "Regular Ticket",
           "price": 399,
@@ -806,7 +806,7 @@
         },
         {
           "@type": "Offer",
-          "availability": "http://schema.org/InStock",
+          "availability": "http://schema.org/SoldOut",
           "availabilityEnds": "2026-12-24T13:30:00.000Z",
           "name": "Regular Ticket",
           "price": 349,
@@ -831,64 +831,6 @@
     ],
     "startDate": "2026-12-24T19:00:00.000+05:30",
     "url": "https://underline.center/t/tabletop-thursday-with-reroll-board-games/13"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SocialEvent",
-    "description": "The Open Stage Jam is where you get to step in and play, and try your hand at doing some improv on stage!\n\nWe’ll set up simple scenes and scenarios, guide you, and keep things moving so you’re never left figuring it out on your own. You can jump in for a scene or two, try something new, and step back whenever you like.\n\nIt’s a space that’s designed to be easy to enter, and built for taking small risks. You might come in just to watch, but we’re hoping you’ll leave having played.\n\nWho are Improv Lore?\n\nWe are a Bangalore-based community-theatre troupe, working towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.\n\nYou can follow us on Instagram at \n@improvlore\n and \njoin our WhatsApp community\n.",
-    "endDate": "2026-12-23T22:00:00.000+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "image": "https://underline.center/uploads/default/original/1X/93127b876dabc1491ed6211a7a109ec640c9c2ae.jpeg",
-    "inLanguage": "en",
-    "keywords": [
-      "UNDERLINE",
-      "INDIRANAGAR"
-    ],
-    "location": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "postalCode": "560071",
-        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672549,
-        "longitude": 77.6367397
-      },
-      "name": "Underline Center"
-    },
-    "maximumAttendeeCapacity": 45,
-    "maximumPhysicalAttendeeCapacity": 45,
-    "name": "Make Friends with the Stage: Open Stage Jam by Improv Lore",
-    "offers": {
-      "@type": "AggregateOffer",
-      "highPrice": 499,
-      "lowPrice": 499,
-      "offerCount": 1,
-      "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-23T16:30:00.000Z",
-          "name": "Regular Ticket",
-          "price": 499,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026-buy-tickets"
-        }
-      ],
-      "priceCurrency": "INR",
-      "url": "https://www.district.in/events/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026-buy-tickets"
-    },
-    "sameAs": [
-      "https://district.in/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026/event"
-    ],
-    "startDate": "2026-12-23T20:00:00.000+05:30",
-    "url": "https://underline.center/t/make-friends-with-the-stage-open-stage-jam-by-improv-lore/769"
   },
   {
     "@context": "https://schema.org",
