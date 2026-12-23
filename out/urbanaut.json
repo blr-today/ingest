@@ -67,7 +67,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 25,
+    "remainingAttendeeCapacity": 17,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -915,6 +915,56 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Green By Design: Jayanagar Walk",
+    "description": "What can the trees tell us about the design of Jayanagar? In Bangalore's first planned neighbourhood, is tucked away a fascinating story of the city’s natural and cultural history.Walk with us through Jayanagar and discover it through fresh eyes.Walk Jayanagar’s wide roads and tree-lined avenuesListen to stories of the trees and parks woven into its layoutDiscover Bangalore’s first planned neighbourhoodSee trees like you’ve never seen them before!Your guides on the walkRadha Rangarajan & Suchi Govindarajan. We are writers, photographers and naturalists with a shared love of books and Bangalore.Let trees (and us) be your guides!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/FA841B8009EB430CB13268F6838302CD_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/796D40A3250045C3B1D55FAAFFFB818A_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/6A72F86A75B8423582066860AC207B9C_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/63FECFB5DA3742F78A4D5DA69E7080D9_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/04E4B456090747658A8DF07F12A30F7E_converted_webp.webp"
+    ],
+    "startDate": "2027-01-31T19:30:00+05:30",
+    "endDate": "2027-01-31T21:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "356/4, 12th Cross Rd, 2nd Block, Jaya Nagar East, Jayanagar, Bengaluru, Karnataka 560011, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9380857,
+        "longitude": 77.5823365
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 25,
+    "remainingAttendeeCapacity": 25,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1038.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Garden City Walks",
+      "description": "Slow, unhurried nature walks in Bangalore's prettiest neighbourhoods, led by writers and naturalists",
+      "url": "https://urbanaut.app/partner/gardencitywalks",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/9CD5AC0638EB40A29C915C8583F685EB_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/greenbydesignwalk",
+    "keywords": [
+      "Eco Friendly",
+      "Walking Tour",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Turtle Forum 2027: Storytelling Bootcamp",
     "description": "Turtle Forum is a slow, immersive 3-day residential bootcamp in Whitefield, Bengaluru for people who tell stories for social change: communications, social media, fundraising and programme staff at NGOs, CSR foundations and social enterprises, as well as founders and independent storytellers.This is not a space of lectures or gyaan. Across three days of reflection circles, critique, writing labs, humour exercises, design thinking and live creation, you'll learn storytelling, social media strategy, participatory campaign design and how to build online communities that stand with your cause. You leave with real content, templates and systems, not just notes.Facilitators come from media, journalism, satire and democracy work: Nihal Parashar, DevRupa Rakshit, Shriya Roy (IDR), Dr. Anjor Bhaskar (Azim Premji University) and curator Sushant Kumar.Evenings are for movie night, open mic, music and conversations under the trees. Our first cohort, Bengaluru'26, brought together 25 practitioners from 17 organisations including The Akanksha Foundation, Quest Alliance, SBI Foundation and WELL Labs.Only 25 seats. Early bird fee Rs 19,990 (or Rs 10,000 to hold your seat). To register, visit turtleforum.org/register-now or write to info@turtleforum.org.More about the bootcamp, facilitators and FAQs: turtleforum.org",
@@ -1084,50 +1134,6 @@
       "https://d10y46cwh6y6x1.cloudfront.net/images/CD3549A11060496DB7A22BBB6EF45271_converted_webp.webp",
       "https://d10y46cwh6y6x1.cloudfront.net/images/D248E9D44AE04509A56F601E82D4908B_converted_webp.webp"
     ],
-    "startDate": "2026-12-22T16:30:00+05:30",
-    "endDate": "2026-12-22T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Coro",
-      "address": "XJ6P+7VC, Kempegowda Service Rd, near Paramahansa Yogananda Road, Domlur I Stage, 1st Stage, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9607824,
-        "longitude": 77.6372145
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 8,
-    "remainingAttendeeCapacity": 8,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 3209.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Coro",
-      "description": null,
-      "url": "https://urbanaut.app/partner/corospace",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0F2E55DAAA19467D96CA7AFC8F33B7A0_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/christmas-special-drama-lab-with-soooo-dramatic#2026-12-22T1630",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Christmas Special Drama Lab with Soooo Dramatic!",
-    "description": "This winter, join Soooo Dramatic for an exclusive, Christmas-special Drama Lab! 🎄Inspired by the Dr. Seuss classic, “How the Grinch Stole Christmas!” we’re taking your kids on a 4-week journey into Whoville, packed with storytelling, prop-making art, a Grinch STEM challenge, and LOTS of drama.Best part? You’re invited to see it all come together at their final showcase performance! ✨When: 3rd to 23rd of December🚨 ONLY 8 SLOTS AVAILABLE.IMPORTANT: When choosing the dates, choose the accurate start date for the programme. For example, if you'd like to attend from the 10th of Dec onward, choose the date 10th of Dec, and the ticket price will automatically calculate the costing for the classes from the 10th till the 23rd of Dec. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CD3549A11060496DB7A22BBB6EF45271_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D248E9D44AE04509A56F601E82D4908B_converted_webp.webp"
-    ],
     "startDate": "2026-12-23T16:30:00+05:30",
     "endDate": "2026-12-23T18:00:00+05:30",
     "location": {
@@ -1158,7 +1164,7 @@
       "url": "https://urbanaut.app/partner/corospace",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0F2E55DAAA19467D96CA7AFC8F33B7A0_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/christmas-special-drama-lab-with-soooo-dramatic#2026-12-23T1630",
+    "url": "https://urbanaut.app/spot/christmas-special-drama-lab-with-soooo-dramatic",
     "keywords": [
       "URBANAUT"
     ]
@@ -1189,7 +1195,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 65,
+    "remainingAttendeeCapacity": 62,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -1939,50 +1945,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/958DECFB2F5D48EEA9872A436B522C20_converted_webp.webp"
     ],
-    "startDate": "2026-12-22T07:15:00+05:30",
-    "endDate": "2026-12-22T08:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9967759,
-        "longitude": 77.6198683
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 600.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Angala",
-      "description": "Angala, a community third space are the heart centres of human culture. We dreamt of a venue to bridge the gap between homes and workplaces to create Angala - where we engage in discourse, challenge and nourish our bodies, minds and souls.",
-      "url": "https://urbanaut.app/partner/angala",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/gentle-yoga#2026-12-22T0715",
-    "keywords": [
-      "Wellness",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "HATHA VINYASA YOGA",
-    "description": "Rise and Shine with Hatha Vinyasa Yoga Begin your mornings with this mixed-level group class. Build the endurance to hold poses, the stamina for energetic vinyasa flows, and the capacity for deep restoration. Open to all levelsAges 18+When: Tuesday & Friday, 7:15–8:30 amWhere: Angala, 130/1-2, Wheeler Rd, Cox Town, Bengaluru, Karnataka 560005, IndiaFacilitated by certified Alexander Technique and yoga teacher Anishaa TavagBring your mat and water bottle.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/958DECFB2F5D48EEA9872A436B522C20_converted_webp.webp"
-    ],
     "startDate": "2026-12-29T07:15:00+05:30",
     "endDate": "2026-12-29T08:30:00+05:30",
     "location": {
@@ -2013,7 +1975,7 @@
       "url": "https://urbanaut.app/partner/angala",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/392ABBC4E62D48148D97DA34E20E132F_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/gentle-yoga#2026-12-29T0715",
+    "url": "https://urbanaut.app/spot/gentle-yoga",
     "keywords": [
       "Wellness",
       "URBANAUT"
@@ -2129,7 +2091,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 784,
+    "remainingAttendeeCapacity": 752,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2174,7 +2136,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 784,
+    "remainingAttendeeCapacity": 752,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2219,7 +2181,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 784,
+    "remainingAttendeeCapacity": 752,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3163,7 +3125,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 87,
+    "remainingAttendeeCapacity": 85,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3303,7 +3265,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 98,
+    "remainingAttendeeCapacity": 94,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3398,7 +3360,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 96,
+    "remainingAttendeeCapacity": 91,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3768,7 +3730,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 19,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3909,7 +3871,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 14,
-    "remainingAttendeeCapacity": 4,
+    "remainingAttendeeCapacity": 2,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4010,7 +3972,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 12,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4145,7 +4107,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 37,
+    "remainingAttendeeCapacity": 35,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4189,7 +4151,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 33,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4233,7 +4195,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 24,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4409,8 +4371,8 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 150,
-    "remainingAttendeeCapacity": 44,
+    "maximumAttendeeCapacity": 300,
+    "remainingAttendeeCapacity": 79,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4504,7 +4466,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 407,
+    "remainingAttendeeCapacity": 388,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4874,7 +4836,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 11,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -4892,59 +4854,6 @@
     "url": "https://urbanaut.app/spot/a-table-away-from-home-christmas-special",
     "keywords": [
       "Leisure",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "NRI Homecoming Meetup - Bangalore",
-    "description": "Join us for a gathering of ex-NRIs and visiting NRIs from SF, NY, London, Singapore, and beyond. We had a fantastic event in BLR and BOM, and now we’re bringing the magic to BLR again .Hosted by Nupur (@nupur.nri) this evening is all about discussing, ranting, sharing challenges, and finding your tribe in a warm, relaxed space.Expect:✨ Meet folks from top startups, FAANG companies, and impactful leaders✨ Snacks included (1 snack, 1 drink and 1 desset) -- more food or alcohol available on order, 📝 Apply to Attend: Attendance is by application only to keep it high-quality.You HAVE to have had been an NRI or a current NRI to attend. Those who haven't lived abroad are welcome to attend the 'Move Abroad' sessions. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9904EC2A553A4E08B6140334D385BFFC_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5ED700A1CB5842988B54A970010E797F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/653C8C8A55C145449FC128C3DBE4448A_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C49936EC2AA7435C818A5107EFF1857E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/DADD835F04B5496A9309168DAF650A48_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0FEEFE800A42484793A0B3CB7F20C1A4_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/68D089B3C1094C65803B8C1DCC573AE8_converted_webp.webp"
-    ],
-    "startDate": "2026-12-26T16:00:00+05:30",
-    "endDate": "2026-12-26T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Ground Floor 2, 40th Cross Rd, Kottapalya, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041, India",
-      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJ3WRVAAAVrjsR_BVzSmcOfhI",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9199837,
-        "longitude": 77.5898234
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 10,
-    "remainingAttendeeCapacity": 10,
-    "typicalAgeRange": "21+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1299.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "NRI Compass",
-      "description": "Nupur has been helping NRIs and Indians make decisions on where to live and how to create a better life for themselves.",
-      "url": "https://urbanaut.app/partner/nupurnri",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/7C59A0F185EF4F9E8163A908341973F6_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/nri-homecoming-dinner-dec26",
-    "keywords": [
-      "Leisure",
-      "Premium",
       "Food & drink",
       "URBANAUT"
     ]
