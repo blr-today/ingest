@@ -349,8 +349,27 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "The Unproductive Hours with Bheja Fry",
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 349,
+      "lowPrice": 349,
+      "offerCount": 1,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-27T13:00:00.000Z",
+          "name": "Early Bird",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/the-unproductive-hours-with-bheja-fry-dec27-2026-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/the-unproductive-hours-with-bheja-fry-dec27-2026-buy-tickets"
+    },
     "sameAs": [
-      "https://urbanaut.app/spot/the-unproductive-hours-with-bheja-fry"
+      "https://www.district.in/the-unproductive-hours-with-bheja-fry-dec27-2026/event"
     ],
     "startDate": "2026-12-27T18:30:00.000+05:30",
     "url": "https://underline.center/t/the-unproductive-hours-with-bheja-fry/909"

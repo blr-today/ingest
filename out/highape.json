@@ -1160,6 +1160,61 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Other Side 2027 – NYE Ft Le Klown & Teefla ",
+    "url": "https://highape.com/bangalore/events/atlantis-experience-nye-2027-ft-le-klown-teefla-upt1uubkwn",
+    "description": "HighlightsCelebrate New Year's Eve 2027 at Atlantis Xperience, HSR Layout.Featuring international artists Le Klown and Teefla.Underground techno and high-energy",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/22/cdd993406cc8f48563d2c56fe5f4688e.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/22/a8fc06e8e6d04a2f8b304757fc9e6c2f.png"
+    ],
+    "startDate": "2026-12-31T20:30:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Atlantis",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "SY NO 38, 38/5, Sarjapur - Marathahalli Rd, Agara Village, 1st Block Koramangala, HSR Layout, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.923942,
+        "longitude": 77.640308
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "ATLANTIS",
+      "url": "https://highape.com/bangalore/organisers/atlantis-e84401ad27"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/atlantis-experience-nye-2027-ft-le-klown-teefla-upt1uubkwn",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "LE KLOWN",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/12/22/e839f8dadab7fde03dd9e629a3c2668b.jpg",
+        "url": "https://highape.com/bangalore/artists/le-klown-rzlz"
+      },
+      {
+        "@type": "Person",
+        "name": "Teefla",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/12/22/c33de1c351a28894f25dbf3e4c625cab.jpg",
+        "url": "https://highape.com/bangalore/artists/teefla-bgbx"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Atlantic 2027 – Biggest Open Air Poolside NYE",
     "url": "https://highape.com/bangalore/events/atlantis-nye-2027-open-sky-a-night-beyond-imagination-g8gpzw40mc",
     "description": "HighlightsBengaluru’s grand open-air poolside New Year celebrationSpectacular poolside ambience under the open skyCelebrity DJ performancesBollywood, commercial",
@@ -4012,6 +4067,53 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Let The Countdown Begin 2027 – New Year’s Eve at Cinders",
+    "url": "https://highape.com/bangalore/events/countdown-to-2027-exbfbs8lho",
+    "description": "HighlightsUnlimited food with an extensive selection of starters, festive dishes and rooftop barbeque specialities.Unlimited alcoholic and non-alcoholic beverag",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/22/9f370dbbbcd1f6e5104a92882af168f4.jpg"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Lavender Premier",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "46, 1st Main Rd, Gokula 1st Stage, Mathikere, Yeswanthpur, Bengaluru, Karnataka 560054, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.02824,
+        "longitude": 77.558947
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "lavender premier",
+      "url": "https://highape.com/bangalore/organisers/new-year-2027-5bl15"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/countdown-to-2027-exbfbs8lho",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "lavender premier",
+        "url": "https://highape.com/bangalore/organisers/new-year-2027-5bl15"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Cubora 2027 - A New Beginning | NYE ft. NY & Revibe",
     "url": "https://highape.com/bangalore/events/cubora-2027-a-new-beginning-nye-ft-ny-revibe-cubora-koramangala-sx7zmm8alr",
     "description": "HighlightsNew Year's Eve celebration at Cubora, Koramangala.Live DJ performances by NY and Revibe.Bollywood and commercial music throughout the night.Unlimited ",
@@ -4591,6 +4693,72 @@
         "@type": "Organization",
         "name": "HOD - House Of Dopamine",
         "url": "https://highape.com/bangalore/organisers/khushi-s-g-6b5ce5a5aa"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Dreamstate 2027 – The Musical Journey | NYE at Sk",
+    "url": "https://highape.com/bangalore/events/dreamstate-2027-the-musical-journey-nye-at-sk-oy493ivq2h",
+    "description": "HighlightsCelebrate New Year's Eve 2027 at Dreamstate – The Musical Journey.Featuring Shivabudha, Shesha, Reny and Blackout.Experience progressive techno and me",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/947e5b4400f584751c8e6bb64b8250e4.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "SRS Springs Hotel and Spa",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "before, Urvasi 19, Siddaiah Rd, off JC Road, opp. Lions eye hospital, Doddamavalli, Sudhama Nagar, Bengaluru, Karnataka 560027, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.956742,
+        "longitude": 77.58357
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "siaentertainments",
+      "url": "https://highape.com/bangalore/organisers/sia"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/dreamstate-2027-the-musical-journey-nye-at-sk-oy493ivq2h",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Shivabudha",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/04/29/1f3649b0dc3f5d7abc21b499ca2838ae.jpg",
+        "url": "https://highape.com/bangalore/artists/shivabudha-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "Shesha",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/05/06/ab1e845243cb89cbbea85bcad56b13ff.png",
+        "url": "https://highape.com/bangalore/artists/shesha-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Reny",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-reny-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "MANNY",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/manny-o1cv"
       }
     ]
   },
@@ -8712,6 +8880,57 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Naughty Young Desi's - Christmas Party",
+    "url": "https://highape.com/bangalore/events/naughty-young-desi-s-christmas-party-08t16s0cp1",
+    "description": "HighlightsA festive Christmas celebration with a desi party twistHigh-energy DJ music and dance floor entertainmentChristmas-themed party atmosphereCelebrate wi",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/2eea310da6ddd4effe4e3b4fd115006a.png",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/3ba253ad76f6cbf19d204efe88e8b052.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/4f0c8bb59c18ef05b96b7c841f3ee599.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/66d7933cfd1012ec4b7db22c1cad2715.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/4933bf0af1c70b58b7c6647a20916b4b.jpg"
+    ],
+    "startDate": "2026-12-25T20:00:00+05:30",
+    "endDate": "2026-12-26T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Skydance Arena",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mantri Avenue, Koramangala 8th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.945736,
+        "longitude": 77.619867
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Fireball Entertainments",
+      "url": "https://highape.com/bangalore/organisers/fireball"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/naughty-young-desi-s-christmas-party-08t16s0cp1",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Fireball Entertainments",
+        "url": "https://highape.com/bangalore/organisers/fireball"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Neon Theme NYE 2027 – Celebrity DJ Night",
     "url": "https://highape.com/bangalore/events/neon-theme-nye-2027-celebrity-dj-night-b2chsacjx8",
     "description": "HighlightsCelebrate New Year's Eve 2027 with an electrifying neon-themed party in Bengaluru.Enjoy an exciting mix of Bollywood, Tamil, Telugu, Malayalam, and Ka",
@@ -9569,6 +9788,53 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "New Year House Party 2027 – Koramangala",
+    "url": "https://highape.com/bangalore/events/new-year-house-party-ye101i0p05",
+    "description": "HighlightsCelebrate New Year 2027 at an exclusive house party.Enjoy a lively party atmosphere in Koramangala.Music, dancing and non-stop celebrations.A perfect ",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/9bcbc4582777567a355ba403c8bfecfc.png"
+    ],
+    "startDate": "2026-12-31T18:00:00+05:30",
+    "endDate": "2027-01-01T10:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Heritage Haven Spacez Villa",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "64, Sidharata Colony, Santhosapuram, 2nd Block, Koramangala, Bengaluru, Karnataka 560068, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.924501,
+        "longitude": 77.619471
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "House party",
+      "url": "https://highape.com/bangalore/organisers/house-party-oazpk"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/new-year-house-party-ye101i0p05",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "House party",
+        "url": "https://highape.com/bangalore/organisers/house-party-oazpk"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "New Year Jashn 2027 At Badmaash E-city",
     "url": "https://highape.com/bangalore/events/new-year-jashn-2027-at-badmaash-e-city-opmq49q8c1",
     "description": "HighlightsLive performance by DJ RaviBollywood, Punjabi, BollyTech &amp; Commercial musicPremium rooftop New Year celebrationGrand midnight countdown to 2027Sig",
@@ -10349,6 +10615,100 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "New Year's Eve Rooftop Countdown 2027 at Biere Kraft",
+    "url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-4e1ff1jiqv",
+    "description": "HighlightsCelebrate New Year's Eve on the rooftop at Biere Kraft Brew &amp; Kitchen.Enjoy unlimited food and beverages, including mocktails, cocktails, beer, wi",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/21/e368a842a1f34356193caf723be0c0a9.jpg"
+    ],
+    "startDate": "2026-12-31T21:00:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Biere Kraft",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 62/02, Opposite EMC2 Corporation, From Marathalli to K R Puram, Outer Ring Rd, Doddanekkundi, Mahadevapura, Bengaluru, Karnataka 560048, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.982011,
+        "longitude": 77.692733
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "BIEREKRAFT BREW & KITCHEN",
+      "url": "https://highape.com/bangalore/organisers/bierekraft-brew-kitchen-uxs5i"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-4e1ff1jiqv",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "BIEREKRAFT BREW & KITCHEN",
+        "url": "https://highape.com/bangalore/organisers/bierekraft-brew-kitchen-uxs5i"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "New Year's Eve Rooftop Countdown 2027 at Biere Kraft",
+    "url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-6onoxb948l",
+    "description": "HighlightsCelebrate New Year's Eve with stunning rooftop views of Outer Ring Road.Live DJ and music performances to keep the celebrations going.Enjoy a vibrant ",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/23/30367595e9f6faaa390f92842d8ff144.jpg"
+    ],
+    "startDate": "2026-12-31T21:00:00+05:30",
+    "endDate": "2027-01-01T00:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Biere Kraft",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 62/02, Opposite EMC2 Corporation, From Marathalli to K R Puram, Outer Ring Rd, Doddanekkundi, Mahadevapura, Bengaluru, Karnataka 560048, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.982011,
+        "longitude": 77.692733
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "BIEREKRAFT BREW & KITCHEN",
+      "url": "https://highape.com/bangalore/organisers/bierekraft-brew-kitchen-uxs5i"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/new-year-s-eve-rooftop-countdown-2027-at-biere-kraft-6onoxb948l",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "BIEREKRAFT BREW & KITCHEN",
+        "url": "https://highape.com/bangalore/organisers/bierekraft-brew-kitchen-uxs5i"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Opening Bell 2027 – New Year's Eve Party at Tipsy Bull",
     "url": "https://highape.com/bangalore/events/new-year-s-event-opening-bell-2027-jbcuhi57h8",
     "description": "HighlightsCelebrate New Year's Eve at Tipsy Bull, Koramangala.Live DJ set with high-energy music.Curated selection of premium spirits.Spectacular midnight fire ",
@@ -10642,6 +11002,54 @@
         "@type": "Organization",
         "name": "Shane Events",
         "url": "https://highape.com/bangalore/organisers/shane-events-5iebg"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Nolimits Music Festival Ft DJ Suketu",
+    "url": "https://highape.com/bangalore/events/nolimits-music-festival-ft-dj-suketu-qr5v182hm1",
+    "description": "HighlightsDJ Night ft DJ SuketuBollywood NightDance FloorFood &amp; DrinksGreat AmbienceMouthwatering AppetizersCocktails and MocktailsGet ready to experience a",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/e271abe71d6671bcbfaadfa5cc3ca7ce.jpg"
+    ],
+    "startDate": "2027-01-09T20:00:00+05:30",
+    "endDate": "2027-01-10T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "NoLimmits Lounge and Club",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bengaluru, Ashok Nagar, Bangalore Urban, Karnataka, India, 560025,",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.970303,
+        "longitude": 77.610947
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Nolimmits Lounge & Club",
+      "url": "https://highape.com/bangalore/organisers/nolimmits-lounge-club-9ubdh"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/nolimits-music-festival-ft-dj-suketu-qr5v182hm1",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Suketu",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/09/28/d1e3b3c80a8f8ac259102631de26e411.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-suketu"
       }
     ]
   },
@@ -11753,6 +12161,126 @@
         "name": "DJ VeeJay",
         "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/22/6a59523b669ca38cd0b541eeb4952376.png",
         "url": "https://highape.com/bangalore/artists/dj-veejay"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Project 2027 – NYE at HSR",
+    "url": "https://highape.com/bangalore/events/project-2027-hsr-cgj2lnyn68",
+    "description": "HighlightsCelebrate New Year 2027 at PROJECT 2027, Shift Lounge, HSR Layout.Featuring DJ SID, DJ NICK8 and DJ SHIVAJI.Unlimited food and drinks on the 2nd and 3",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/21/3553fe58e0fbb342bf5dba2bf3a28091.jpg"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Shift Lounge - HSR Layout",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3rd and 4th floor, Sector 3 1085, 14th Main Road, 18th Cross Rd, Sector 4, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.911884,
+        "longitude": 77.638788
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Shift Lounge Bar & Kitchen",
+      "url": "https://highape.com/bangalore/organisers/shift-hsr-layout-6c1da88682"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/project-2027-hsr-cgj2lnyn68",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Nick8",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-nick8-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Shivaji",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-shivaji-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Sid",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2025/12/26/ff06e0f25dea744a9cbaebdb1a888a83.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-sid-lavwqgkolg"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Project 2027 – New Year's Eve at Shift Lounge",
+    "url": "https://highape.com/bangalore/events/project-2027-marathahalli-ci9hhdrfpn",
+    "description": "HighlightsWelcome 2027 with an exciting New Year's Eve celebration at Shift Lounge, Marathahalli.Dance to electrifying sets by DJ SID, DJ NICK8 and DJ SHIVAJI.E",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/233a6e4f756b8bd600c25c2b3480aa82.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Shift Lounge - Marathahalli",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "172/5, OUTER RING ROAD, KADUBEESANAHALL, PANATHUR, above BLOOM HUB || ORR, Marathahalli, Bengaluru, Karnataka 560037, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.946762,
+        "longitude": 77.699019
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "shift lounge marathahalli",
+      "url": "https://highape.com/bangalore/organisers/shift-lounge-marathahalli-59b1deff34"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/project-2027-marathahalli-ci9hhdrfpn",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Nick8",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-nick8-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Shivaji",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-shivaji-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "Dj SID",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/10/12/69456874ec7b3be935fe0b5d187b9fbd.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-sid-el5z"
       }
     ]
   },
@@ -14735,6 +15263,54 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Midnight Gala 2027 – NYE at Bombay Talkies",
+    "url": "https://highape.com/bangalore/events/the-midnight-gala-2027-nye-at-bombay-talkies-60dhdy9nql",
+    "description": "HighlightsCelebrate New Year's Eve 2027 at Bombay Talkies, Forum Rex Walk, Brigade Road.Featuring DJ Aryan for an electrifying musical experience.Live music and",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/c74608d70708d6c3ca32533e05192b4b.jpg"
+    ],
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Bombay Talkies / Dishkeyaun",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd level, Forum Rex Walk, Brigade Rd, B Block, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.972609,
+        "longitude": 77.607028
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "M4 ENTERTAINMENT",
+      "url": "https://highape.com/bangalore/organisers/m-entertainment-8d9a0adb7c"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/the-midnight-gala-2027-nye-at-bombay-talkies-60dhdy9nql",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Aryan",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-aryan"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "The Naughty List – Christmas Eve Party",
     "url": "https://highape.com/bangalore/events/the-naughty-list-christmas-eve-at-badmaash-koramangala-nuuxlidjej",
     "description": "HighlightsChristmas Eve celebration at Badmaash, KoramangalaFeaturing OPPOZIT liveFestive Christmas décor and dedicated Christmas photo boothFree shooters for l",
@@ -16449,6 +17025,72 @@
         "@type": "Organization",
         "name": "Varahievents.online",
         "url": "https://highape.com/bangalore/organisers/varahi-events-2pfcf"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "ZEVENT x FAT OWL – NYE 2027",
+    "url": "https://highape.com/bangalore/events/zevent-x-fat-owl-nye-2027-2pmky4qlx5",
+    "description": "HighlightsWelcome 2027 with ZEVENT and FAT OWL at an electrifying New Year's Eve celebration.Featuring an exciting artist lineup: Shreyas, Mental Machine, IHATE",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/24/f55245ae392af0dce61dc2a37d7fbebe.jpg"
+    ],
+    "startDate": "2026-12-31T18:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Fat Owl - Gastropub",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 610, 100ft Ring Road, 15th Cross Rd, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.906552,
+        "longitude": 77.581209
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Zevent Entertainment",
+      "url": "https://highape.com/bangalore/organisers/zevent-entertainment-f9028faec7"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/zevent-x-fat-owl-nye-2027-2pmky4qlx5",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Shreyas",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-shreyas-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "PBNJ - Enchanta",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/pbnj-enchanta-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Astaya",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-astaya-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "Upriser",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/upriser-lavwqgkolg"
       }
     ]
   }

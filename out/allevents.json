@@ -3677,59 +3677,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "The Grand Christmas Table at Lupa",
-    "image": "https://cdn-az.allevents.in/events8/banners/dedf0f40-fe82-11f1-baab-9be2dea46ec2-rimg-w1200-h675-dc080808-gmir.png?v=1797997346",
-    "startDate": "2026-12-24T12:00:00+05:30",
-    "endDate": "2026-12-24T14:30:00+05:30",
-    "url": "https://allevents.in/bangalore/the-grand-christmas-table-at-lupa/4100031359846527",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "LUPA",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "86, Spencers Towers, Haridevpur, Shanthala Nagar, MG Road, Bangalore",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9757614152",
-        "longitude": "77.6046183294"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Christmas calls for a little extra indulgence & Lupa’s traditional & extravagant Christmas feast makes another year of feasting, memorable as ever. Gather your favourite people, settle in for a festive feast, and let us take care of the rest.This Christmas Eve and Christmas Day, Lupa’s Menu takes on",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-23",
-        "availabilityEnds": "2026-12-24T14:30:00+05:30",
-        "validFrom": "2026-12-23",
-        "lowPrice": "3000.00",
-        "highPrice": "3000.00",
-        "price": "3000.00",
-        "url": "https://allevents.in/bangalore/the-grand-christmas-table-at-lupa/4100031359846527"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-23",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-23",
-        "url": "https://allevents.in/bangalore/the-grand-christmas-table-at-lupa/4100031359846527",
-        "price": "3000.00",
-        "name": "Regular Ticket "
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Japan Habba 2027",
     "image": "https://cdn-az.allevents.in/events5/banners/27b17c30-fe83-11f1-baab-9be2dea46ec2-rimg-w1200-h675-dc4858a8-gmir.jpg?v=1797997468",
     "startDate": "2027-01-09T09:00:00+05:30",
@@ -3871,6 +3818,67 @@
         "@type": "Organization",
         "name": "Comicast Society",
         "url": "https://allevents.in/org/comicast-society/27077893"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Dj Curl Pre New year India Tour",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b28d4a20e4ba.jpg",
+    "startDate": "2026-12-26T19:00:00+05:30",
+    "endDate": "2026-12-27T01:00:00+05:30",
+    "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India, Bangalore, India",
+        "postalCode": "560095",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9340421",
+        "longitude": "77.6156348"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Get ready to kick off the holiday season in style! Join us for the electrifying Dj Curl Pre New Year India Tour in the heart of Bengaluru. This is not just an event; it’s an experience filled with the best south banger music that'll keep you dancing all night long!🎉 Date: 26th December 2026🕖 Time: 0",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-11",
+        "availabilityEnds": "2026-12-27T01:00:00+05:30",
+        "validFrom": "2026-11-11",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-11-11",
+        "availabilityEnds": "2026-12-27T01:00:00+05:30",
+        "validFrom": "2026-11-11",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
+        "availability": "https://schema.org/InStock",
+        "name": "Party Peoples Guest List 🥂"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "Party Peoples ",
+        "url": "https://allevents.in/org/party-peoples/28071943"
       }
     ]
   },
