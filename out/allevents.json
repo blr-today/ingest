@@ -2094,6 +2094,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Insecure by Gokul Kumar",
+    "image": "https://cdn-az.allevents.in/events5/banners/5a53e400-f606-11f1-817f-878d2d3e68a8-rimg-w1200-h600-dc080808-gmir.jpg?v=1797064257",
+    "startDate": "2027-01-09T19:00:00+05:30",
+    "endDate": "2027-01-09T20:30:00+05:30",
+    "url": "https://allevents.in/bangalore/insecure-by-gokul-kumar/3900031277994157",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "The Comedy Theatre, Indiranagar: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3rd floor, 950, Bayt Towers, 12th Main Road, HAL, Indiranagar, Bengaluru, Karnataka 560008, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9701",
+        "longitude": "77.6393"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Insecure is Gokul Kumar s latest comedy hour. New tour with new jokes.This show is about confidence, or rather the lack of it and all the stories that display his insecurities! He is touring the country with his new hour, so come experience the funny LIVE!",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-12",
+        "availabilityEnds": "2027-01-09T20:30:00+05:30",
+        "validFrom": "2026-12-12",
+        "url": "https://allevents.in/bangalore/insecure-by-gokul-kumar/3900031277994157"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Chapter 27 : The Yard New Year Carnival",
     "image": "https://cdn-az.allevents.in/events8/banners/32434ef0-fbcf-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc080808-gmir.jpg?v=1797700274",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -3747,7 +3786,7 @@
     "name": "ComicCast Society: Live Stand-Up Comedy Evening",
     "image": "https://cdn2.allevents.in/thumbs/thumb697b51f9dfe21.jpg",
     "startDate": "2026-01-30T20:00:00+05:30",
-    "endDate": "2026-12-25T21:30:00+05:30",
+    "endDate": "2027-12-31T21:30:00+05:30",
     "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
@@ -3775,7 +3814,7 @@
         "availability": "https://schema.org/InStock",
         "priceCurrency": "INR",
         "availabilityStarts": "2026-01-29",
-        "availabilityEnds": "2026-12-25T21:30:00+05:30",
+        "availabilityEnds": "2027-12-31T21:30:00+05:30",
         "validFrom": "2026-01-29",
         "lowPrice": "299.00",
         "highPrice": "299.00",
@@ -3786,7 +3825,7 @@
         "@type": "Offer",
         "priceCurrency": "INR",
         "availabilityStarts": "2026-01-29",
-        "availabilityEnds": "2026-12-25T21:30:00+05:30",
+        "availabilityEnds": "2027-12-31T21:30:00+05:30",
         "validFrom": "2026-01-29",
         "price": "299.00",
         "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
@@ -3797,8 +3836,30 @@
         "@type": "Offer",
         "priceCurrency": "INR",
         "availabilityStarts": "2026-04-24",
-        "availabilityEnds": "2026-12-25T21:30:00+05:30",
+        "availabilityEnds": "2027-12-31T21:30:00+05:30",
         "validFrom": "2026-04-24",
+        "price": "299.00",
+        "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
+        "availability": "https://schema.org/InStock",
+        "name": "Performer without Bringer"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-23",
+        "availabilityEnds": "2027-12-31T21:30:00+05:30",
+        "validFrom": "2026-12-23",
+        "price": "299.00",
+        "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
+        "availability": "https://schema.org/InStock",
+        "name": "Performer without Bringer"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-23",
+        "availabilityEnds": "2027-12-31T21:30:00+05:30",
+        "validFrom": "2026-12-23",
         "price": "299.00",
         "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
         "availability": "https://schema.org/InStock",
@@ -3810,128 +3871,6 @@
         "@type": "Organization",
         "name": "Comicast Society",
         "url": "https://allevents.in/org/comicast-society/27077893"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Dj Curl Pre New year India Tour",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b28d4a20e4ba.jpg",
-    "startDate": "2026-12-26T19:00:00+05:30",
-    "endDate": "2026-12-27T01:00:00+05:30",
-    "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India",
-      "address": {
-        "@type": "PostalAddress",
-        "name": "Cubora - A luxury nightclub experience, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka, India, Bangalore, India",
-        "postalCode": "560095",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9340421",
-        "longitude": "77.6156348"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready to kick off the holiday season in style! Join us for the electrifying Dj Curl Pre New Year India Tour in the heart of Bengaluru. This is not just an event; it’s an experience filled with the best south banger music that'll keep you dancing all night long!🎉 Date: 26th December 2026🕖 Time: 0",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-27T01:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-11-11",
-        "availabilityEnds": "2026-12-27T01:00:00+05:30",
-        "validFrom": "2026-11-11",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/dj-curl-pre-new-year-india-tour-tickets/80002062757895",
-        "availability": "https://schema.org/InStock",
-        "name": "Party Peoples Guest List 🥂"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Party Peoples ",
-        "url": "https://allevents.in/org/party-peoples/28071943"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Big Bash 2027 – New Year’s Eve Celebrations at Eagleton The Golf Resort",
-    "image": "https://cdn2.allevents.in/thumbs/thumb6b2519052d39d.jpg",
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2027-01-01T01:00:00+05:30",
-    "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Eagleton The Golf Resort",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "off Bangalore - Mysore Highway, Shyanamangala Cross, Bidadi, Mysore Rd, Shyanumangala, Karnataka 562109, India",
-        "postalCode": "562109",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.7979759",
-        "longitude": "77.4127733"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "EVENT DESCRIPTION:Step into an evening of grandeur, glamour, and high-energy entertainment at The Big Bash 2027, the flagship New Year Eve gala at Eagleton - The Golf Resort. Set against a stunning poolside backdrop, this celebration brings together live music, gourmet dining, and festive extravagan",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-18",
-        "availabilityEnds": "2027-01-01T01:00:00+05:30",
-        "validFrom": "2026-12-18",
-        "lowPrice": "5999.00",
-        "highPrice": "5999.00",
-        "price": "5999.00",
-        "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-18",
-        "availabilityEnds": "2027-01-01T01:00:00+05:30",
-        "validFrom": "2026-12-18",
-        "price": "5999.00",
-        "url": "https://allevents.in/bangalore/the-big-bash-2027-new-years-eve-celebrations-at-eagleton-the-golf-resort-tickets/80005134934993",
-        "availability": "https://schema.org/InStock",
-        "name": "Entry For Couples"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "Eagleton - The Golf Resort",
-        "url": "https://allevents.in/org/eagleton-the-golf-resort/23605094"
       }
     ]
   },
@@ -4125,5 +4064,61 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "Ship it or sell it before midnight.\n\n\n\nShip Night is an all-night build-and-sell night at Hackyard House in Bengaluru, hosted by the founders living in the house.\n\n\n\nTwo tracks\n\nShip: get a feature live tonight.\n\nSell: close a paying user tonight.\n\nHow it runs\n\nEvery rupee earned during the night go"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Hackyard House Demo Day · Cohort 01",
+    "image": "https://cdn-az.allevents.in/events6/banners/74b06e70-fc57-11f1-baab-9be2dea46ec2-rimg-w1200-h1200-dc080818-gmir.png?v=1797758797",
+    "startDate": "2027-01-23T16:00:00+00:00",
+    "endDate": "2027-01-23T20:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/hackyard-house-demo-day-·-cohort-01/4700031330859337",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.910729760045",
+        "longitude": "77.608313418139"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "After four weeks of building under one roof in Bengaluru, the founders of Hackyard House Cohort 01 take the stage.\n\nEvery founder was picked by interview. For four weeks they've lived and worked together: setting a goal every Monday, building and selling all week, and demoing what moved every Saturd"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Gemini Audio Sprint: Startup Edition",
+    "image": "https://cdn-az.allevents.in/events10/banners/23fc1ab0-fe96-11f1-baab-9be2dea46ec2-rimg-w1024-h1024-dc080818-gmir.jpg?v=1798005622",
+    "startDate": "2027-01-12T11:00:00+00:00",
+    "endDate": "2027-01-12T15:30:00+00:00",
+    "url": "https://allevents.in/bengaluru/gemini-audio-sprint-startup-edition/4700031360439422",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.962971135207",
+        "longitude": "77.579281233472"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Live demos and a practical look at Google DeepMind's newest Gemini audio models.\n\nAbout the event\n\nOver a few weeks in December 2026, Google DeepMind shipped a fresh lineup of audio models: Gemini 4 Live Translate, Gemini Transcribe 1 and Transcribe Live 1, Lyria 4, Gemini Live 1, and Gemini Live Du"
   }
 ]
