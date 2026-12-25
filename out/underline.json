@@ -713,6 +713,74 @@
   {
     "@context": "https://schema.org",
     "@type": "SocialEvent",
+    "description": "This is a community meetup for \nMagic: The Gathering\n, one of the world’s most popular card games. If you are curious about game and don’t know where to start, or are already a player looking to find others to play with in-person, this is for you!\n\nWho are ReRoll Board Games?\n\nWe’re a couple of friends who are trying to build a community around tabletop gaming in Bangalore. We’ve been doing this part time for almost 8 years now.\n\nYou can follow us on Instagram at \n@ReRollBLR\n and \njoin our WhatsApp group \n.",
+    "endDate": "2026-12-26T23:00:00.000+05:30",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "image": "https://underline.center/uploads/default/original/1X/648ccd6cad9b66fb9632156ffc8ee2c320af975c.jpeg",
+    "inLanguage": "en",
+    "keywords": [
+      "UNDERLINE",
+      "INDIRANAGAR"
+    ],
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "postalCode": "560071",
+        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9672549,
+        "longitude": 77.6367397
+      },
+      "name": "Underline Center"
+    },
+    "maximumAttendeeCapacity": 45,
+    "maximumPhysicalAttendeeCapacity": 45,
+    "name": "Magic: The Gathering with ReRoll Board Games",
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 349,
+      "offerCount": 2,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/SoldOut",
+          "availabilityEnds": "2026-12-26T12:30:00.000Z",
+          "name": " Early Bird - Casual Play",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/magic-the-gathering-with-reroll-board-games-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-26T17:30:00.000Z",
+          "name": " Regular Ticket - Casual Play",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/magic-the-gathering-with-reroll-board-games-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/magic-the-gathering-with-reroll-board-games-buy-tickets"
+    },
+    "sameAs": [
+      "https://www.district.in/magic-the-gathering-with-reroll-board-games/event",
+      "https://magic.wizards.com/en/intro"
+    ],
+    "startDate": "2026-12-26T18:00:00.000+05:30",
+    "url": "https://underline.center/t/magic-the-gathering-with-reroll-board-games/130"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SocialEvent",
     "description": "The Open Stage Jam is where you get to step in and play, and try your hand at doing some improv on stage!\n\nWe’ll set up simple scenes and scenarios, guide you, and keep things moving so you’re never left figuring it out on your own. You can jump in for a scene or two, try something new, and step back whenever you like.\n\nIt’s a space that’s designed to be easy to enter, and built for taking small risks. You might come in just to watch, but we’re hoping you’ll leave having played.\n\nWho are Improv Lore?\n\nWe are a Bangalore-based community-theatre troupe, working towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.\n\nYou can follow us on Instagram at \n@improvlore\n and \njoin our WhatsApp community\n.",
     "endDate": "2026-12-26T13:00:00.000+05:30",
     "eventAttendanceMode": "OfflineEventAttendanceMode",
@@ -901,123 +969,5 @@
     ],
     "startDate": "2026-12-25T21:00:00.000+05:30",
     "url": "https://underline.center/t/the-silliest-show-tonight-by-improv-lore/678"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SocialEvent",
-    "description": "When was the last time you put a jigsaw puzzle together? Puzzles are for everyone! Whether you loved puzzles as a kid or enjoy them now; do them solo or with friends and family; take your time or love to blitz a puzzle - Jigsaw Junkies is for you!\n\nJoin us for a relaxed off-screen afternoon in a social setting while you put together beautiful images. We’ve tied up with some of India’s most innovative puzzle companies to bring you new and exciting jigsaws to solve during this day-long event!\n\nCome alone, with a partner, with friends or family! We will have something for everyone. (Under-18s may attend if accompanied by an adult.)\n\nWho is Playful Pursuits?\n\nWe are Bangalore’s first jigsaw puzzle meetup group, providing a space for puzzle enthusiasts to come together to solve jigsaws, swap and sell their puzzles, and compete in speed puzzling! We meet in-person every Monday and on the occasional weekend.\n\nYou can follow us on Instagram at \n@playful.pursuits\n and \njoin our WhatsApp group\n.",
-    "endDate": "2026-12-25T19:00:00.000+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "image": "https://underline.center/uploads/default/original/1X/00284eb442bfa30423b2684f41caa2ba85448577.jpeg",
-    "inLanguage": "en",
-    "keywords": [
-      "UNDERLINE",
-      "INDIRANAGAR"
-    ],
-    "location": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "postalCode": "560071",
-        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672549,
-        "longitude": 77.6367397
-      },
-      "name": "Underline Center"
-    },
-    "maximumAttendeeCapacity": 45,
-    "maximumPhysicalAttendeeCapacity": 45,
-    "name": "Jigsaw Junkies by Playful Pursuits",
-    "offers": {
-      "@type": "AggregateOffer",
-      "highPrice": 449,
-      "lowPrice": 349,
-      "offerCount": 3,
-      "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/SoldOut",
-          "availabilityEnds": "2026-12-25T08:30:00.000Z",
-          "name": "Early Bird",
-          "price": 349,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
-        },
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/SoldOut",
-          "availabilityEnds": "2026-12-25T08:30:00.000Z",
-          "name": "Regular Ticket",
-          "price": 399,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
-        },
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-25T13:30:00.000Z",
-          "name": "Late Bird",
-          "price": 449,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
-        }
-      ],
-      "priceCurrency": "INR",
-      "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"
-    },
-    "sameAs": [
-      "https://www.district.in/jigsaw-junkies-by-playful-pursuits/event",
-      "https://playfulpursuits.in/chat"
-    ],
-    "startDate": "2026-12-25T14:00:00.000+05:30",
-    "url": "https://underline.center/t/jigsaw-junkies-by-playful-pursuits/55"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SocialEvent",
-    "description": "This is a community meetup for \nMagic: The Gathering\n, one of the world’s most popular card games. If you are curious about game and don’t know where to start, or are already a player looking to find others to play with in-person, this is for you!\n\nWho are ReRoll Board Games?\n\nWe’re a couple of friends who are trying to build a community around tabletop gaming in Bangalore. We’ve been doing this part time for almost 8 years now.\n\nYou can follow us on Instagram at \n@ReRollBLR\n and \njoin our WhatsApp group \n.",
-    "endDate": "2026-12-19T23:00:00.000+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "image": "https://underline.center/uploads/default/original/1X/648ccd6cad9b66fb9632156ffc8ee2c320af975c.jpeg",
-    "inLanguage": "en",
-    "keywords": [
-      "UNDERLINE",
-      "INDIRANAGAR"
-    ],
-    "location": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "postalCode": "560071",
-        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672549,
-        "longitude": 77.6367397
-      },
-      "name": "Underline Center"
-    },
-    "maximumAttendeeCapacity": 45,
-    "maximumPhysicalAttendeeCapacity": 45,
-    "name": "Magic: The Gathering with ReRoll Board Games",
-    "offers": null,
-    "sameAs": [
-      "https://www.district.in/magic-the-gathering-with-reroll-board-games/event",
-      "https://magic.wizards.com/en/intro"
-    ],
-    "startDate": "2026-12-19T18:00:00.000+05:30",
-    "url": "https://underline.center/t/magic-the-gathering-with-reroll-board-games/130"
   }
 ]
