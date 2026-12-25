@@ -215,7 +215,43 @@
     "maximumAttendeeCapacity": 45,
     "maximumPhysicalAttendeeCapacity": 45,
     "name": "Tabletop Thursday with ReRoll Board Games",
-    "offers": null,
+    "offers": {
+      "@type": "AggregateOffer",
+      "highPrice": 399,
+      "lowPrice": 299,
+      "offerCount": 3,
+      "offers": [
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-31T13:30:00.000Z",
+          "name": "Early Bird ",
+          "price": 299,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-31T13:30:00.000Z",
+          "name": "Regular Ticket",
+          "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-31T17:30:00.000Z",
+          "name": "Walk-In",
+          "price": 399,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+        }
+      ],
+      "priceCurrency": "INR",
+      "url": "https://www.district.in/events/tabletop-thursday-with-reroll-board-games-buy-tickets"
+    },
     "sameAs": [
       "https://www.district.in/tabletop-thursday-with-reroll-board-games/event"
     ],
@@ -802,7 +838,7 @@
           "@type": "Offer",
           "availability": "http://schema.org/InStock",
           "availabilityEnds": "2026-12-25T13:30:00.000Z",
-          "name": "Late Bird Ticket",
+          "name": "Late Bird",
           "price": 449,
           "priceCurrency": "INR",
           "url": "https://www.district.in/events/jigsaw-junkies-by-playful-pursuits-buy-tickets"

@@ -444,7 +444,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -543,7 +543,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 19,
+    "remainingAttendeeCapacity": 18,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -1478,7 +1478,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 53,
+    "remainingAttendeeCapacity": 52,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -2382,7 +2382,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 712,
+    "remainingAttendeeCapacity": 599,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2427,7 +2427,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 712,
+    "remainingAttendeeCapacity": 599,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2472,7 +2472,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 1000,
-    "remainingAttendeeCapacity": 712,
+    "remainingAttendeeCapacity": 599,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3178,7 +3178,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 180,
+    "remainingAttendeeCapacity": 174,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -3416,7 +3416,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 81,
+    "remainingAttendeeCapacity": 79,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -3461,7 +3461,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 199,
+    "remainingAttendeeCapacity": 196,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3738,7 +3738,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 92,
+    "remainingAttendeeCapacity": 84,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3804,56 +3804,6 @@
       "Wellness",
       "Active",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Christmas Morning Yoga + Brunch",
-    "description": "Spend your Christmas morning with us!This Christmas morning, we're getting together for some active movement, good food, and a little festive cheer! Join us for an Active Yoga session with Sandhya, followed by a nourishing, buffet-style plant-based brunch specially put together by our chefs. It's a lovely way to start off the holiday, take a little time for yourself, and enjoy some nourishing food and company along the way.Our Active Yoga session with Sandhya will focus on building strength and active flexibility. You can expect a feel-good practice that gets your body moving and leaves you feeling refreshed and energised for the day ahead!Open to all fitness levels, including beginners!So if you're in Bangalore this Christmas, we'd love for you to spend the morning with us! Come with friends or family, or come on your own. It's a chance to catch up with familiar faces, meet a few new ones, and enjoy a little time together over the holidays.And if yoga isn't your thing, you're welcome to join us just for brunch and enjoy the festive spread with our Studio community!Ticket Options:Yoga + Brunch: Join Sandhya's Active Yoga session and enjoy our specially curated Christmas brunch afterwards.Brunch Only: Skip the yoga and join us for a relaxed, festive brunch with the community. You can arrive from 9 am onwards. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/49E6C35CD72D4C539E58D1655E3B80BA_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0FE18627A3EC44A485A9C5F0CE53CB97_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6477A4EAE4F04C2CB3A0A89A341BEAD8_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/2F27AE5DBF96471C90CDE985D80FEC2D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7A4E76751FD64B16B5722DB6253BC1E1_converted_webp.webp"
-    ],
-    "startDate": "2026-12-25T08:00:00+05:30",
-    "endDate": "2026-12-25T11:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Copper + Cloves",
-      "address": "4th Floor, 167, 2nd Stage, 2nd Cross, Shankarnag Rd, Stage 2, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9639148,
-        "longitude": 77.6384238
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 32,
-    "remainingAttendeeCapacity": 31,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1783.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Copper + Cloves / the Studio",
-      "description": "We are all about nourishing food and creating spaces for connection",
-      "url": "https://urbanaut.app/partner/copperandcloves",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/nshsfsskhh-1712642015732ccbnwlogo011jpeg.jpeg"
-    },
-    "url": "https://urbanaut.app/spot/christmasmorningyogabrunch",
-    "keywords": [
-      "Wellness",
-      "Food & drink",
-      "Active",
       "URBANAUT"
     ]
   },
@@ -3936,7 +3886,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 10,
+    "remainingAttendeeCapacity": 8,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4071,7 +4021,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 17,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4115,7 +4065,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 12,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -4203,7 +4153,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 45,
+    "remainingAttendeeCapacity": 44,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4336,7 +4286,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 300,
-    "remainingAttendeeCapacity": 48,
+    "remainingAttendeeCapacity": 26,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4415,7 +4365,7 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/7ADCB739CFA843F598D65189C7D18947_converted_webp.webp"
     ],
-    "startDate": "2027-01-08T19:00:00+05:30",
+    "startDate": "2027-01-08T21:00:00+05:30",
     "endDate": "2027-01-08T23:59:00+05:30",
     "location": {
       "@type": "Place",
@@ -4430,7 +4380,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 387,
+    "remainingAttendeeCapacity": 374,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4708,7 +4658,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 60,
+    "remainingAttendeeCapacity": 57,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4946,7 +4896,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 99,
+    "remainingAttendeeCapacity": 97,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4994,7 +4944,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 8,
-    "remainingAttendeeCapacity": 8,
+    "remainingAttendeeCapacity": 6,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -5094,7 +5044,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 19,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5113,6 +5063,52 @@
     "keywords": [
       "Local",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Commune Oota - A Community Dining Experience",
+    "description": "Come start the year very gay at Beku! 🌈Commune Oota is back for a New Year edition, and we're kicking off the year the best way we know how: around a table, with good food and good company.New to the city and still figuring out where your people are? Grab a seat, share a great meal with fellow queer folks, play a few games, and leave with a friend or two. No small talk survival skills required, we've got activities for that. 🍽️Come hungry, come solo, come as you are. ✨⚠️Disclaimer:This event is queer-exclusive, for members of the LGBTQIA+ community, intended for them to meet other queer folks.This event is only for adults over the age of 21. ﻿This event is only accessible by stairs. By signing up and attending this event, you consent to being photographed and/or filmed. Photos and videos may be used for event documentation, promotional materials, marketing, social media, and other communications related to this event. If you do not wish to be photographed/filmed, please inform the coordinator on-site.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/257C118B97034685AE0B998FB73D718B_converted_webp.webp"
+    ],
+    "startDate": "2027-01-03T13:00:00+05:30",
+    "endDate": "2027-01-03T15:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Beku",
+      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9106601,
+        "longitude": 77.5967054
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 15,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 850.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Beku",
+      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
+      "url": "https://urbanaut.app/partner/beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/commune-oota-a-community-dining-experience-jan",
+    "keywords": [
+      "Leisure",
+      "Local",
+      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -5146,7 +5142,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 100,
+    "remainingAttendeeCapacity": 99,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -5535,6 +5531,50 @@
     "keywords": [
       "Music",
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Sapphic Speed Dating @ Beku",
+    "description": "Sapphic Speed Dating at Beku 💜Meet a bunch of like-minded queer folks, with icebreakers and activities to keep things easy and fun. No awkward silences, we've got you covered. Come for a spark, a new friend, or just a good evening out.⚠️ Disclaimer: This event is open only to Sapphic identifying individualsThis event welcomes poly and aro-ace identifying individualsThis event is open only to individuals aged 21 and aboveThis event is only accessible by stairs. ",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/085D4183C8D94A57BC5E5C765235A889_converted_webp.webp"
+    ],
+    "startDate": "2027-01-02T18:30:00+05:30",
+    "endDate": "2027-01-02T21:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Beku",
+      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9106601,
+        "longitude": 77.5967054
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 25,
+    "remainingAttendeeCapacity": 25,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 399.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Beku",
+      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
+      "url": "https://urbanaut.app/partner/beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/sapphic-speed-dating-beku",
+    "keywords": [
+      "Local",
       "URBANAUT"
     ]
   }

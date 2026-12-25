@@ -66,5 +66,39 @@
       "url": "https://fillum.in/p/533",
       "availability": "https://schema.org/InStock"
     }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ScreeningEvent",
+    "name": "Bad Lieutenant (1992)",
+    "url": "https://fillum.in/screening/6886",
+    "startDate": "2027-01-09T18:00:00+05:30",
+    "image": "https://fillum.in/images/filmbg/3845-tn.jpg",
+    "description": "While investigating a young nun's rape, a corrupt New York City police detective, with a serious drug and gambling addiction, tries to change his ways and find forgiveness.\n\nScreening will be followed by a conversation.",
+    "location": {
+      "@type": "Place",
+      "name": "Untitled Arts Foundation",
+      "address": "Untitled Arts Foundation, Bangalore"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bangalore Film Forum",
+      "url": "https://fillum.in/user/52"
+    },
+    "workPresented": {
+      "@type": "Movie",
+      "name": "Bad Lieutenant",
+      "director": {
+        "@type": "Person",
+        "name": "Abel Ferrara"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": 200,
+      "priceCurrency": "INR",
+      "url": "https://fillum.in/p/538",
+      "availability": "https://schema.org/InStock"
+    }
   }
 ]

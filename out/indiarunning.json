@@ -316,6 +316,49 @@
   },
   {
     "@type": "SportsEvent",
+    "name": "Francis Run 2nd Edition",
+    "url": "https://indiarunning.com/events/francis_run_2nd_edition_11797",
+    "startDate": "2027-01-31T05:30:00+05:30",
+    "endDate": "2027-01-31T05:00:00+05:30",
+    "description": "FRANCIS RUN – 2ND EDITION 2027\nGet ready to run, challenge yourself, and be part of something exciting!\nSt. Francis College, Bengaluru, proudly presents the \n2nd Edition of Francis Run\n, bringing together running enthusiasts, fitness lovers, students, families and the community for an unforgettable running experience.\nScheduled for \n31st January 2027\n at St. Francis College, Koramangala, Bengaluru, Francis Run aims to celebrate fitness, endurance, sportsmanship and the spirit of running. Whether you are an experienced runner, a fitness enthusiast or someone taking your first steps towards a healthier lifestyle, there is a race category for everyone!\nRace Categories\n3K Run\n – A fun and refreshing running experience for everyone.\n5K Run\n – Challenge yourself and push your limits.\n10K Run\n – Take on the ultimate endurance challenge.\nSpecial Early Bird Offer – 20% OFF!\nYou asked, and we extended!\nEnjoy an exclusive \n20% Early Bird Discount\n on registration fees. The offer has now been extended until \n31st December 2026\n.\nThis is your last chance to grab the discounted registration and secure your spot!\nEvent Details\nEvent:\n Francis Run – 2nd Edition\nDate:\n 31st January 2027\nVenue:\n St. Francis College, Koramangala, Bengaluru\nRace Categories:\n 3K | 5K | 10K\nEarly Bird Discount:\n 20% OFF\nLast Date for Discounted Registration:\n 31st December 2026\nBe Part of the Run!\nEvery step counts, every kilometre matters, and every runner has a story to tell. Come, be part of the excitement, challenge your limits and make memories at Francis Run 2027.\nDon't miss out! Register now and get ready to run!\nFor Registration:\n \nhttps://events.stfranciscollege.edu.in/francisrun2edn/\nFor Enquiries:\n 9148175831",
+    "image": "https://race-registration-cdn.indiarunning.com/events/2027/01/31/10897/banner1798084391200",
+    "location": {
+      "@type": "Place",
+      "name": "3rd Block",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "8th Main Rd, 3rd Block, Koramangala 1A Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560034",
+        "addressCountry": "India"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9259008,
+        "longitude": 77.6299006
+      }
+    },
+    "sport": "Running",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "5k",
+        "price": "650",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "10k",
+        "price": "650",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      }
+    ]
+  },
+  {
+    "@type": "SportsEvent",
     "name": "Terry Fox Run 2027",
     "url": "https://indiarunning.com/events/terry_fox_run_2027_35188",
     "startDate": "2027-01-31T08:00:00+05:30",
@@ -388,7 +431,8 @@
         "@type": "Offer",
         "name": "5k",
         "price": "809.10",
-        "priceCurrency": "INR"
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
       },
       {
         "@type": "Offer",
@@ -507,42 +551,6 @@
         "@type": "Offer",
         "name": "10k",
         "price": "999",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      }
-    ]
-  },
-  {
-    "@type": "SportsEvent",
-    "name": "Women's Day Run",
-    "url": "https://indiarunning.com/events/womens_day_run_57318",
-    "startDate": "2027-03-07T06:00:00+05:30",
-    "endDate": "2027-03-07T05:00:00+05:30",
-    "description": "WOMEN'S DAY RUN 2027\nRun • Empower • Inspire\n7th March 2027 | Bengaluru\nMore Than a Run. A Movement with a Purpose.\nThis Women's Day, let's celebrate the strength, courage, determination and achievements of women through the power of running!\nKarunavayu Foundation, in association with the fitness community, is organising the \nWomen's Day Run 2027\n on 7th March 2027 in Bengaluru, bringing together women, men, families, fitness enthusiasts and people from all walks of life for a meaningful cause.\nBut this initiative is about much more than crossing a finish line.\nIt is about encouraging women to prioritise their health, embrace fitness, build confidence and recognise the importance of physical and mental well-being. It is about creating awareness that taking care of oneself is not a luxury but a necessity.",
-    "image": "https://race-registration-cdn.indiarunning.com/events/2027/03/07/10782/banner1796659080311",
-    "location": {
-      "@type": "Place",
-      "name": "Sarjapura",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Sarjapura, Bengaluru, Karnataka 562125, India",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "562125",
-        "addressCountry": "India"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.8575579,
-        "longitude": 77.7864057
-      }
-    },
-    "sport": "Running",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Running",
-        "price": "650",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       }

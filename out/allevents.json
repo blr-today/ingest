@@ -2,6 +2,66 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Side Quest: Bengaluru's Top Founders &amp; Builders — Reverse Network Meet",
+    "image": "https://cdn-az.allevents.in/events6/banners/77358d09c74566846a8d13765833ec0ccfb8d23f420df706b9cd2e1c0c2afd85-rimg-w1200-h1200-dc281818-gmir.jpg?v=1795772112",
+    "startDate": "2027-01-08T19:00:00+05:30",
+    "endDate": "2027-01-08T20:00:00+05:30",
+    "url": "https://allevents.in/bangalore/side-quest-bengalurus-top-founders-and-builders-reverse-network-meet/100002005521093578",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Loco Lane",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Loco Lane, Residency Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9713018",
+        "longitude": "77.6054119"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Connect online first, meet later in person",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-27",
+        "availabilityEnds": "2027-01-08T20:00:00+05:30",
+        "validFrom": "2026-11-27",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/side-quest-bengalurus-top-founders-and-builders-reverse-network-meet/100002005521093578"
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-11-27",
+        "availabilityEnds": null,
+        "validFrom": "2026-11-27",
+        "url": "https://allevents.in/bangalore/side-quest-bengalurus-top-founders-and-builders-reverse-network-meet/100002005521093578",
+        "price": 0,
+        "name": "General Admission"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "baartr",
+        "url": "https://allevents.in/org/baartr/22752491"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Make Friends &amp; Photowalk Meetup",
     "image": "https://cdn-az.allevents.in/events9/banners/dbce7c6dcf2ad5f47f61f772febb6043405a931e8e860ffd8e27872e56333513-rimg-w1200-h675-dcf8f8f8-gmir?v=1787974811",
     "startDate": "2026-12-26T10:00:00+05:30",
@@ -1236,45 +1296,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Baro Baro Maleraya",
-    "image": "https://cdn-az.allevents.in/events5/banners/bc304160-f40c-11f1-9338-d70bfd56807d-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1796847095",
-    "startDate": "2026-12-27T16:00:00+05:30",
-    "endDate": "2026-12-27T16:45:00+05:30",
-    "url": "https://allevents.in/bangalore/baro-baro-maleraya/3900031192715851",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Ranga Shankara: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "36/2, 8th Cross Road, R K Colony, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9116",
-        "longitude": "77.5871"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Born in a prison and raised in secrecy, Chinna grows up to be a courageous young boy. When a severe drought threatens to wipe out the kingdom, he sets out on a perilous journey across seven seas and seven mountains to find the elusive `Rain Seed`, accompanying the cowardly prince.After overcoming nu",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-02",
-        "availabilityEnds": "2026-12-27T16:45:00+05:30",
-        "validFrom": "2026-12-02",
-        "url": "https://allevents.in/bangalore/baro-baro-maleraya/3900031192715851"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "INDIRANAGAR BIGGEST NYE 2027 at VAPOUR",
     "image": "https://cdn-az.allevents.in/events3/banners/89605bc0-fa2a-11f1-b69d-b3e8e1430f26-rimg-w1200-h600-dc080808-gmir.jpg?v=1797519602",
     "startDate": "2026-12-31T19:30:00+05:30",
@@ -2452,45 +2473,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Radhe Radhe - Stand Up Solo by Rahul Robin",
-    "image": "https://cdn-az.allevents.in/events4/banners/c77b5000-f8c1-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dcf8f8e8-gmir.jpg?v=1797364658",
-    "startDate": "2027-01-03T19:00:00+05:30",
-    "endDate": "2027-01-03T20:30:00+05:30",
-    "url": "https://allevents.in/bangalore/radhe-radhe-stand-up-solo-by-rahul-robin/3900031299928138",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Comedy Square: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "219, 9th main, 15th Cross Road, 6th sector, HSR Layout, Bengaluru, Karnataka 560102, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9132",
-        "longitude": "77.6352"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Event OverviewPrepare your funny bone for an absolute rollercoaster ride of laughter as Rahul Robin, the brilliant comedic sensation who skyrocketed to internet fame with his massively viral video \"Radhe Radhe\", takes center stage in his highly anticipated solo stand-up comedy show!This performance",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-15",
-        "availabilityEnds": "2027-01-03T20:30:00+05:30",
-        "validFrom": "2026-12-15",
-        "url": "https://allevents.in/bangalore/radhe-radhe-stand-up-solo-by-rahul-robin/3900031299928138"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "New Year Jashn 2027 at Badmaash Electronic City",
     "image": "https://cdn-az.allevents.in/events8/banners/9121c790-f8c2-11f1-9647-0fa87a1e5484-rimg-w1200-h600-dc281808-gmir.jpg?v=1797364996",
     "startDate": "2026-12-31T20:00:00+05:30",
@@ -3493,59 +3475,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Run Club",
-    "image": "https://cdn-az.allevents.in/events2/banners/cb7104b0-fe26-11f1-baab-9be2dea46ec2-rimg-w1200-h675-dcf8f8e8-gmir.jpg?v=1797957800",
-    "startDate": "2026-12-25T07:00:00+05:30",
-    "endDate": "2026-12-25T08:30:00+05:30",
-    "url": "https://allevents.in/bangalore/run-club/4100031355906520",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Cubbon Park Gate 1",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9682871",
-        "longitude": "77.5887909"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Running is better when you have people to share the miles with.We meet at 6:50 AM for a 7:00 AM start at Cubbon Park Gate 1, on Dr Ambedkar Road, the gate beside Attara Kacheri, the red High Court building. That is where everyone gathers before we set off, and it is the first place to look if you ar",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-22",
-        "availabilityEnds": "2026-12-25T08:30:00+05:30",
-        "validFrom": "2026-12-22",
-        "lowPrice": "139.00",
-        "highPrice": "139.00",
-        "price": "139.00",
-        "url": "https://allevents.in/bangalore/run-club/4100031355906520"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-22",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-22",
-        "url": "https://allevents.in/bangalore/run-club/4100031355906520",
-        "price": "139.00",
-        "name": "Regular Ticket"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Indiranagar Bollywood Carnival club Night",
     "image": "https://cdn-az.allevents.in/events3/banners/d4c53ad0-fe45-11f1-baab-9be2dea46ec2-rimg-w1200-h675-dc080818-gmir.jpg?v=1797971130",
     "startDate": "2026-12-26T20:00:00+05:30",
@@ -3696,17 +3625,6 @@
         "availabilityStarts": "2026-01-29",
         "availabilityEnds": "2027-12-31T21:30:00+05:30",
         "validFrom": "2026-01-29",
-        "price": "299.00",
-        "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
-        "availability": "https://schema.org/InStock",
-        "name": "Performer without Bringer"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-04-24",
-        "availabilityEnds": "2027-12-31T21:30:00+05:30",
-        "validFrom": "2026-04-24",
         "price": "299.00",
         "url": "https://allevents.in/bangalore/comiccast-society-live-stand-up-comedy-evening-tickets/80001207813640",
         "availability": "https://schema.org/InStock",
@@ -3895,6 +3813,89 @@
         "@type": "Organization",
         "name": "Trisha Anand",
         "url": "https://allevents.in/org/trisha-anand/25326442"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Friday XMax Tamil Night",
+    "image": "https://cdn2.allevents.in/ai-banners/ai_banner_6b2d96f4b4d97.jpg",
+    "startDate": "2026-12-25T20:00:00+05:30",
+    "endDate": "2026-12-26T01:00:00+05:30",
+    "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Babylonia - Global Food and Cocktails",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7th Block, 9, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "postalCode": "560095",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.936228",
+        "longitude": "77.6157097"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "🔥 FRIDAY XMAS TAKEOVER 🔥🎄🎬 MADRAS MAFIA × BABYLONIA × BIG MAMMA ENTERTAINMENT PRESENTS🔥 DATE: FRIDAY, 25 DECEMBER 2026⏰ TIME: 7:00 PM ONWARDS🎧 FEATURING: DJ SANDY🎶 MUSIC: SOUTH INDIAN HITS🎵 TAMIL | TELUGU | MALAYALAM | KANNADA🎟️ FREE ENTRY FOR GUESTLIST🥂 UNLIMITED FREE DRINKS FOR LADIES🍷 CC APPLICAB",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-24",
+        "availabilityEnds": "2026-12-26T01:00:00+05:30",
+        "validFrom": "2026-12-24",
+        "lowPrice": "0.00",
+        "highPrice": "0.00",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-24",
+        "availabilityEnds": "2026-12-26T01:00:00+05:30",
+        "validFrom": "2026-12-24",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
+        "availability": "https://schema.org/InStock",
+        "name": "GIRLS FREE ENTRY ON GUESTLIST✅"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-24",
+        "availabilityEnds": "2026-12-26T01:00:00+05:30",
+        "validFrom": "2026-12-24",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
+        "availability": "https://schema.org/InStock",
+        "name": "BOYS FREE ENTRY ON GUESTLIST✅"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-12-24",
+        "availabilityEnds": "2026-12-26T01:00:00+05:30",
+        "validFrom": "2026-12-24",
+        "price": "0.00",
+        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
+        "availability": "https://schema.org/InStock",
+        "name": "COUPLES FREE ENTRY ON GUESTLIST✅"
+      }
+    ],
+    "organizer": [
+      {
+        "@type": "Organization",
+        "name": "GLAMBU",
+        "url": "https://allevents.in/org/glambu/27862034"
       }
     ]
   },
