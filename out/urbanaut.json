@@ -468,6 +468,52 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "PowerPoint Roulette by Improv Lore",
+    "description": "What happens when presentations go off-script, and performers have to present out of slides they've never seen before?With no time to prepare improvisers need to navigate strange graphs, mysterious acronyms, and topics they get on the spot, while trying to covince the judges of their entirely believable presentation!PowerPoint Roulette is a classic genre of show with topics as wide-ranging as a TED Talk, a Eulogy, an Investor Pitch Meeting, or a Wedding Toast.What's more? The audience gets to cross-question the presenter, as they try to make sense of the absurdities!Who are Improv Lore?We are a Bangalore-based community-theatre troupe, working towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/7798F529E46A47D590B04E83A82414D3_converted_webp.webp"
+    ],
+    "startDate": "2026-12-27T19:00:00+05:30",
+    "endDate": "2026-12-27T21:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Underline Center",
+      "address": "3rd Floor, above Blue Tokai, #24 3rd A Cross, 1st Main Rd, Defence Colony, Domlur, Bengaluru, Karnataka 560071, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9672214,
+        "longitude": 77.6366982
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 5,
+    "remainingAttendeeCapacity": 5,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 399.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Underline Center",
+      "description": "",
+      "url": "https://urbanaut.app/partner/underlinecenter",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/69E820415CFC45B3943A3264334C02F4_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/powerpoint-roulette-by-improv-lore-12680",
+    "keywords": [
+      "Leisure",
+      "Festival",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Lalbagh Heritage Trail",
     "description": "\"This experience brings out the layered history of Lalbagh, from its origins under Mysore rulers to its transformation during the British period. You will explore how this space evolved from a royal garden into a scientific botanical centre, while also uncovering hidden structures, early markers of the city, and details that most visitors overlook.Through this walk, Lalbagh is seen not just as a garden, but as a timeline of Bangalore, where geology, history, culture, and urban change come together to tell a larger story of the city.\"https://bengaluruprayana.com/terms-conditions-walks/",
     "image": [
@@ -612,6 +658,52 @@
     "keywords": [
       "Walking Tour",
       "History & heritage",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Weekend Board Games with ReRoll",
+    "description": "We’re here to show you a whole new world of wonderful board games beyond Monopoly and Scrabble!You don’t need to have played any board games before - we love introducing people to new ones! We’ll help you pick a game, set up, and explain the rules.You can get straight to manipulating and deceiving your friends, surviving a zombie apocalypse with your significant other, or saving the world from deadly diseases and making some friends in the process.Who are ReRoll Board Games?We’re a couple of friends who are trying to build a community around tabletop gaming in Bangalore. We’ve been doing this part time for almost 8 years now.Come solo, with a date, or in a group—we’ve got something for everyone!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/82BFC8553F194E6A88B3C1317BAEDBE0_converted_webp.webp"
+    ],
+    "startDate": "2026-12-26T18:00:00+05:30",
+    "endDate": "2026-12-26T23:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Underline Center",
+      "address": "3rd Floor, above Blue Tokai, #24 3rd A Cross, 1st Main Rd, Defence Colony, Domlur, Bengaluru, Karnataka 560071, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9672214,
+        "longitude": 77.6366982
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 5,
+    "remainingAttendeeCapacity": 5,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 399.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Underline Center",
+      "description": "",
+      "url": "https://urbanaut.app/partner/underlinecenter",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/69E820415CFC45B3943A3264334C02F4_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/weekend-board-games-with-reroll",
+    "keywords": [
+      "Leisure",
+      "Active",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -2497,98 +2589,6 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
-    "name": "Merry Feastmas",
-    "description": "Celebrate Christmas at PLaY Arena with a festive feast, DIY drinks, bauble painting, Christmas bingo, live acoustic music and a whole lot of holiday cheer. Step into our Winter Wonderland and make merry memories with food, fun and festive vibes!Highlights: Step into a magical Christmas Wonderland with DIY bauble painting, live singers, DJ beats, a wish tree, delightful gastronomy experiences, yummy festive treats and a lavish Christmas special buffet! ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C1795833A4414B90B3FBD419096198A6_converted_webp.webp"
-    ],
-    "startDate": "2026-12-25T12:00:00+05:30",
-    "endDate": "2026-12-25T15:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "75, Central Jail Road (Hosa Road, Sarjapur Main Rd, opp. Silverwood Regency Apartment, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.911368,
-        "longitude": 77.6763784
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 699.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "PLaY Arena",
-      "description": "Play Arena is Bangalore’s ultimate playground for all ages — with 30+ adrenaline-packed activities, from go-karting to bowling, soft play to team events. Whether it’s fun, fitness, or a family day out, Play Arena is where the action never stops!",
-      "url": "https://urbanaut.app/partner/playarena",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/91D81E8215F74BBA920DE206444FE20E_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/merry-feastmas#2026-12-25T1200",
-    "keywords": [
-      "Live GIG",
-      "Festival",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Merry Feastmas",
-    "description": "Celebrate Christmas at PLaY Arena with a festive feast, DIY drinks, bauble painting, Christmas bingo, live acoustic music and a whole lot of holiday cheer. Step into our Winter Wonderland and make merry memories with food, fun and festive vibes!Highlights: Step into a magical Christmas Wonderland with DIY bauble painting, live singers, DJ beats, a wish tree, delightful gastronomy experiences, yummy festive treats and a lavish Christmas special buffet! ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C1795833A4414B90B3FBD419096198A6_converted_webp.webp"
-    ],
-    "startDate": "2026-12-25T19:30:00+05:30",
-    "endDate": "2026-12-25T22:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "75, Central Jail Road (Hosa Road, Sarjapur Main Rd, opp. Silverwood Regency Apartment, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.911368,
-        "longitude": 77.6763784
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 699.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "PLaY Arena",
-      "description": "Play Arena is Bangalore’s ultimate playground for all ages — with 30+ adrenaline-packed activities, from go-karting to bowling, soft play to team events. Whether it’s fun, fitness, or a family day out, Play Arena is where the action never stops!",
-      "url": "https://urbanaut.app/partner/playarena",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/91D81E8215F74BBA920DE206444FE20E_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/merry-feastmas#2026-12-25T1930",
-    "keywords": [
-      "Live GIG",
-      "Festival",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
     "name": "What We Eat on Our Way Home",
     "description": "Presented by The Big Fat Company in association with Untitled Arts Foundation & WITCH in The Kitchen, 'What We Eat on Our Way Home' invites audiences to shed their shoes, their phones, and their inhibitions. Blending theatre with live kitchen, this deeply intimate yet universally resonant performance traces four decades of a woman’s life through the meals she ate, shared, weaponized, and rejected. Rooted in the flavors of a middle class Bangalore home, it is a witty, poignant exploration of body politics, the audacity of taking up space, and the lifelong search for a place—and a plate—to call home.What We Are ServingActive participation. There is no fourth wall or passive observation; you become part of the kitchen space alongside the performers.A multi-sensory atmosphere. Expect the immediate smells, sounds, and heat of live cooking woven directly into storytelling about a middle-class Bengaluru home.Tasting as storytelling. You will be offered bites, ingredients, or small portions tied to specific memories, emotions, and milestones across the character's life, followed by a performance-inspired dinner.Unplugged presence. With phones and shoes left at the door, the room is designed for close-quarters focus, unhurried pacing, and direct human connection.Food and more. Along with food, expect food for thought around body image, gender roles, hunger, and more.Please come expecting a sumptuous home-cooked vegetarian meal (you will have a two-floor climb to develop an appetite anyway 😊).What We Are Not ServingThis is not a conventional restaurant meal/ curated supper club / dinner party.It is not a traditional auditorium setup - Look forward to floor seating and simple chairs, in line with an immersive intimate performance.Photo and recording opportunities. If you feel like capturing photos and videos to spread the word on this performance, please do so after the performance.Language: English with a sprinkle of KannadaThe venue has a two floor climb. No lift. Parking available on the next street (6th Main)",
     "image": [
@@ -3107,50 +3107,6 @@
     "keywords": [
       "Workshop",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Frank Sinatra Tribute with Final Vinyl",
-    "description": "The Sinatra Christmas SpecialCelebrate Christmas with an evening of timeless music inspired by the unmistakable charm and style of Frank Sinatra. From beloved Christmas classics to the swinging standards and signature songs that made Sinatra an icon, expect an evening of warmth, nostalgia and good old-fashioned swing.Live at The Humming Tree on Christmas Day, featuring Diptangshu Bhowmik on piano and vocals, joined by Ashwin Shekhar on drums and Joshua Lance on bass.About the ArtistMaking waves in Bangalore’s music scene, Diptangshu Bhowmik is a pianist, vocalist and composer whose musical sensibilities span jazz, contemporary sounds and popular music. Known for his distinctive approach to the piano, instinctive flair for improvisation and expressive vocal style, he brings a fresh perspective to the music he plays.The Humming Tree:The Humming Tree - A grassroots performance venue in Bangalore, running from 2013 to 2019 and in the process becoming a cornerstone of Bangalore’s independent music, art, and cultural ecosystem.Now, in 2026, The Humming Tree is back in a brand-new, purpose-designed space in Indiranagar. Built across 12,000 sq. ft., the venue features a 600+ capacity performance space, world-class sound and lighting systems, and a diverse F&B proposition. More than just a venue, it’s a hub for creativity, culture and collaboration.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6E97ABF03AD647C0A79BA09068A09BF0_converted_webp.webp"
-    ],
-    "startDate": "2026-12-25T21:00:00+05:30",
-    "endDate": "2026-12-25T23:59:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "The Humming Tree",
-      "address": "763, 100 Feet Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9711178,
-        "longitude": 77.6410673
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 174,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1000.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Humming Tree",
-      "description": "The Humming Tree, a cornerstone of Bangalore’s independent music, art, and culture (2013–2019), returns in 2026 with a purpose-built Indiranagar space. With 600+ capacity, world-class sound and lighting, and diverse F&B, it’s a hub for creativity and collaboration.",
-      "url": "https://urbanaut.app/partner/thehummingtree",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/203368D76E7346A98A12879ECDCDF0AD_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/sinatra-tribute-ft-diptangshu-guests",
-    "keywords": [
-      "Music",
       "URBANAUT"
     ]
   },
@@ -4353,53 +4309,6 @@
     "url": "https://urbanaut.app/spot/run-its-the-kid-bdsm-tour-2027-blr",
     "keywords": [
       "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "A Very Merry Christmas Party!",
-    "description": "Christmas is better when celebrated together! Join Detour Club for a festive evening filled with creativity, music, games, laughter and plenty of Christmas cheer. We're transforming our space in Indiranagar into a cosy Christmas celebration where you can meet new people, make something special and enjoy the magic of the season.What's happening?🎄 Decorate the Christmas Tree – Add your own touch to our community Christmas tree.🎨 DIY Christmas Ornaments – Get creative and make your own festive decorations.🧠 Christmas Trivia – Team up and battle it out in a fun trivia challenge on a projector screen.🎤 Carols & Karaoke – Sing along to your favourite Christmas classics.🎉 Games & Dancing – Bring out your competitive side and hit the dance floor.🍿 Festive Snacks & Drinks – Enjoy a little Christmas indulgence along the way.Event DetailsDate: 25th December 2026Time: 7 PMLocation: Gostops Indiranagar, BengaluruEarly Bird: ₹999Regular Pass: ₹1,199A little dress code!Bring out your Christmas sweaters, reindeer accessories or anything festive. The more Christmas spirit, the better! Coming with friends or arriving solo? Either way, there's a place for you. Let's make it A Very Merry Christmas to remember! ❤️",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/278A96F05ED6491ABDA86E8891AE6BCD_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/440ABFF3F93F4E4EB60371E0966354B6_converted_webp.webp"
-    ],
-    "startDate": "2026-12-25T19:00:00+05:30",
-    "endDate": "2026-12-25T22:45:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "137, 1st B Cross Rd, Stage 2, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9641511,
-        "longitude": 77.63915820000001
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 35,
-    "remainingAttendeeCapacity": 33,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 999.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Detour Club",
-      "description": "Detour Club is a social community for trying new things, meeting new people, and making weekends more interesting. From art and games to outdoor and food experiences, we create fun, beginner-friendly experiences where you can come solo or with friends. 🧡",
-      "url": "https://urbanaut.app/partner/detour-club",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/ADCA060E08FF4E5095115CCF2FE14829_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/a-very-merry-christmas-party",
-    "keywords": [
-      "Music",
-      "Festival",
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -5620,6 +5529,52 @@
     "url": "https://urbanaut.app/spot/soul-of-music-live-band-in-seben-pan-asian-kitchen",
     "keywords": [
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Dark Jazz & Surreal Dreams - A David Lynch Retro",
+    "description": "The Parallel Music Club Presents...Dark Jazz & Surreal Dreams - A David Lynch Retrospective - Vinyl Listening SessionOn the anniversary of David Lynch’s death, we delve into the enchanting world of Twin Peaks, the cult television series that brought surrealism to TV! We play the full soundtrack, composed by Angelo Badalamenti & David Lynch and featuring Julee Cruise. We pair this with Dolores, a dark and atmospheric record by dark jazz legends Bohren & Der Club of Gore. We play Side A & B of Dolores.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/601A4582BE3940C39FD0E65B30EFA1AE_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8262795ED76A437A8773C801CF3E60CD_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1A8AF74F627D41E6AC60FF20837919B6_converted_webp.webp"
+    ],
+    "startDate": "2027-01-16T19:00:00+05:30",
+    "endDate": "2027-01-16T20:45:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "28, 1st Floor, Public Utility Building, 7, Mahatma Gandhi Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9744745,
+        "longitude": 77.6097489
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 50,
+    "remainingAttendeeCapacity": 45,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 400.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Parallel Music Club",
+      "description": null,
+      "url": "https://urbanaut.app/partner/the-parallel-music-club",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/3E8AE93C9F454DE38473ABFE8D76A094_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/dark-jazz-surreal-dreams-a-david-lynch-retro",
+    "keywords": [
+      "Music",
       "URBANAUT"
     ]
   }

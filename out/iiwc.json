@@ -1,15 +1,15 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "@id": "3736-1798394400-1798401600@iiwc.in",
-    "name": "Karaoke Music Program",
-    "startDate": "2026-12-27T18:00:00+05:30",
-    "endDate": "2026-12-27T20:00:00+05:30",
-    "description": "",
-    "url": "https://iiwc.in/event/karaoke-music-program-8/",
+    "@type": "DanceEvent",
+    "@id": "3695-1798653600-1798660800@iiwc.in",
+    "name": "Bharatanatyam Dance Recital",
+    "startDate": "2026-12-30T18:00:00+05:30",
+    "endDate": "2026-12-30T20:00:00+05:30",
+    "description": "Sri G. Vengaiah Setty & Smt. Kusumamba And Smt. Shantha Rao Memorial Program \nBharatanatyam Dance Recital \nBy : Kum. Svasthi Kumar",
+    "url": "https://iiwc.in/event/bharatanatyam-dance-recital-4/",
     "keywords": [
-      "Cultural Programs"
+      "Bharata Natyam"
     ],
     "location": {
       "@type": "Place",
@@ -23,33 +23,8 @@
         "addressCountry": "IN"
       }
     },
-    "inLanguage": "en"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicEvent",
-    "@id": "3728-1798192800-1798228800@iiwc.in",
-    "name": "Shruthi Sindhoora Music Program",
-    "startDate": "2026-12-25T10:00:00+05:30",
-    "endDate": "2026-12-25T20:00:00+05:30",
-    "description": "",
-    "url": "https://iiwc.in/event/shruthi-sindhoora-music-program/",
-    "keywords": [
-      "Cultural Programs"
-    ],
-    "location": {
-      "@type": "Place",
-      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "560004",
-        "addressCountry": "IN"
-      }
-    },
-    "inLanguage": "en"
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/30Dec-Dance.jpeg"
   },
   {
     "@context": "https://schema.org",
@@ -80,15 +55,15 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "DanceEvent",
-    "@id": "3695-1798653600-1798660800@iiwc.in",
-    "name": "Bharatanatyam Dance Recital",
-    "startDate": "2026-12-30T18:00:00+05:30",
-    "endDate": "2026-12-30T20:00:00+05:30",
-    "description": "Sri G. Vengaiah Setty & Smt. Kusumamba And Smt. Shantha Rao Memorial Program \nBharatanatyam Dance Recital \nBy : Kum. Svasthi Kumar",
-    "url": "https://iiwc.in/event/bharatanatyam-dance-recital-4/",
+    "@type": "MusicEvent",
+    "@id": "3732-1798308000-1798315200@iiwc.in",
+    "name": "Bollywood Songs – Music Program",
+    "startDate": "2026-12-26T18:00:00+05:30",
+    "endDate": "2026-12-26T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/bollywood-songs-music-program/",
     "keywords": [
-      "Bharata Natyam"
+      "Cultural Programs"
     ],
     "location": {
       "@type": "Place",
@@ -102,18 +77,17 @@
         "addressCountry": "IN"
       }
     },
-    "inLanguage": "en",
-    "image": "https://iiwc.in/wp-content/uploads/2026/12/30Dec-Dance.jpeg"
+    "inLanguage": "en"
   },
   {
     "@context": "https://schema.org",
     "@type": "MusicEvent",
-    "@id": "3732-1798308000-1798315200@iiwc.in",
-    "name": "Bollywood Songs – Music Program",
-    "startDate": "2026-12-26T18:00:00+05:30",
-    "endDate": "2026-12-26T20:00:00+05:30",
+    "@id": "3736-1798394400-1798401600@iiwc.in",
+    "name": "Karaoke Music Program",
+    "startDate": "2026-12-27T18:00:00+05:30",
+    "endDate": "2026-12-27T20:00:00+05:30",
     "description": "",
-    "url": "https://iiwc.in/event/bollywood-songs-music-program/",
+    "url": "https://iiwc.in/event/karaoke-music-program-8/",
     "keywords": [
       "Cultural Programs"
     ],

@@ -252,6 +252,46 @@
   {
     "@context": "https://schema.org",
     "@type": "SocialEvent",
+    "description": "A classic good ol’ improv show packed with riddles, tongue twisters, and some nostalgia. If you’ve been missing having a hearty laugh at an improv show, consider this your invite to enjoy the freshest stories in town!\n\nWe promise a fun evening stuffed with entertaining games, quick lines, and wholesome stories.\n\nWho are Improv Lore?\n\nWe are Bangalore-based community-theatre troupe, works towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.\n\nYou can follow us on Instagram at \n@improvlore\n and \njoin our WhatsApp community\n.",
+    "endDate": "2027-01-01T22:30:00.000+05:30",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "image": "https://underline.center/uploads/default/original/1X/8413a71cb4a03eb0e02b646e8624ed9a458922fd.jpeg",
+    "inLanguage": "en",
+    "keywords": [
+      "UNDERLINE",
+      "INDIRANAGAR"
+    ],
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "postalCode": "560071",
+        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9672549,
+        "longitude": 77.6367397
+      },
+      "name": "Underline Center"
+    },
+    "maximumAttendeeCapacity": 45,
+    "maximumPhysicalAttendeeCapacity": 45,
+    "name": "The Silliest Show Tonight by Improv Lore",
+    "offers": null,
+    "sameAs": [
+      "https://www.district.in/the-silliest-show-tonight-by-improv-lore/event"
+    ],
+    "startDate": "2027-01-01T21:00:00.000+05:30",
+    "url": "https://underline.center/t/the-silliest-show-tonight-by-improv-lore/678"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SocialEvent",
     "description": "We’re here to show you a whole new world of wonderful board games beyond Monopoly and Scrabble!\n\nYou don’t need to have played any board games before - we love introducing people to new ones! We’ll help you pick a game, set up, and explain the rules.\n\nYou can get straight to manipulating and deceiving your friends, surviving a zombie apocalypse with your significant other, or saving the world from deadly diseases and making some friends in the process.\n\nCome solo, with a date or in a group - we’ve got something for everyone!",
     "endDate": "2027-01-01T02:00:00.000+05:30",
     "eventAttendanceMode": "OfflineEventAttendanceMode",
@@ -494,16 +534,25 @@
     "name": "The Unproductive Hours with Bheja Fry",
     "offers": {
       "@type": "AggregateOffer",
-      "highPrice": 349,
+      "highPrice": 399,
       "lowPrice": 349,
-      "offerCount": 1,
+      "offerCount": 2,
       "offers": [
         {
           "@type": "Offer",
-          "availability": "http://schema.org/InStock",
+          "availability": "http://schema.org/SoldOut",
           "availabilityEnds": "2026-12-27T13:00:00.000Z",
           "name": "Early Bird",
           "price": 349,
+          "priceCurrency": "INR",
+          "url": "https://www.district.in/events/the-unproductive-hours-with-bheja-fry-dec27-2026-buy-tickets"
+        },
+        {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "availabilityEnds": "2026-12-27T15:00:00.000Z",
+          "name": "Regular Ticket",
+          "price": 399,
           "priceCurrency": "INR",
           "url": "https://www.district.in/events/the-unproductive-hours-with-bheja-fry-dec27-2026-buy-tickets"
         }
@@ -835,139 +884,5 @@
     ],
     "startDate": "2026-12-26T11:00:00.000+05:30",
     "url": "https://underline.center/t/make-friends-with-the-stage-open-stage-jam-by-improv-lore/769"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SocialEvent",
-    "description": "THE HUNGER GAMES \n\nMay the odds be in your flavour.\n\nBengaluru’s favourite (Food) trivia game show. Live, loud, and very silly.\n\nYou don’t need to be a foodie. You don’t need to prep. You just need to show up.\n\nFood is the lens — but the questions go everywhere. Culture, politics, history, business, pop culture, memes, and facts you absorbed for absolutely no reason and never got to use. Until now.\n\nTeams of upto 4 | Beginner-friendly | Silly\n\n The Reaping (Warm-up | ~20 mins)\n\nEasy questions to get everyone going. Low stakes, high laughs. The round where your least competitive friend gets one right and won’t shut up about it for the rest of the night.\n\n The Games (Main rounds | ~60–75 mins) | \n Face Off\n\nOne table versus another. Head to head + a few “wait, seriously?” moments. Nothing too hard. Nothing too easy. Designed to keep everyone in it\n\n The Bids (chaos round)\n\nYou’ve got points. You can bet them. You can lose them. The team in the lead? Yeah, we see you. We’re coming for you. This is the round that keeps everything stupid and unpredictable — exactly the way it should be.\n\nHow it works\n\nTeams of up to 4 — come with friends or we’ll sort you out\n\nFlying solo? We’ll build you a team\n\nBeginner-friendly isn’t a disclaimer here, it’s actually the point\n\nPrizes for winners, a good time for everyone else\n\nMay the odds be in your flavour.\n\nWho is Tasty Trivia?\n\nTasty Trivia is co-curated by Suso and Sal, driven by a shared love for curiosity. A multi-city, community-driven series, it has travelled across 5 cities and runs monthly in Bangalore — offering fun, beginner-friendly trivia events that make knowledge social, engaging, and full of surprises. Follow us on Instagram \n@gettastytrivia\n and join our \nWhatsApp community",
-    "endDate": "2026-12-25T23:00:00.000+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "image": "https://underline.center/uploads/default/original/1X/c8ec7c5c209c327c9969a778ddc0ee1828fc59a3.jpeg",
-    "inLanguage": "en",
-    "keywords": [
-      "UNDERLINE",
-      "INDIRANAGAR"
-    ],
-    "location": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "postalCode": "560071",
-        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672549,
-        "longitude": 77.6367397
-      },
-      "name": "Underline Center"
-    },
-    "maximumAttendeeCapacity": 45,
-    "maximumPhysicalAttendeeCapacity": 45,
-    "name": "The Hunger Games (rerun) by Tasty Trivia",
-    "offers": {
-      "@type": "AggregateOffer",
-      "highPrice": 499,
-      "lowPrice": 399,
-      "offerCount": 2,
-      "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-25T15:30:00.000Z",
-          "name": "Regular",
-          "price": 399,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
-        },
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-25T17:30:00.000Z",
-          "name": "Walk-in",
-          "price": 499,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
-        }
-      ],
-      "priceCurrency": "INR",
-      "url": "https://www.district.in/events/the-hunger-games-by-tasty-trivia-apr11-2026-buy-tickets"
-    },
-    "sameAs": [
-      "https://www.district.in/the-hunger-games-by-tasty-trivia-apr11-2026/event"
-    ],
-    "startDate": "2026-12-25T21:00:00.000+05:30",
-    "url": "https://underline.center/t/the-hunger-games-rerun-by-tasty-trivia/757"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SocialEvent",
-    "description": "A classic good ol’ improv show packed with riddles, tongue twisters, and some nostalgia. If you’ve been missing having a hearty laugh at an improv show, consider this your invite to enjoy the freshest stories in town!\n\nWe promise a fun evening stuffed with entertaining games, quick lines, and wholesome stories.\n\nWho are Improv Lore?\n\nWe are Bangalore-based community-theatre troupe, works towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.\n\nYou can follow us on Instagram at \n@improvlore\n and \njoin our WhatsApp community\n.",
-    "endDate": "2026-12-25T22:30:00.000+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "image": "https://underline.center/uploads/default/original/1X/8413a71cb4a03eb0e02b646e8624ed9a458922fd.jpeg",
-    "inLanguage": "en",
-    "keywords": [
-      "UNDERLINE",
-      "INDIRANAGAR"
-    ],
-    "location": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "postalCode": "560071",
-        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672549,
-        "longitude": 77.6367397
-      },
-      "name": "Underline Center"
-    },
-    "maximumAttendeeCapacity": 45,
-    "maximumPhysicalAttendeeCapacity": 45,
-    "name": "The Silliest Show Tonight by Improv Lore",
-    "offers": {
-      "@type": "AggregateOffer",
-      "highPrice": 249,
-      "lowPrice": 199,
-      "offerCount": 2,
-      "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/SoldOut",
-          "availabilityEnds": "2026-12-25T15:30:00.000Z",
-          "name": "Early Bird",
-          "price": 199,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/the-silliest-show-tonight-by-improv-lore-buy-tickets"
-        },
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-25T17:00:00.000Z",
-          "name": "Regular Ticket",
-          "price": 249,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/the-silliest-show-tonight-by-improv-lore-buy-tickets"
-        }
-      ],
-      "priceCurrency": "INR",
-      "url": "https://www.district.in/events/the-silliest-show-tonight-by-improv-lore-buy-tickets"
-    },
-    "sameAs": [
-      "https://www.district.in/the-silliest-show-tonight-by-improv-lore/event"
-    ],
-    "startDate": "2026-12-25T21:00:00.000+05:30",
-    "url": "https://underline.center/t/the-silliest-show-tonight-by-improv-lore/678"
   }
 ]

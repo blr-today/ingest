@@ -338,5 +338,31 @@
         "name": "Rohit Taeja Kumar"
       }
     ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "QUANTUM Trails",
+    "location": {
+      "@type": "Place",
+      "name": "Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/yAV4Vt4XrcVU4fCT9"
+    },
+    "startDate": "2027-01-10T16:30:00+05:30",
+    "endDate": "2027-01-10T18:30:00+05:30",
+    "description": "Step beyond the visible and into the world of QUANTUM. Join our Experimentors, Nikhil and Srivikashini, as they trace the connections between science, art and imagination. Discover the stories and ideas behind the works and experience the many strange, playful and thought-provoking ways quantum phenomena come to life.",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=themedwalkthrough-07",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "50",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Katam Nikhil Teja"
+      },
+      {
+        "@type": "Person",
+        "name": "Srivikashini Krishnaraj"
+      }
+    ]
   }
 ]

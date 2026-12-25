@@ -388,6 +388,58 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "WONDER WOMEN",
+    "image": "https://cdn-az.allevents.in/events1/banners/a3e0eb80-5d41-11f1-9155-03804adf040b-rimg-w1200-h600-dc061612-gmir.jpg?v=1780267193",
+    "startDate": "2026-12-30T23:39:00+05:30",
+    "endDate": "2027-07-07T23:39:00+05:30",
+    "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Big Pitcher: Sarjapur",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "16/9, Sarjapur Main road Doddakannelli, Village, Kaikondrahalli, Bengaluru, Karnataka 560035, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9715987000",
+        "longitude": "77.5945627000"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Experience the ultimate Wonder Women event at BIG PITCHER SARJAPUR featuring Djs spinning electrifying beats all night long.Get ready to unleash your inner superheroine on the dance floor amidst a vibrant atmosphere and stunning visuals. Indulge in delicious cocktails, mingle with fellow Wonder Wome",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": "2027-07-07T23:39:00+05:30",
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+        "lowPrice": "1000.00",
+        "price": "1000.00"
+      },
+      {
+        "@type": "Offer",
+        "availability": "",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": null,
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+        "price": "1000.00",
+        "name": "COUPLE FULLREEDEMABLE"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Sai Kiran Checks In!",
     "image": "https://cdn-az.allevents.in/events3/banners/43dbfa30-dae2-11f1-b0ad-5f038eaa9f1c-rimg-w1200-h600-dc080808-gmir.jpg?v=1794080076",
     "startDate": "2027-01-03T16:30:00+05:30",
@@ -2079,6 +2131,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Kids Winter Baking Camp",
+    "image": "https://cdn-az.allevents.in/events8/banners/15f93470-faa4-11f1-8e4c-6383a2c31669-rimg-w1200-h600-dcf8e8e8-gmir.jpg?v=1797571813",
+    "startDate": "2026-12-28T00:00:00+05:30",
+    "endDate": "2026-12-28T14:00:00+05:30",
+    "url": "https://allevents.in/bangalore/kids-winter-baking-camp/3900031266771104",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bloom Creative Zone,Haralur(HSR Extns):Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd Floor, Bloom Creative Zone, S.L.R. ARCADE, Haralur Main Rd, Near HSR Layout, Above Happyland Hypermarket, Eastwood Twp, Haralur, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9035",
+        "longitude": "77.662"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Three days of baking, cooking and discovering the magic of the kitchen.This winter, give your child the chance to step into the kitchen, get hands on and discover what they can create.From Smores cookies and Hot Chocolate Bombs to a festive Christmas cake, fresh handmade pasta and lasagne, every day",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-11",
+        "availabilityEnds": "2026-12-28T14:00:00+05:30",
+        "validFrom": "2026-12-11",
+        "url": "https://allevents.in/bangalore/kids-winter-baking-camp/3900031266771104"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "New Year Party LOS ANGELES 2027",
     "image": "https://cdn-az.allevents.in/events3/banners/7ac28f80-fae2-11f1-8e4c-6383a2c31669-rimg-w1200-h600-dc080808-gmir.jpg?v=1797598605",
     "startDate": "2026-12-31T19:25:00+05:30",
@@ -3217,75 +3308,39 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Christmas Bash 2026",
-    "image": "https://cdn-az.allevents.in/events2/banners/29641bc0-efbd-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc280808-gmir.jpg?v=1796373114",
-    "startDate": "2026-12-25T20:00:00+05:30",
-    "endDate": "2026-12-25T23:59:00+05:30",
-    "url": "https://allevents.in/bangalore/christmas-bash-2026/4100031206094255",
+    "name": "THE LAST DROP FT. DJ CEEZ",
+    "image": "https://cdn-az.allevents.in/events4/banners/70f8ba80-fe00-11f1-baab-9be2dea46ec2-rimg-w1200-h600-dc780808-gmir.jpg?v=1797941327",
+    "startDate": "2026-12-30T20:00:00+05:30",
+    "endDate": "2026-12-31T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/the-last-drop-ft-dj-ceez/3900031353188747",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "The Fixx",
+      "name": "Nolimmits Lounge and Club: Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "80 Feet Rd, Koramangala 4th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "streetAddress": "8, 2nd Floor, Allied Grande Plaza, Magrath Road, Above Nalli Silks Diagonally Opposite Garuda Mall, Near MG Road, Bengaluru, Karnataka 560025, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9322804",
-        "longitude": "77.6316278"
+        "latitude": "12.9703",
+        "longitude": "77.611"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Get ready for CHRISTMAS BASHTHE BIGGEST NIGHT OF THE YEARMassive Christmas DecorUnlimited FREE Drinks for LadiesNon stop Music & Insane Party VibesTop Djs playing Bollywood / Punjabi / Commercial & all your fav musicOne Night. Unlimited Madness. Pure Christmas MagicDress to impress, bring your squad",
+    "description": "Make the final Wednesday of 2026 unforgettable with upbeat commercial tracks and lively remixes from DJ Ceez.Complimentary drinks and candies for all ladies, bold crimson stage vibes, priority table bookings, and non-stop dancing happen at Nolimmits Lounge & Club. Lady Entry Is Free.",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-04",
-        "availabilityEnds": "2026-12-25T23:59:00+05:30",
-        "validFrom": "2026-12-04",
-        "lowPrice": "200.00",
-        "highPrice": "300.00",
-        "price": "200.00",
-        "url": "https://allevents.in/bangalore/christmas-bash-2026/4100031206094255"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-04",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-04",
-        "url": "https://allevents.in/bangalore/christmas-bash-2026/4100031206094255",
-        "price": "200.00",
-        "name": "Female"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-04",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-04",
-        "url": "https://allevents.in/bangalore/christmas-bash-2026/4100031206094255",
-        "price": "300.00",
-        "name": "Male"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-04",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-04",
-        "url": "https://allevents.in/bangalore/christmas-bash-2026/4100031206094255",
-        "price": "300.00",
-        "name": "Couple"
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-22",
+        "availabilityEnds": "2026-12-31T00:00:00+05:30",
+        "validFrom": "2026-12-22",
+        "url": "https://allevents.in/bangalore/the-last-drop-ft-dj-ceez/3900031353188747"
       }
     ]
   },
@@ -3436,81 +3491,6 @@
         "url": "https://allevents.in/bangalore/an-asian-send-off-to-the-year/4100031313518403",
         "price": "11800.00",
         "name": "Adult Ticket"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Fantasy Friday Ladies Night",
-    "image": "https://cdn-az.allevents.in/events1/banners/9ce53040-fc13-11f1-baab-9be2dea46ec2-rimg-w1200-h675-dc080808-gmir.jpg?v=1797729659",
-    "startDate": "2026-12-25T20:00:00+05:30",
-    "endDate": "2026-12-25T23:59:00+05:30",
-    "url": "https://allevents.in/bangalore/fantasy-friday-ladies-night/4100031327762200",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "The Fixx",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "80 Feet Rd, Koramangala 4th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9322804",
-        "longitude": "77.6316278"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Fantasy Friday Ladies Night The best place to party on a Friday right here at this beautiful venue The Fixx KoramangalaThis Friday we have surprise guest DJ along with DJ SID playing all your fav Bollywood and Punjabi dance numbers to rock you on the dancefloorCome be a part of our crazy Fridays and",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-20",
-        "availabilityEnds": "2026-12-25T23:59:00+05:30",
-        "validFrom": "2026-12-20",
-        "lowPrice": "200.00",
-        "highPrice": "300.00",
-        "price": "200.00",
-        "url": "https://allevents.in/bangalore/fantasy-friday-ladies-night/4100031327762200"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-20",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-20",
-        "url": "https://allevents.in/bangalore/fantasy-friday-ladies-night/4100031327762200",
-        "price": "300.00",
-        "name": "Couple"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-20",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-20",
-        "url": "https://allevents.in/bangalore/fantasy-friday-ladies-night/4100031327762200",
-        "price": "200.00",
-        "name": "Regular Ticket"
-      },
-      {
-        "@type": "Offer",
-        "availability": "http://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-20",
-        "availabilityEnds": null,
-        "validFrom": "2026-12-20",
-        "url": "https://allevents.in/bangalore/fantasy-friday-ladies-night/4100031327762200",
-        "price": "300.00",
-        "name": "Male"
       }
     ]
   },
@@ -3861,89 +3841,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Friday XMax Tamil Night",
-    "image": "https://cdn2.allevents.in/ai-banners/ai_banner_6b2d96f4b4d97.jpg",
-    "startDate": "2026-12-25T20:00:00+05:30",
-    "endDate": "2026-12-26T01:00:00+05:30",
-    "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Babylonia - Global Food and Cocktails",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "7th Block, 9, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "postalCode": "560095",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.936228",
-        "longitude": "77.6157097"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "🔥 FRIDAY XMAS TAKEOVER 🔥🎄🎬 MADRAS MAFIA × BABYLONIA × BIG MAMMA ENTERTAINMENT PRESENTS🔥 DATE: FRIDAY, 25 DECEMBER 2026⏰ TIME: 7:00 PM ONWARDS🎧 FEATURING: DJ SANDY🎶 MUSIC: SOUTH INDIAN HITS🎵 TAMIL | TELUGU | MALAYALAM | KANNADA🎟️ FREE ENTRY FOR GUESTLIST🥂 UNLIMITED FREE DRINKS FOR LADIES🍷 CC APPLICAB",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-24",
-        "availabilityEnds": "2026-12-26T01:00:00+05:30",
-        "validFrom": "2026-12-24",
-        "lowPrice": "0.00",
-        "highPrice": "0.00",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-24",
-        "availabilityEnds": "2026-12-26T01:00:00+05:30",
-        "validFrom": "2026-12-24",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
-        "availability": "https://schema.org/InStock",
-        "name": "GIRLS FREE ENTRY ON GUESTLIST✅"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-24",
-        "availabilityEnds": "2026-12-26T01:00:00+05:30",
-        "validFrom": "2026-12-24",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
-        "availability": "https://schema.org/InStock",
-        "name": "BOYS FREE ENTRY ON GUESTLIST✅"
-      },
-      {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "availabilityStarts": "2026-12-24",
-        "availabilityEnds": "2026-12-26T01:00:00+05:30",
-        "validFrom": "2026-12-24",
-        "price": "0.00",
-        "url": "https://allevents.in/bangalore/friday-xmax-tamil-night-tickets/80005595445701",
-        "availability": "https://schema.org/InStock",
-        "name": "COUPLES FREE ENTRY ON GUESTLIST✅"
-      }
-    ],
-    "organizer": [
-      {
-        "@type": "Organization",
-        "name": "GLAMBU",
-        "url": "https://allevents.in/org/glambu/27862034"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Japanese Craft Workshops by The Tatami Center at Japan Habba 2027",
     "image": "https://cdn-az.allevents.in/events7/banners/318916cbe3e245636373c5c40b568c5ccb5c717e0a2dabfed26a25fd1b83744e-rimg-w1200-h600-dce8d8a8-gmir.jpg?v=1794963688",
     "startDate": "2027-01-09T09:00:00+05:30",
@@ -4079,34 +3976,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "GAVS 2026 – Demo Day",
-    "image": "https://cdn-az.allevents.in/events10/banners/60c6e130-f47a-11f1-a3a4-4d02ad68082e-rimg-w1200-h1200-dcf8f8f8-gmir.png?v=1796894187",
-    "startDate": "2026-12-25T15:00:00+00:00",
-    "endDate": "2026-12-25T17:00:00+00:00",
-    "url": "https://allevents.in/bengaluru/gavs-2026-demo-day/4700031261540127",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Bangalore Palace",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Bangalore Palace",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9985859",
-        "longitude": "77.5920206"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "GAVS 2026 – Demo Day\n\nShowcase Your Innovation. Connect with Investors. Unlock Growth Opportunities.\n\nAs part of the Global Accelerator Vision Summit (GAVS) 2026, Demo Day brings together promising startups, visionary founders, investors, CXOs, and industry leaders on a common platform to discover e"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Ship Night at Hackyard House: Ship It or Sell It Before Midnight",
     "image": "https://cdn-az.allevents.in/events4/banners/4f85be40-faac-11f1-8e4c-6383a2c31669-rimg-w1200-h1200-dc080818-gmir.png?v=1797575340",
     "startDate": "2026-12-28T20:00:00+00:00",
@@ -4215,5 +4084,33 @@
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "description": "Purely a passion project. I've fallen completely in love with running and completed 7 half marathons this year, so figured since I'm running anyway, it'd be fun to connect with good people, stay fit together, and chat about cool stuff over coffee afterwards.\n\nWe'll meet near Cubbon Park Metro Statio"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Codex Community Meetup – Bengaluru",
+    "image": "https://cdn-az.allevents.in/events9/banners/1f7924c0-ffc1-11f1-9122-a374436d7c4d-rimg-w800-h800-dc2848b8-gmir.png?v=1798134034",
+    "startDate": "2026-12-27T13:00:00+00:00",
+    "endDate": "2026-12-27T18:00:00+00:00",
+    "url": "https://allevents.in/bengaluru/codex-community-meetup-bengaluru/4700031368795734",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "name": "Bengaluru, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.98433190775",
+        "longitude": "77.59139432099"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "This is a community-organised event, not an official OpenAI event.\n\nOne Last Ship 🚢\n\nBring a side project. Ship one small change with Codex. Find someone who’ll try it.\n\nMaybe you built a tool only your friends use. Maybe you closed your laptop in July and still think about that one bug. Bring it to"
   }
 ]
