@@ -272,6 +272,41 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": "Anuradha Sriram in Bengaluru",
+    "image": "https://cdn-az.allevents.in/events2/banners/1883f890-0037-11f2-9122-a374436d7c4d-rimg-w640-h640-dca89888-gmir.jpg?v=1798184703",
+    "startDate": "2027-01-09T18:30:00+05:30",
+    "endDate": "2027-01-09T20:30:00+05:30",
+    "url": "https://allevents.in/bangalore/anuradha-sriram-in-bengaluru/3300031373736104",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka Trade Promotion Organisation (KTPO)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Karnataka Trade Promotion Organisation (KTPO), Bangalore, KA, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.971598625183",
+        "longitude": "77.594566345215"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "🎶 Don't Miss this Out! Anuradha Sriram is Live at Karnataka Trade Promotion Organisation (KTPO) on Saturday, January 9, 2027! 🎶\nThis is your moment. Anuradha Sriram is hitting Karnataka Trade Promotion Organisation (KTPO) on Saturday, January 9, 2027, and with chart-topping hits like O Podu 1, Ap",
+    "performer": [
+      {
+        "@type": "MusicGroup",
+        "name": "Anuradha Sriram",
+        "url": "https://allevents.in/performer/anuradha-sriram"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Digital Manufacturing",
     "image": "https://cdn-az.allevents.in/events9/banners/8b7e4fa0-e3b6-11f1-afaa-49835c778578-rimg-w1200-h259-dc080808-gmir.jpg?v=1795050858",

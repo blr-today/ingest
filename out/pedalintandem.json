@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsEvent",
+    "name": "Hennur Countryside",
+    "sports": "Cycling",
+    "location": {
+      "@type": "Place",
+      "address": "snoopy paws cafe"
+    },
+    "offers": [
+      {
+        "priceCurrency": "INR",
+        "@type": "offer",
+        "name": "l1 - beginner - 25 km",
+        "price": "2850",
+        "addOn": [
+          {
+            "@type": "offer",
+            "name": "rental bike (with transport)",
+            "price": "800",
+            "priceCurrency": "INR"
+          },
+          {
+            "@type": "offer",
+            "name": "transport my bicycle",
+            "price": "400",
+            "priceCurrency": "INR"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "INR",
+        "@type": "offer",
+        "name": "l2 - moderate - 37 km",
+        "price": "3325",
+        "addOn": [
+          {
+            "@type": "offer",
+            "name": "rental bike (with transport)",
+            "price": "800",
+            "priceCurrency": "INR"
+          },
+          {
+            "@type": "offer",
+            "name": "transport my bicycle",
+            "price": "400",
+            "priceCurrency": "INR"
+          }
+        ]
+      }
+    ],
+    "startDate": "2027-01-10T06:00:00+05:30",
+    "endDate": "2027-01-10T10:00:00+05:30",
+    "description": "Join us on this ride to explore the pretty countryside in Hennur. Our route will take you through some of the most scenic parts of the region. From the meeting point, we'll head straight into a charming and rustic country road that'll give you a glimpse of local life as you cycle past small villages, farms, and fields. The route then goes beside the Hennur Bamboo forest, which is a beautiful stretch that offers a refreshing view of bamboo groves all around. \n\n\n{'DISTANCE': '25-40KM', 'MIN. GROUP SIZE': '10', 'ELEVATION GAIN': '200 - 350M', '% UNPAVED': '10%'}",
+    "url": "https://www.pedalintandem.com/experiences/cycle-rides-blr/hennur-countryside",
+    "keywords": [
+      "cycle-rides-blr",
+      "PEDALINTANDEM"
+    ]
+  }
+]
