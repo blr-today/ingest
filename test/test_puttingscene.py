@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from src.sources import puttingscene
 from src.sources.puttingscene import make_events, make_offers
 
@@ -58,9 +60,11 @@ class FakeFetcher:
     def __init__(self, pages):
         self.pages = pages
         self.calls = []
+        self.cached = []
 
-    def get(self, url, params=None, headers=None):
+    def get(self, url, cache=True, params=None, headers=None):
         self.calls.append((url, dict(params or {})))
+        self.cached.append(cache)
         key = url + ("?" + params["cursor"] if params and "cursor" in params else "")
         return self.pages.get(key) or FakeResponse(404)
 
@@ -125,11 +129,13 @@ def test_fetch_follows_cursor(monkeypatch):
     fetcher = serve(monkeypatch, {api: FakeResponse(200, first), f"{api}?c2": FakeResponse(200, second)})
     assert [e["id"] for e in puttingscene.fetch_event_list()] == ["AJYTK5", "EPL7R5", "C5EP3P"]
     assert [params for _, params in fetcher.calls] == [{"per_page": 50}, {"per_page": 50, "cursor": "c2"}]
+    assert fetcher.cached == [False, False]
 
 
-def test_fetch_list_failure_is_empty(monkeypatch):
+def test_fetch_list_failure_raises(monkeypatch):
     serve(monkeypatch, {})
-    assert puttingscene.fetch_event_list() == []
+    with pytest.raises(RuntimeError):
+        puttingscene.fetch_event_list()
     assert puttingscene.fetch_event_details("EPL7R5") is None
 
 

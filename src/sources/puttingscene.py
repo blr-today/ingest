@@ -34,10 +34,9 @@ fetcher = Fetch(
 def fetch_event_list() -> list:
     events, params = [], {"per_page": 50}
     while True:
-        res = fetcher.get(url=API_BASE, params=params, headers=HEADERS)
+        res = fetcher.get(url=API_BASE, cache=False, params=params, headers=HEADERS)
         if res.status_code != 200:
-            logger.error(f"Failed to fetch events: {res.status_code}")
-            break
+            raise RuntimeError(f"{API_BASE} returned {res.status_code}")
         data = res.json()
         events.extend(data.get("data", []))
         page = data.get("page") or {}
