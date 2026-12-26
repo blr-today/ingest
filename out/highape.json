@@ -13845,6 +13845,66 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "The Final Countdown Eve 2027 – The Fixx Bar",
+    "url": "https://highape.com/bangalore/events/the-final-countdown-the-fixx-g3rxrjl1qu",
+    "description": "HighlightsCelebrity DJ performancesBollywood, Commercial and International musicPremium bar and signature cocktailsLuxury VIP and VVIP lounge accessExclusive re",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/11/163426a586989eda18d722cb118fb695.jpg"
+    ],
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "The Fixx",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "757, 80 Feet Rd, Koramangala 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.932189,
+        "longitude": 77.631726
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Fixx Bar",
+      "url": "https://highape.com/bangalore/organisers/the-fixx-bar-f2e84d98d6"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/the-final-countdown-the-fixx-g3rxrjl1qu",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Dj SID",
+        "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artist/2026/10/12/69456874ec7b3be935fe0b5d187b9fbd.jpg",
+        "url": "https://highape.com/bangalore/artists/dj-sid-el5z"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Nick8",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-nick8-lavwqgkolg"
+      },
+      {
+        "@type": "Person",
+        "name": "DJ Santa",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-santa-lavwqgkolg"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "The Final Drop – New Year’s Eve 2027",
     "url": "https://highape.com/bangalore/events/the-final-drop-new-year-s-eve-2027-dunwkxisou",
     "description": "HighlightsNew Year’s Eve celebration at Yeda Republic BengaluruCurated by URBN EntertainmentFeaturing a special performance by SukantCountdown celebration to we",
