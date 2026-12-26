@@ -406,7 +406,7 @@
       "offers": [
         {
           "@type": "Offer",
-          "availability": "http://schema.org/InStock",
+          "availability": "http://schema.org/SoldOut",
           "availabilityEnds": "2026-12-28T13:00:00.000Z",
           "name": "Early Bird",
           "price": 299,
@@ -627,7 +627,7 @@
   {
     "@context": "https://schema.org",
     "@type": "SocialEvent",
-    "description": "BOOK SWAP SPL \n\nBring a book you have loved reading and want to share with club members.\n\n•⁠  ⁠Cover the book with any paper (or bring it in a bag)\n\n•⁠  ⁠write the genre / few lines on why you liked it\n\n•⁠  ⁠⁠leave it on the table for someone to pick it up!\n\nThe idea is for you to bring one book and take one back!\n\nCan’t wait \n\nWe will read / write / study as per usual — in three silent blocks. More details below!\n\nHave you ever had a question come up, linger in your mind only to disappear?  How does a plant know what leaf pattern to produce? Why do certain sounds sound more appealing than others?  How does one nation gain so much power? How does a smell suddenly transport us to a different place?\n\nI see you nodding!   These bubbling questions are integral to humanity and probably the most wonderful thing about our existence.  But how often do we make time (and space) in our lives to pursue these side quests?   ‘A Brief Study Of’ at the Eleven AM Club is an attempt at that — making time to deeply learn, read, and write uninterrupted, along with others dedicated to the cause.\n\nI imagine all of us bringing questions, books, and bookmarked articles each Sunday, and settling in for reading and writing in silence at the club.\n\nIf this is something you would like to do, come by. ABSO is an experiment, and hopefully, we have enough of us over time to continue meeting.\n\nSchedule:\n\nThree silent blocks of time at 3:20, 4:20 and 5:20pm.\n\nSome topics we are reading currently:\n\nPlease note\n that you can read/ work through any topic of your choice. The idea is that we spend a slow and thoughtful afternoon browsing, discussing, note-taking, and collecting materials that spark curiosity.\n\nAbout the Eleven AM Club\n\nThe Eleven AM Club is a space for slow, intentional gatherings where time stretches, stories unfold, and creativity finds room to breathe. Whether it’s writing, drawing, cooking, reading, playing, or simply being present, the club encourages meaningful moments without rush or agenda.\n\nFollow along \n@elevenamclub\n or join the \nEleven AM Club WhatsApp community\n\nWe made news!  \nMaking time for creativity & networking: A space in Chennai to expand horizons, contacts, and relax",
+    "description": "BOOK SWAP SPL \n\nBring a book you have loved reading and want to share with club members.\n\n•⁠  ⁠Cover the book with any paper (or bring it in a bag)\n\n•⁠  ⁠write the genre / few lines on why you liked it\n\n•⁠  ⁠⁠leave it on the table for someone to pick it up!\n\nThe idea is for you to bring one book and take one back!\n\nCan’t wait \n\nWe will read / write / study as per usual — in three silent blocks. More details below!\n\nHave you ever had a question come up, linger in your mind only to disappear?  How does a plant know what leaf pattern to produce? Why do certain sounds sound more appealing than others?  How does one nation gain so much power? How does a smell suddenly transport us to a different place?\n\nI see you nodding!   These bubbling questions are integral to humanity and probably the most wonderful thing about our existence.  But how often do we make time (and space) in our lives to pursue these side quests?   ‘A Brief Study Of’ at the Eleven AM Club is an attempt at that — making time to deeply learn, read, and write uninterrupted, along with others dedicated to the cause.\n\nI imagine all of us bringing questions, books, and bookmarked articles each Sunday, and settling in for reading and writing in silence at the club.\n\nIf this is something you would like to do, come by. ABSO is an experiment, and hopefully, we have enough of us over time to continue meeting.\n\nSchedule:\n\nThree silent blocks of time at 11:20am, 12:20pm and 1:20pm.\n\nSome topics we are reading currently:\n\nPlease note\n that you can read/ work through any topic of your choice. The idea is that we spend a slow and thoughtful afternoon browsing, discussing, note-taking, and collecting materials that spark curiosity.\n\nAbout the Eleven AM Club\n\nThe Eleven AM Club is a space for slow, intentional gatherings where time stretches, stories unfold, and creativity finds room to breathe. Whether it’s writing, drawing, cooking, reading, playing, or simply being present, the club encourages meaningful moments without rush or agenda.\n\nFollow along \n@elevenamclub\n or join the \nEleven AM Club WhatsApp community\n\nWe made news!  \nMaking time for creativity & networking: A space in Chennai to expand horizons, contacts, and relax",
     "endDate": "2026-12-27T14:00:00.000+05:30",
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
@@ -719,27 +719,9 @@
     "offers": {
       "@type": "AggregateOffer",
       "highPrice": 399,
-      "lowPrice": 299,
-      "offerCount": 3,
+      "lowPrice": 399,
+      "offerCount": 1,
       "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-26T12:30:00.000Z",
-          "name": "Early Bird",
-          "price": 299,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/weekend-games-with-reroll-buy-tickets"
-        },
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-26T12:30:00.000Z",
-          "name": "Regular Ticket",
-          "price": 349,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/weekend-games-with-reroll-buy-tickets"
-        },
         {
           "@type": "Offer",
           "availability": "http://schema.org/InStock",
@@ -795,18 +777,9 @@
     "offers": {
       "@type": "AggregateOffer",
       "highPrice": 399,
-      "lowPrice": 349,
-      "offerCount": 2,
+      "lowPrice": 399,
+      "offerCount": 1,
       "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/SoldOut",
-          "availabilityEnds": "2026-12-26T12:30:00.000Z",
-          "name": " Early Bird - Casual Play",
-          "price": 349,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/magic-the-gathering-with-reroll-board-games-buy-tickets"
-        },
         {
           "@type": "Offer",
           "availability": "http://schema.org/InStock",
@@ -826,63 +799,5 @@
     ],
     "startDate": "2026-12-26T18:00:00.000+05:30",
     "url": "https://underline.center/t/magic-the-gathering-with-reroll-board-games/130"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SocialEvent",
-    "description": "The Open Stage Jam is where you get to step in and play, and try your hand at doing some improv on stage!\n\nWe’ll set up simple scenes and scenarios, guide you, and keep things moving so you’re never left figuring it out on your own. You can jump in for a scene or two, try something new, and step back whenever you like.\n\nIt’s a space that’s designed to be easy to enter, and built for taking small risks. You might come in just to watch, but we’re hoping you’ll leave having played.\n\nWho are Improv Lore?\n\nWe are a Bangalore-based community-theatre troupe, working towards spreading the art of spontaneous storytelling & unscripted stagecraft, and rekindling the joy of being playful & whimsical. We meet on Wednesdays for Jams, and on weekends for workshops.\n\nYou can follow us on Instagram at \n@improvlore\n and \njoin our WhatsApp community\n.",
-    "endDate": "2026-12-26T13:00:00.000+05:30",
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "image": "https://underline.center/uploads/default/original/1X/93127b876dabc1491ed6211a7a109ec640c9c2ae.jpeg",
-    "inLanguage": "en",
-    "keywords": [
-      "UNDERLINE",
-      "INDIRANAGAR"
-    ],
-    "location": {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "postalCode": "560071",
-        "streetAddress": "3rd Floor, above Blue Tokai 24, 3rd A Cross, 1st Main Rd"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9672549,
-        "longitude": 77.6367397
-      },
-      "name": "Underline Center"
-    },
-    "maximumAttendeeCapacity": 45,
-    "maximumPhysicalAttendeeCapacity": 45,
-    "name": "Make Friends with the Stage: Open Stage Jam by Improv Lore",
-    "offers": {
-      "@type": "AggregateOffer",
-      "highPrice": 499,
-      "lowPrice": 499,
-      "offerCount": 1,
-      "offers": [
-        {
-          "@type": "Offer",
-          "availability": "http://schema.org/InStock",
-          "availabilityEnds": "2026-12-26T07:30:00.000Z",
-          "name": "Regular Ticket",
-          "price": 499,
-          "priceCurrency": "INR",
-          "url": "https://www.district.in/events/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026-buy-tickets"
-        }
-      ],
-      "priceCurrency": "INR",
-      "url": "https://www.district.in/events/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026-buy-tickets"
-    },
-    "sameAs": [
-      "https://district.in/make-friends-with-the-stage-open-stage-jam-by-improv-lore-may1-2026/event"
-    ],
-    "startDate": "2026-12-26T11:00:00.000+05:30",
-    "url": "https://underline.center/t/make-friends-with-the-stage-open-stage-jam-by-improv-lore/769"
   }
 ]
