@@ -443,7 +443,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 5,
-    "remainingAttendeeCapacity": 5,
+    "remainingAttendeeCapacity": 2,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -462,99 +462,6 @@
     "keywords": [
       "Leisure",
       "Festival",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Army Town and Its Tales",
-    "description": "NOTE: This experience is valid only for Indians with an Aadhaar card.\"The Army Town and Its Tales walk explores the military and colonial foundations of Bangalore through the historic Cantonment area. Once one of the most important and sought-after army postings in India, this district played a key role in shaping the city’s planning, architecture, and daily life.Through streets like MG Road and Cubbon Road, this experience connects the past with the present using maps, photographs, letters, and stories that reveal how the Army Town influenced the evolution of modern Bangalore.https://bengaluruprayana.com/terms-conditions-walks/\"",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A67A9B45E2B04C0C8DB53B2EF0B7F669_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/EC6A83AFC450426E8282592273CFB39B_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/7CDED31473E54FE4B20EB1C6D91EBF3E_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/CD90B5F33C4E424C9A56C07CBE7F7DA5_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F5B1F873C8E64F0CA91BCE27E6FE8CDA_converted_webp.webp"
-    ],
-    "startDate": "2026-12-27T08:00:00+05:30",
-    "endDate": "2026-12-27T11:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "39, St Mark's Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9757463,
-        "longitude": 77.6014951
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bengaluru Prayana",
-      "description": "Bengaluru Prayana was created to position Bengaluru as a cultural and heritage destination. Our mission is to highlight the city’s rich history, layered identity, and everyday diversity beyond its modern image.",
-      "url": "https://urbanaut.app/partner/bengaluru-prayana",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/37AE79BCF8024FBC96A8B8C985D59420_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-army-town-and-its-tales",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Sunday Reading Session - B'lore Readers Community",
-    "description": "Welcome to the Reading Session by Bangalore Readers Community!This is a space for people who love to read — not a book club with assigned reading, not a discussion group you're obligated to speak in. Just a quiet, comfortable space to read your own book, surrounded by other readers.What to expect:The first 1.5 hours are for silent reading. Bring any book you're currently reading — fiction, non-fiction, poetry, whatever you're into. Find a comfortable spot, order your breakfast & coffee, and read at your own pace alongside other members.The last 30 minutes are for conversation — entirely optional. If you'd like to talk about what you're reading, you're welcome to do so. Or you can just listen to what others share. No pressure.Come alone or with a friend. Many of our members are meeting fellow readers for the first time — it's a relaxed, low-stakes way to be around people who enjoy books as much as you do.What to bring:Just your book (or e-reader/Kindle). No assigned reading, no reading schedule to catch up on.A few things to know:Entry by RSVP only, no walk-ins allowed.Spots are limited, so an RSVP here reserves your place.The event is free but we encourage you to place a food or drink order at the cafe.Come spend a quiet Sunday morning doing something you probably don't make enough time for — reading, uninterrupted, in good company.See you at the event! 📖",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9EA390FE756443948FC366132C864CE3_converted_webp.webp"
-    ],
-    "startDate": "2026-12-27T11:00:00+05:30",
-    "endDate": "2026-12-27T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "28, 80 Feet Rd, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9317392,
-        "longitude": 77.6325968
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 70,
-    "remainingAttendeeCapacity": 66,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bangalore Readers Community",
-      "description": "A community for readers in Koramangala. We meet to sit and read our own books in comfortable silence, then talk about what we're reading — entirely optional. No assigned books, no pressure. Just readers, together.",
-      "url": "https://urbanaut.app/partner/brc",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5FE41A1646F94275A7C9BCEFC8441FF6_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/brc-rs",
-    "keywords": [
       "Art & culture",
       "URBANAUT"
     ]
@@ -2228,144 +2135,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Swalpa Different by My Happy Apron",
-    "description": "A Note from the Host -I am a Maharashtrian who married into a Kannadiga family.While I had enjoyed Karnataka's food long before marriage, it was only after sharing a home with my husband that I began cooking it regularly. What started as an act of love slowly became a journey of discovery, leading me through bustling Bengaluru bakeries, Mangalorean spices, family recipes, everyday thindi, and festive oota.Swalpa Different is a reflection of that journey.Each course begins with a flavour rooted in Karnataka and takes it somewhere unexpected. Familiar ingredients appear in new forms, regional dishes borrow from global techniques, and traditions are gently reimagined through my lens. The menu is not about changing the food but about celebrating its versatility while staying true to its heart. Please note that this is a fixed menu featuring a mix of vegetarian and non-vegetarian dishes. The menu will be updated on this page shortly. If you have any dietary restrictions or allergies, I'd love to know and will do my very best to accommodate them. However, I kindly request that you review the menu before booking to ensure the experience is a good fit for your preferences and requirements.Thank you for choosing to spend your evening with My Happy Apron. I can't wait to cook for you.With warmth, Amruta",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/EA57D8CAC82D4EE9BECDD2744B9BCEB1_converted_webp.webp"
-    ],
-    "startDate": "2027-01-16T19:00:00+05:30",
-    "endDate": "2027-01-16T21:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "27/2/3, Haralur Main Rd, Amblipura, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.91213,
-        "longitude": 77.66491979999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 6,
-    "remainingAttendeeCapacity": 6,
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Swalpa Different by My Happy Apron",
-      "description": null,
-      "url": "https://urbanaut.app/partner/swalpa-different-by-my-happy-apron",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/EBE6635840B948F387366A873154F4EF_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/swalpa-different-by-my-happy-apron#2027-01-16T1900",
-    "keywords": [
-      "Local",
-      "Pop-up Event",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Swalpa Different by My Happy Apron",
-    "description": "A Note from the Host -I am a Maharashtrian who married into a Kannadiga family.While I had enjoyed Karnataka's food long before marriage, it was only after sharing a home with my husband that I began cooking it regularly. What started as an act of love slowly became a journey of discovery, leading me through bustling Bengaluru bakeries, Mangalorean spices, family recipes, everyday thindi, and festive oota.Swalpa Different is a reflection of that journey.Each course begins with a flavour rooted in Karnataka and takes it somewhere unexpected. Familiar ingredients appear in new forms, regional dishes borrow from global techniques, and traditions are gently reimagined through my lens. The menu is not about changing the food but about celebrating its versatility while staying true to its heart. Please note that this is a fixed menu featuring a mix of vegetarian and non-vegetarian dishes. The menu will be updated on this page shortly. If you have any dietary restrictions or allergies, I'd love to know and will do my very best to accommodate them. However, I kindly request that you review the menu before booking to ensure the experience is a good fit for your preferences and requirements.Thank you for choosing to spend your evening with My Happy Apron. I can't wait to cook for you.With warmth, Amruta",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/EA57D8CAC82D4EE9BECDD2744B9BCEB1_converted_webp.webp"
-    ],
-    "startDate": "2027-01-17T19:00:00+05:30",
-    "endDate": "2027-01-17T21:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "27/2/3, Haralur Main Rd, Amblipura, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.91213,
-        "longitude": 77.66491979999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 6,
-    "remainingAttendeeCapacity": 6,
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Swalpa Different by My Happy Apron",
-      "description": null,
-      "url": "https://urbanaut.app/partner/swalpa-different-by-my-happy-apron",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/EBE6635840B948F387366A873154F4EF_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/swalpa-different-by-my-happy-apron#2027-01-17T1900",
-    "keywords": [
-      "Local",
-      "Pop-up Event",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "5 Day Beginner's Crochet Wokshop",
-    "description": "Take home a completed crochet projectDevelop patience, focus & creativity.Learn crochet basics, step by step.Create your own handmade pieces.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/ABFBB167626C4D80B597BCD96708EE2D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F28C35AC72D645AFB84AC4D0E5C052BA_converted_webp.webp"
-    ],
-    "startDate": "2026-12-27T11:00:00+05:30",
-    "endDate": "2026-12-27T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9116081,
-        "longitude": 77.57306350000002
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 10,
-    "remainingAttendeeCapacity": 10,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Vetaas Education Foundation",
-      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
-      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/5-day-beginners-crochet-wokshop#2026-12-27T1100",
-    "keywords": [
-      "Workshop",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "5 Day Beginner's Crochet Wokshop",
     "description": "Take home a completed crochet projectDevelop patience, focus & creativity.Learn crochet basics, step by step.Create your own handmade pieces.",
@@ -2504,57 +2273,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "The Threshold - Through Arts & Somatics",
-    "description": "2026 has been a lot for a lot of people. If that sounds like you too, this is an opportunity to set things right with an immersive arts & somatics based workshop. Explore unfinished emotional experiences, old stories, outdated identities and patterns that continue to occupy your attention. Acknowledge what was, honour what it taught you and allow for healing. Begin 2027 on a note that's different, alive and thriving with possibilities you wouldn't want to be unaware of!About you facilitator: Sunanda Pati is a somatic guide, coach and expressive arts practitioner whose work explores the relationship between the body, inner narratives, and the process of becoming. Drawing on somatic bodywork, expressive arts, narrative coaching and parts work, they create spaces for people to slow down, listen inwardly, and meet themselves with greater curiosity, compassion and presence.Her work recognises that not everything we carry is ready to be put into words, and that sometimes the body, image, movement, metaphor and creative expression can offer pathways into what is asking to be acknowledged, witnessed or released.Through individual sessions and group experiences, she invites people into a more embodied relationship with themselves — one that honours both the wisdom of the body and the complexity of being human.In this year-end gathering, she will offer a dynamic yet gentle space to reflect, metabolise what the year has held, honour endings, and make room for what is ready to emerge.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/AC891F612D034AE39E7A65CEFF26A701_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A817DA89A6C74C6DAD262305B3A1DDFD_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/92EA023E702F440B85D391A39814E0A6_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/965D71A8B32B409F9E813DBA18FB10E2_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/58BAF70293F740B994573F1203448C73_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/8109A7C8925E49FDAFACED5B57A08166_converted_webp.webp"
-    ],
-    "startDate": "2026-12-27T11:00:00+05:30",
-    "endDate": "2026-12-27T14:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "262, Kamaraj Rd, Shivaji Nagar, Bengaluru, Karnataka 560042, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.983484,
-        "longitude": 77.61101699999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 6,
-    "typicalAgeRange": "21+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1800.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Ekta's Gatherings",
-      "description": null,
-      "url": "https://urbanaut.app/partner/ektas-gatherings",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/D0910B009A164F07BEEA62444133BDBC_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-threshold-through-arts-somatics",
-    "keywords": [
-      "Wellness",
-      "Workshop",
-      "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Her Stories (Margazhi India Tour)",
     "description": "Her Stories brings together two friends, two continents and two classical traditions, Bharatanatyam and Kuchipudi, to celebrate the many facets of the feminine, from the divine to the deeply human. The evening moves through stories of goddesses, the women of our literary traditions, and the intimate world of friendship, exploring divinity, strength, grace, devotion, sisterhood and love. At its heart is also the dancers' own story: two contemporary dancers in different parts of the world, finding common ground through dance.The repertoire has been created on them by Katyayani Kanak, Poornima Gururaja and Sreelakshmy Govardhanan.",
@@ -2576,7 +2294,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 22,
+    "remainingAttendeeCapacity": 21,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -2719,7 +2437,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 79,
+    "remainingAttendeeCapacity": 76,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -2738,53 +2456,6 @@
     "keywords": [
       "Music",
       "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Artist and Makers Maket",
-    "description": "Come support local Bangalore Creatives at the two day Artist and Makers Market in JP Nagar, Bengaluru!Buy yourself or your loved ones a gift by supporting small businesses!",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/AA173B8C27674523918A382C2836CC9E_converted_webp.webp"
-    ],
-    "startDate": "2026-12-26T16:00:00+05:30",
-    "endDate": "2026-12-26T21:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9116081,
-        "longitude": 77.57306350000002
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 194,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Vetaas Education Foundation",
-      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
-      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/artist-and-makers-maket#2026-12-26T1600",
-    "keywords": [
-      "Local",
-      "Festival",
-      "Pop-up Event",
-      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -2826,7 +2497,7 @@
       "url": "https://urbanaut.app/partner/vetaas-education-foundation",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/artist-and-makers-maket#2026-12-27T1600",
+    "url": "https://urbanaut.app/spot/artist-and-makers-maket",
     "keywords": [
       "Local",
       "Festival",
@@ -3041,7 +2712,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 84,
+    "remainingAttendeeCapacity": 70,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3086,7 +2757,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 17,
+    "remainingAttendeeCapacity": 16,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3189,7 +2860,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 8,
+    "remainingAttendeeCapacity": 3,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -3309,50 +2980,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/82DDFF28E3D4486EAFE7D876125AB1E4_converted_webp.webp"
     ],
-    "startDate": "2026-12-27T11:00:00+05:30",
-    "endDate": "2026-12-27T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Courtyard",
-      "address": "105, Kengal Hanumanthaiah Rd, opp. Corporation Bank, Raja Ram Mohanroy Extension, Shanti Nagar, Bengaluru, Karnataka 560027, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9584305,
-        "longitude": 77.59289509999999
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 14,
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": 363.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Courtyard",
-      "description": "COURTYARD is a gathering of ideas and experiences in  the heart of Bangalore. We are an open space for curated  culinary, cultural and creative exchanges, in any form they  choose to take",
-      "url": "https://urbanaut.app/partner/courtyard",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/gn2bb9hgso-1701340813979cycircularlogoblack01png.png"
-    },
-    "url": "https://urbanaut.app/spot/the-courtyard-picnic-holiday-edition#2026-12-27T1100",
-    "keywords": [
-      "COURTYARD",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The WIP Picnic: Holiday Edition",
-    "description": "About PicnicJoin us under the canopy of our lush city oasis for a sun-soaked afternoon of board games, good music, wine, coffee and a spread of indulgent picnic plates by Amber’s Deli & Diner.Born out of a love for authentic ingredients and freshness, Amber’s brings its take on comforting, crowd-pleasing favourites to The Yard, from smoky burgers and dirty fries to a boozy little something for dessert. And yes, your furry friends are more than welcome to join the picnic too. SDU winery with pours and wines all day to also complement Bangalore's beautiful weather.Come by The Yard for an easy afternoon of great food, good coffee, a glass of wine and even better company.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/82DDFF28E3D4486EAFE7D876125AB1E4_converted_webp.webp"
-    ],
     "startDate": "2026-12-27T13:30:00+05:30",
     "endDate": "2026-12-27T15:30:00+05:30",
     "location": {
@@ -3368,7 +2995,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 7,
+    "remainingAttendeeCapacity": 4,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -3412,7 +3039,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 4,
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
@@ -3597,7 +3224,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 367,
+    "remainingAttendeeCapacity": 364,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3783,7 +3410,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 60,
-    "remainingAttendeeCapacity": 41,
+    "remainingAttendeeCapacity": 34,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4486,12 +4113,12 @@
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 28,
-    "remainingAttendeeCapacity": 28,
+    "maximumAttendeeCapacity": 32,
+    "remainingAttendeeCapacity": 32,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
-      "price": 1154.0,
+      "price": 1993.0,
       "availability": "LimitedAvailability",
       "priceCurrency": "INR"
     },
@@ -4533,7 +4160,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 40,
-    "remainingAttendeeCapacity": 40,
+    "remainingAttendeeCapacity": 39,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -4624,7 +4251,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 45,
+    "remainingAttendeeCapacity": 44,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -4653,51 +4280,6 @@
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/F982B516A8974090B7357C01378FE644_converted_webp.webp"
     ],
-    "startDate": "2026-12-26T12:00:00+05:30",
-    "endDate": "2026-12-26T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Beku",
-      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9106601,
-        "longitude": 77.5967054
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 2000,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 0.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Beku",
-      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
-      "url": "https://urbanaut.app/partner/beku",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/christmas-flea-market-beku#2026-12-26T1200",
-    "keywords": [
-      "Local",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Christmas Flea Market @ Beku",
-    "description": "Get into the Christmas spirit with a festive flea market filled with lots of stalls, unique finds, handmade goodies, creative treasures, and plenty of holiday cheer! Come browse, shop, explore, discover local gems, and spend a fun-filled day with friends and family. There's something for everyone! 🎄✨Please note: Tickets for this flea market are transferrable, meaning you can register once and choose whichever date you'd like to attend (or attend all three). If you're unable to register or are unsure, head to Beku anyway, we happily welcome walk-ins! ⚠️ Disclaimer: This event is only accessible by stairs. By signing up and attending this event, you consent to being photographed and/or filmed. Photos and videos may be used for event documentation, promotional materials, marketing, social media, and other communications related to this event. If you do not wish to be photographed/filmed, please inform the coordinator on-site.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F982B516A8974090B7357C01378FE644_converted_webp.webp"
-    ],
     "startDate": "2026-12-27T12:00:00+05:30",
     "endDate": "2026-12-27T20:00:00+05:30",
     "location": {
@@ -4713,7 +4295,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 2000,
-    "remainingAttendeeCapacity": 2000,
+    "remainingAttendeeCapacity": 1994,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4728,7 +4310,7 @@
       "url": "https://urbanaut.app/partner/beku",
       "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
     },
-    "url": "https://urbanaut.app/spot/christmas-flea-market-beku#2026-12-27T1200",
+    "url": "https://urbanaut.app/spot/christmas-flea-market-beku",
     "keywords": [
       "Local",
       "Art & culture",
