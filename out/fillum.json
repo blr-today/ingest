@@ -2,6 +2,74 @@
   {
     "@context": "https://schema.org",
     "@type": "ScreeningEvent",
+    "name": "For a Few Dollars More (1965)",
+    "url": "https://fillum.in/screening/6891",
+    "startDate": "2027-01-01T17:00:00+05:30",
+    "image": "https://fillum.in/images/filmbg/3846-tn.jpg",
+    "description": "Two bounty hunters both pursue the brutal and sadistic bandit, El Indio, who has a large bounty on his head.\n\nThe screening will be followed by a conversation.",
+    "location": {
+      "@type": "Place",
+      "name": "Sabha Blr",
+      "address": "Sabha Blr, Bangalore"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bangalore Film Forum",
+      "url": "https://fillum.in/user/52"
+    },
+    "workPresented": {
+      "@type": "Movie",
+      "name": "For a Few Dollars More",
+      "director": {
+        "@type": "Person",
+        "name": "Sergio Leone"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": 200,
+      "priceCurrency": "INR",
+      "url": "https://fillum.in/p/541",
+      "availability": "https://schema.org/InStock"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ScreeningEvent",
+    "name": "Adoption (1975)",
+    "url": "https://fillum.in/screening/6892",
+    "startDate": "2027-01-02T18:00:00+05:30",
+    "image": "https://fillum.in/images/filmbg/3847-tn.jpg",
+    "description": "When middle-aged Kata realises that her life will only be complete if she has a baby of her own, her longstanding-but-married boyfriend Joska refuses to comply. But by developing an unlikely friendship with the angst-ridden teenage orphan Anna, who is also involved in a controversial relationship, Kata discovers aspects of herself, and her role as a woman, that have gone unexamined throughout her entire, lonely life.\n\nThe screening will be followed by a conversation",
+    "location": {
+      "@type": "Place",
+      "name": "Untitled Arts Foundation",
+      "address": "Untitled Arts Foundation, Bangalore"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bangalore Film Forum",
+      "url": "https://fillum.in/user/52"
+    },
+    "workPresented": {
+      "@type": "Movie",
+      "name": "Adoption",
+      "director": {
+        "@type": "Person",
+        "name": "Márta Mészáros"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": 200,
+      "priceCurrency": "INR",
+      "url": "https://fillum.in/p/542",
+      "availability": "https://schema.org/InStock"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ScreeningEvent",
     "name": "Bad Lieutenant (1992)",
     "url": "https://fillum.in/screening/6886",
     "startDate": "2027-01-09T18:00:00+05:30",
