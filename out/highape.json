@@ -3118,6 +3118,54 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Paradox Pub – Unlimited Drinks Festival Offer",
+    "url": "https://highape.com/bangalore/events/festival-offer-ll9z0ymqpq",
+    "description": "HighlightsEnjoy unlimited beer, whisky, vodka, gin, brandy or rum.Special offer at ₹999 per person for each drink category.One complimentary starter included wi",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/27/c0003091c21dcdd280612112cfe0721b.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/27/23e2ed10fe45dc70182e81a7af320bef.png"
+    ],
+    "startDate": "2026-12-27T11:00:00+05:30",
+    "endDate": "2026-12-30T20:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Paradox Pub",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "&55/1, Prestige Towers, RR No 55, Church St, above Starbucks, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.974597,
+        "longitude": 77.607433
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "PARADOX PUB",
+      "url": "https://highape.com/bangalore/organisers/dj-mac-d0f5722f11"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/festival-offer-ll9z0ymqpq",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "PARADOX PUB",
+        "url": "https://highape.com/bangalore/organisers/dj-mac-d0f5722f11"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Fever Friday at HOD Club | Koramangala,",
     "url": "https://highape.com/bangalore/events/fever-friday-at-hod-club-koramangala-n4at3y1ibz",
     "description": "HighlightsHigh-energy Friday night party at HOD ClubNon-stop music and a packed dance floorFree entry and complimentary drinks for ladiesGuestlist closes at 9 P",
@@ -3572,7 +3620,7 @@
     "url": "https://highape.com/bangalore/events/goodbye-26-nye-dj-johney-at-hod-club-xxx6w6i9g6",
     "description": "HighlightsNew Year's Eve celebration at HOD Club, KoramangalaDJ Johney live on the consoleHigh-energy music and an electrifying dance floorCelebrate the final n",
     "image": [
-      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/14/f8f6215a8a36364dbc4f714a2efdbccf.jpg"
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/27/730d11740eba0b0d5ce2401662274a7a.png"
     ],
     "startDate": "2026-12-31T19:00:00+05:30",
     "endDate": "2027-01-01T01:00:00+05:30",
@@ -5571,6 +5619,54 @@
         "name": "Dj Manny India",
         "image": "https://highape.blr1.cdn.digitaloceanspaces.com/artists/25408818/qgudqqovunq38shflnos.jpg",
         "url": "https://highape.com/bangalore/artists/dj-manny-india"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Midnight Masquerade 2027 – New Year’s Eve",
+    "url": "https://highape.com/bangalore/events/midnight-masquerade-2027-new-year-s-eve-girjvyckoo",
+    "description": "HighlightsMidnight Masquerade-themed New Year’s Eve celebration.Live DJ set by DJ Sanjeev.Complimentary drink with every entry.Special New Year cocktails.Masque",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/27/e015df3e78db4191da947171dc24490e.png"
+    ],
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Cartel Restobar",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1st Main, Jyoti Nivas College Rd, opposite California Burrito, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.93422,
+        "longitude": 77.616846
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "DJ KILL3R",
+      "url": "https://highape.com/bangalore/organisers/akash-sarma-0668e20b3c"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/midnight-masquerade-2027-new-year-s-eve-girjvyckoo",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "DJ Sanjeev",
+        "image": "https://www.highape.com/highape_logo_header.png",
+        "url": "https://highape.com/bangalore/artists/dj-sanjeev-lavwqgkolg"
       }
     ]
   },
@@ -7881,6 +7977,53 @@
         "@type": "Organization",
         "name": "HUNGRY HIPPIE",
         "url": "https://highape.com/bangalore/organisers/new-year-bash-2026-9qj9z"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "New Year's Eve by the Sea – Blue Sheep Experience Thali 2.0",
+    "url": "https://highape.com/bangalore/events/new-year-s-eve-by-the-sea-kumta-beach-party-2027-z2ab27zoxj",
+    "description": "HighlightsCelebrate New Year's Eve at a quiet beachfront resort near Kumta, Karnataka.Catch the last sunset of 2026 from the beach.Enjoy dinner by the beach, fo",
+    "image": [
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/26/c29012608676d56e577388ce71b3c432.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/26/6ace69e906bf36ecc8bdb2f0aa0cc56a.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/26/ff3eda7608c7a5edf298298faa90efc9.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/26/14e7728dafa42b34fe709e73c634ca17.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/26/17b9b7ca8006a2f7f0c6210565e6add6.jpg",
+      "https://highape.blr1.cdn.digitaloceanspaces.com/event/2026/12/26/be1f49deee0fda17e3124f9fc3e2b112.jpg"
+    ],
+    "startDate": "2026-12-31T18:00:00+05:30",
+    "endDate": "2027-01-01T01:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Kumta",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kumta, Karnataka, India",
+        "addressLocality": "Bangalore",
+        "addressCountry": "IN"
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Blue Sheep Adventures",
+      "url": "https://highape.com/bangalore/organisers/blue-sheep-adventures-j3ooe"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://highape.com/bangalore/events/new-year-s-eve-by-the-sea-kumta-beach-party-2027-z2ab27zoxj",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock"
+    },
+    "performer": [
+      {
+        "@type": "Organization",
+        "name": "Blue Sheep Adventures",
+        "url": "https://highape.com/bangalore/organisers/blue-sheep-adventures-j3ooe"
       }
     ]
   },
