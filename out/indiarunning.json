@@ -173,6 +173,49 @@
   },
   {
     "@type": "SportsEvent",
+    "name": "PACE X LIBAS, RUN and RAVE",
+    "url": "https://indiarunning.com/events/pacexlibasrunandrave-27729",
+    "startDate": "2027-01-10T07:00:00+05:30",
+    "endDate": "2027-01-10T10:30:00+05:30",
+    "description": "Join \nPaceX x Libas\n for a 5K community run through Jayanagar, starting and finishing at the Libas store!\nWhat's waiting for you?\n🏃 5K guided community run\n🎧 Post-run DJ rave at Libas\n🎯 Fun games, challenges & activities\n🥤 Hydration stations and refreshments\n🥗 Healthy food experiences\n🪩 Music, good vibes and a whole lot of community energy!\nWhether you're a regular runner or just here for the experience, there's something for everyone. Run, refuel, rave. See you at the starting line!",
+    "image": "https://race-registration-cdn.indiarunning.com/events/2026/09/20/pacex-x-sangeetha%2C-jayanagar-just-got-busy-2026/banner1789113015850",
+    "location": {
+      "@type": "Place",
+      "name": "4th T Block East",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No.34, 4th Block , Jayanagar East, 11th Main, 4th T Block East, KV Layout, Jayanagar, Bengaluru, Karnataka 560011, India",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560011",
+        "addressCountry": "India"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9289827,
+        "longitude": 77.5862204
+      }
+    },
+    "sport": "Running",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "5k",
+        "price": "399",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "10k",
+        "price": "399",
+        "priceCurrency": "INR",
+        "availability": "http://schema.org/InStock"
+      }
+    ]
+  },
+  {
+    "@type": "SportsEvent",
     "name": "5 K 'Run for a Cause' R Day Edition 2027",
     "url": "https://indiarunning.com/events/5_k_run_for_a_cause_r_day_edition_2027_34477",
     "startDate": "2027-01-26T05:30:00+05:30",
@@ -501,56 +544,6 @@
         "@type": "Offer",
         "name": "10k",
         "price": "200",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      }
-    ]
-  },
-  {
-    "@type": "SportsEvent",
-    "name": "Racefor7 2027 Bengaluru 12th Edition",
-    "url": "https://indiarunning.com/events/racefor7_2027_bengaluru_12th_edition_43497",
-    "startDate": "2027-02-28T06:15:00+05:30",
-    "endDate": "2027-02-28T11:00:00+05:30",
-    "description": "Racefor7 is India's rare disease run, organised by the Organization for Rare Diseases India (ORDI). It began in Bengaluru in 2016, and 2027 is the 12th edition. The 7 KM stands for the 7,000 rare diseases. About 70 million people in India live with a rare disease. Run, walk or cheer to give them a voice.\nSunday, 28 February 2027. On-Ground at St. Joseph's Indian High School Grounds, Bengaluru, plus a Virtual run you can do from anywhere in India.\nCategories: 3.5 KM, 7 KM Timed, 10 KM Timed, Virtual.\nRegistration from Rs 999 + GST.\nEvery participant gets a T-shirt, finisher medal, e-certificate and running bib. Breakfast at the venue (on-ground participants only).\nRegister: registration.racefor7.com\nEnquiries: +91 8892 555 000. Sponsorships and groups: +91 99344 42352.\nFlag off: 10 KM Timed at 6:15 AM and 7 KM at 7:00 AM (report 1 hour early for T-shirt and bib collection).",
-    "image": "https://race-registration-cdn.indiarunning.com/events/2027/02/28/10781/banner1797438043249",
-    "location": {
-      "@type": "Place",
-      "name": "D' Souza Layout",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "St Joseph Indian High School, D' Souza Layout, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "560001",
-        "addressCountry": "India"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9704029,
-        "longitude": 77.5952527
-      }
-    },
-    "sport": "Running",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "3.5K",
-        "price": "999",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "7K",
-        "price": "999",
-        "priceCurrency": "INR",
-        "availability": "http://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "10k",
-        "price": "999",
         "priceCurrency": "INR",
         "availability": "http://schema.org/InStock"
       }
