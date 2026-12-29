@@ -532,6 +532,50 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Qu for Quiz",
+    "description": "Its Friday and its QuforQuiz. So say tata to office and be at Atta Galatta.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/32794DFCC9BA4AD0AD352AAABE3BB1DD_converted_webp.webp"
+    ],
+    "startDate": "2027-01-08T19:00:00+05:30",
+    "endDate": "2027-01-08T20:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Atta Galatta",
+      "address": "178, 5th Main Rd, Indira Nagar 1st Stage, 1st Stage, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJySMC5N8XrjsR77mN-E10-iA",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.980109,
+        "longitude": 77.6393497
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 30,
+    "remainingAttendeeCapacity": 30,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 100.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Atta Galatta",
+      "description": null,
+      "url": "https://urbanaut.app/partner/attagalatta",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/A0AE8E40BAEE4242B36C606889D8B0CA_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/qu-for-quiz-8649",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Coffee and Conversations",
     "description": "What about some Filter Coffee and Unfiltered conversations on a fine Sunday morning?Listeners Circle is an initiative to facilitate listening without judgment, hence giving a safe space for anyone to speak their heart out without the fear of judgment.We at Listeners Circle are committed to building a community where there are no unsaid words, held back emotions and buried feelings because of the fear of being judged.After 50+ Editions of Tell your Story, Listeners Circle relaunching a lighter format - Coffee and Conversations!Coffee lightens us up. Coffee gives us clarity. Coffee refreshes up. Sip a coffee and speak your heart out without fear of judgment and listen without judging! Coffee is on us and the onus of conversation without judgment is on you.Every word matters. Every emotion matters. Every feeling matters.Think about how it would feel to take an hour out of your fast-paced life and share your experiences and thoughts to people who listen to you without judging over a cup of Coffee? Also, listen to others without judging.Listeners` circle Coffee and Conversations -This is an event to make that happen.Be a part of the Listener`s circle Coffee & Conversations - Edition 5.Speak your mind without being judged. Speak your mind without any boundaries. No photography and videography without consent. Your stories stay within the four walls of the room and the hearts.Would you like to just listen? We have a place for you too.Book your passes in advance to avoid the last-minute sell outs.Listeners Circle is an initiative to facilitate listening without judgment, hence giving a safe space for anyone to speak their heart out without the fear of judgment. We have done 50+ sessions over the last year, enabling people to voice their stories. Coffee & Conversations is our new format based on popular demand.",
     "image": [
@@ -2257,50 +2301,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Humming Tree presents MONTRY / THAALAVATTAM",
-    "description": "MONTRY / THAALAVATTAM | HYBRID GLOBAL BEATSKerala-born and based in Austria, Montry blends electronic beats, global rhythms, live drums and found-object percussion in a high-energy solo set made for the dancefloor.A founding member of Indian folk-rock band Swarathma, Montry worked with producer John Leckie and performed with the band at WOMAD and The Great Escape. His other performance highlights include Paradiso in Amsterdam, Amsterdam Dance Event, O.Z.O.R.A., Garbicz Festival, Burning Mountain and Echoes of Earth.The Humming Tree:The Humming Tree - A grassroots performance venue in Bangalore, running from 2013 to 2019 and in the process becoming a cornerstone of Bangalore’s independent music, art, and cultural ecosystem. Now, in 2026, The Humming Tree is back in a brand-new, purpose-designed space in Indiranagar. Built across 12,000 sq. ft., the venue features a 600+ capacity performance space, world-class sound and lighting systems, and a diverse F&B proposition. More than just a venue, it’s a hub for creativity, culture and collaboration.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/445D62740D1443AC9D333A3F1E0C122D_converted_webp.webp"
-    ],
-    "startDate": "2026-12-30T21:00:00+05:30",
-    "endDate": "2026-12-30T23:15:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "The Humming Tree",
-      "address": "763, 100 Feet Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9711178,
-        "longitude": 77.6410673
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 198,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 499.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Humming Tree",
-      "description": "The Humming Tree, a cornerstone of Bangalore’s independent music, art, and culture (2013–2019), returns in 2026 with a purpose-built Indiranagar space. With 600+ capacity, world-class sound and lighting, and diverse F&B, it’s a hub for creativity and collaboration.",
-      "url": "https://urbanaut.app/partner/thehummingtree",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/203368D76E7346A98A12879ECDCDF0AD_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-humming-tree-presents-montry-thaalavattam",
-    "keywords": [
-      "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "SACRED FEMININE Dance, Movement & Breath A journey",
     "description": "A journey to reconnect with your feminine essence.Throughout history, women have used dance, movement and sacred rituals to celebrate life, express their emotions and connect with their inner nature.Today, amidst the demands of modern life, many women seek a deeper connection with themselves, their bodies and their femininity.This four-hour workshop offers a space to rediscover that connection through dance, conscious movement and breath.What will we experience?01 · Sacred Feminine — Discover yourselfExplore the wisdom of women in ancient cultures and discover how these traditions can inspire the modern woman to live with greater awareness, confidence and authenticity.02 · Pneuma Dance — Express yourselfThrough Oriental Dance, Indian Classical Dance and conscious movement, we will explore rhythm, fluidity and symbolic gestures. Discover how movement can help you release tension, awaken creativity, connect with your body and express yourself freely.03 · Pneuma Breathwork® — Connect withinExperience a guided breathing session accompanied by music, offering a space to explore your emotions, deepen your self-awareness and reconnect with your inner world.Meet your facilitatorProf. Shamti Ruiz NambiarFounder and Director of Pneuma Dance School in Oxford, UK, dance educator and sacred dance researcher.She holds a Bachelor's degree in Dance Sciences and a Master's degree in Art Didactics. She is a Bharatanatyam dancer trained at the Academy of Bharatanatyam in Bangalore and an Oriental dancer trained in Spain, Mexico and Egypt.Her work explores the relationship between dance, spirituality and consciousness across different cultures. She is a member of the International Dance Council (CID), affiliated with UNESCO, and a faculty member at Pneuma Institute.Who can join?Open to all women who wish to reconnect with their femininity, nurture their creativity and discover new ways of expressing themselves.No previous dance or breathwork experience is required.The workshop will be conducted in English.What to wear and bringWear comfortable, beautiful clothing that allows you to move freely and feel feminine and confident. Flowing skirts and colourful scarves are encouraged.Please bring:A yoga matA dupatta or scarfA light blanketWaterTake time for yourself. Move, breathe, discover and reconnect with the woman within you.Ancient Wisdom for the Modern Woman.Art · Psychology · Spiritualitywww.pneumadance.com",
@@ -2501,7 +2501,10 @@
     "name": "The Rasam Room Pop Up Bangalore",
     "description": "Hyderabad’s Newest Supper Club Comes to Bengaluru!Get ready to experience the rich, soulful flavours of Telangana as Hyderabad’s The Rasam Room makes its way to Bengaluru for a special pop-up on 30th January!Hosted by Sandhya Linga, author of From My Kitchen to Yours, this exclusive culinary experience celebrates the vibrant food heritage of Telangana. Known for its distinctive regional flavours, traditional recipes, and rich delicacies, the supper club brings the warmth and authenticity of a Hyderabadi home kitchen to the table.Expect a feast of much-loved Telangana specialities, heirloom recipes, bold flavours and indulgent delicacies that tell stories of culture, tradition and home.More than just a meal, this is an invitation to discover the culinary treasures of Telangana, one delicious course at a time.Come hungry, bring your curiosity, and savour a taste of Hyderabad in Bengaluru!📍 Bengaluru📅 30th January",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9CC8F1489B1D4A9594727C5413AD1FB1_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/9CC8F1489B1D4A9594727C5413AD1FB1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/BFC0733ACC714A5784DAE054F0D344B1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8656E962A86A4C92B3EC56E3C96A725B_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/AC86A9FA63A04BDABBF60A3F85953084_converted_webp.webp"
     ],
     "startDate": "2027-01-30T12:00:00+05:30",
     "endDate": "2027-01-30T14:00:00+05:30",
@@ -2547,7 +2550,10 @@
     "name": "The Rasam Room Pop Up Bangalore",
     "description": "Hyderabad’s Newest Supper Club Comes to Bengaluru!Get ready to experience the rich, soulful flavours of Telangana as Hyderabad’s The Rasam Room makes its way to Bengaluru for a special pop-up on 30th January!Hosted by Sandhya Linga, author of From My Kitchen to Yours, this exclusive culinary experience celebrates the vibrant food heritage of Telangana. Known for its distinctive regional flavours, traditional recipes, and rich delicacies, the supper club brings the warmth and authenticity of a Hyderabadi home kitchen to the table.Expect a feast of much-loved Telangana specialities, heirloom recipes, bold flavours and indulgent delicacies that tell stories of culture, tradition and home.More than just a meal, this is an invitation to discover the culinary treasures of Telangana, one delicious course at a time.Come hungry, bring your curiosity, and savour a taste of Hyderabad in Bengaluru!📍 Bengaluru📅 30th January",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9CC8F1489B1D4A9594727C5413AD1FB1_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/9CC8F1489B1D4A9594727C5413AD1FB1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/BFC0733ACC714A5784DAE054F0D344B1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8656E962A86A4C92B3EC56E3C96A725B_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/AC86A9FA63A04BDABBF60A3F85953084_converted_webp.webp"
     ],
     "startDate": "2027-01-30T14:30:00+05:30",
     "endDate": "2027-01-30T16:30:00+05:30",
@@ -4584,7 +4590,9 @@
     "name": "Sober Sundays | The First Ritual",
     "description": "Make your Sundays feel as good as your Saturday nights.The Drawing Room Club introduces Sober Sundays! A Sunday social for the curious, the conscious and the occasionally hungover.From fitness and movement to nutrition, recovery and holistic wellbeing, we're exploring new ways to spend our Sundays, take care of ourselves and feel good together.This Edition: The First RitualWe're taking our first edition to Biopeak, a longevity and wellness centre in Bengaluru.Think thoughtful conversations, new wellness experiences, good food and a little time dedicated to yourself.We'll reflect on the year gone by, set personal intentions for 2027 and discover a new way to care for our bodies.Because wellbeing is a personal journey, but it doesn't have to be a solitary one.What's Your Pick?Choose one of three 20-minute wellness therapies:- Cold Plunge: Take the plunge with a guided cold-water immersion experience.- Infrared Sauna: Slow down and unwind in the warmth of infrared heat.- Lymphatic Drainage: Experience a gentle therapy that supports lymphatic circulation and relaxation.Only four slots per therapy. Choose yours when booking, subject to availability and suitability.",
     "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/19A83B9547384234B8F84F9FF5E9E39E_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/0990F1779BB8413590158BAD5D470B19_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/398AD408F7DF4A498653383DDB0DCEA1_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/26A2ECB25A124CDCB635907E6136AB14_converted_webp.webp"
     ],
     "startDate": "2027-01-10T09:30:00+05:30",
     "endDate": "2027-01-10T11:30:00+05:30",
@@ -4619,6 +4627,467 @@
     "url": "https://urbanaut.app/spot/sober-sundays",
     "keywords": [
       "Wellness",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Habits That Stick",
+    "description": "Ever wonder why your New Year's resolutions usually fail after a couple weeks?  Would you like support to establish habits that can last throughout 2027?  If so, this workshop is for you.  We're going to explore how to make effective strategies so you don't have to rely on willpower alone to establish habits.  We'll also cover how to track your habits and adjust your strategies week by week so that your habits stay fresh for the whole year.  This work includes the best of Atomic Habits, Tiny Habits, Elastic Habits, etc. and transcends some of their limitations as well.  Come join us for this unique experience!About the Trainer: Roy Jacob is a facilitator, trainer, mediator, and founder of the Conscious Communication Academy.  He has been facilitating retreats for the past 15 years, including Conscious Communication, the India Youth Jam, the EcoJam, Authentic Relating, and team retreats for NGO's and companies.  He is also developing an app for tracking habits and to-dos.  Roy grew up in the U.S. before finding his calling and coming to India (where his roots are) in 2003.  Apart from facilitating, he enjoys farming, simple living, and watching the stars at night.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/72821DA4DED0440F8B9BEB93C5F0DFA6_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/10487165159E40128578101391DFC7D3_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/50642D21DE454E88AA86BC1D6C763AE0_converted_webp.webp"
+    ],
+    "startDate": "2027-01-09T16:00:00+05:30",
+    "endDate": "2027-01-09T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Atta Galatta",
+      "address": "178, 5th Main Rd, Binnamangala, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.980109,
+        "longitude": 77.6393497
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 15,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 826.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Atta Galatta",
+      "description": null,
+      "url": "https://urbanaut.app/partner/attagalatta",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/A0AE8E40BAEE4242B36C606889D8B0CA_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/habits-that-stick",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Coffee Omakase by Paul John Caffeine",
+    "description": "You know your coffee order. But how well do you know your coffee? 👀☕The Coffee Omakase by Paul John Caffeine takes you beyond your usual cup with a curated tasting experience. We'll take the lead, introduce you to new flavours and let every cup bring a little surprise.Here's what's in store:Meet the brand: Get to know Paul John Caffeine.Arabica, explored: Experience multiple Arabica coffees.Beyond the usual: Discover fruit and barrel-aged coffee.Omakase, up close: Get introduced to the idea and experience it first-hand.No coffee expertise needed. Just bring your curiosity and taste buds. We've got the rest covered!Date : 28th NovemberTime: 11:30 am",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/45266F82D7F74A3C846EF54666373145_converted_webp.webp"
+    ],
+    "startDate": "2027-01-09T11:30:00+05:30",
+    "endDate": "2027-01-09T12:45:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "away center",
+      "address": "3rd Floor, Eterna, 80 Feet Rd, KHB Colony, Industrial Area, Properties,#9, Koramangala, Bengaluru, Karnataka 560095, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9355566,
+        "longitude": 77.61528640000002
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 12,
+    "remainingAttendeeCapacity": 12,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 588.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "away center",
+      "description": "an elevated wellness-centric coworking space that doubles up as a community center with carefully curated events.",
+      "url": "https://urbanaut.app/partner/awaytobe",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/A0799E2FB2BE403D8564DD129694C6A3_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/thecoffeeomakasebypauljohncaffeine",
+    "keywords": [
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Release 2026, Set Intentions for 2027",
+    "description": "Saturday: Before we set our resolutions, goals, and intentions for 2027, join us in this workshop to help release all that was the past year. We will be using art therapy and somatic techniques to release the past year, and then set intentions for how we want to move through 2027.Sunday: Vision board activity for 2027 (magazine and newspaper material provided, BYO pictures as well).400 per session. 750 for both sessions.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8665F45240AB49C789EEE4954A8CCECD_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/FBCE6C488BD148ABA4A621CC4F026AA4_converted_webp.webp"
+    ],
+    "startDate": "2027-01-02T11:30:00+05:30",
+    "endDate": "2027-01-02T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9116081,
+        "longitude": 77.57306350000002
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 20,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 400.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Vetaas Education Foundation",
+      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
+      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/release-2026-set-intentions-for-2027#2027-01-02T1130",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Release 2026, Set Intentions for 2027",
+    "description": "Saturday: Before we set our resolutions, goals, and intentions for 2027, join us in this workshop to help release all that was the past year. We will be using art therapy and somatic techniques to release the past year, and then set intentions for how we want to move through 2027.Sunday: Vision board activity for 2027 (magazine and newspaper material provided, BYO pictures as well).400 per session. 750 for both sessions.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8665F45240AB49C789EEE4954A8CCECD_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/FBCE6C488BD148ABA4A621CC4F026AA4_converted_webp.webp"
+    ],
+    "startDate": "2027-01-03T11:30:00+05:30",
+    "endDate": "2027-01-03T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9116081,
+        "longitude": 77.57306350000002
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 10,
+    "remainingAttendeeCapacity": 10,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 400.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Vetaas Education Foundation",
+      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
+      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/release-2026-set-intentions-for-2027#2027-01-03T1130",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Reset for 2027 Puppy Yoga - Bangalore",
+    "description": "Come unwind with Pawga for a calming reset yoga session, accompanied by the sweetest shelter puppies. This is a slow, beginner-friendly practice designed to help you relax, stretch, and reset - no prior yoga experience needed.As you move through gentle poses and mindful breathing, the puppies are free to wander around the space, curl up nearby, or simply bring a sense of lightness and joy to the room. We don’t lift or handle the pups during the session; instead, we create a comfortable environment where both you and the puppies can feel at ease.All the puppies come from local shelters and are up for adoption, and a portion of every ticket goes towards their care and well-being.Come for the movement, stay for the calm and leave feeling a little lighter.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1A29F7FDCE8947169AC961922F49514C_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/87272FF9441C4DD690D6B50E224742C6_converted_webp.webp"
+    ],
+    "startDate": "2027-01-10T10:30:00+05:30",
+    "endDate": "2027-01-10T11:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "14, 80 Feet Rd, 4th Block, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJK8Ip02cVrjsRqeQAamqMXXw",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.933185,
+        "longitude": 77.6311808
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 13,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1416.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pawga Pets Yoga",
+      "description": "We are India's first experience based adoption that helps raise funds for shelters and helps with adoptions.",
+      "url": "https://urbanaut.app/partner/pawga",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/56384ED1915F45B195D3A130290A4940_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/resetforpuppyyogabangalore",
+    "keywords": [
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Reset for 2027 Puppy Yoga",
+    "description": "Come unwind with Pawga for a calming reset yoga session, accompanied by the sweetest shelter puppies. This is a slow, beginner-friendly practice designed to help you relax, stretch, and reset - no prior yoga experience needed.As you move through gentle poses and mindful breathing, the puppies are free to wander around the space, curl up nearby, or simply bring a sense of lightness and joy to the room. We don’t lift or handle the pups during the session; instead, we create a comfortable environment where both you and the puppies can feel at ease.All the puppies come from local shelters and are up for adoption, and a portion of every ticket goes towards their care and well-being.Come for the movement, stay for the calm and leave feeling a little lighter.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1A29F7FDCE8947169AC961922F49514C_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/87272FF9441C4DD690D6B50E224742C6_converted_webp.webp"
+    ],
+    "startDate": "2027-01-31T11:00:00+05:30",
+    "endDate": "2027-01-31T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "477, Shri Krishna Temple Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJBfTTGAAXrjsRjfIIRMaGd9A",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9788825,
+        "longitude": 77.6417088
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 13,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1416.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pawga Pets Yoga",
+      "description": "We are India's first experience based adoption that helps raise funds for shelters and helps with adoptions.",
+      "url": "https://urbanaut.app/partner/pawga",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/56384ED1915F45B195D3A130290A4940_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/resetforpuppyyoga",
+    "keywords": [
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Matka painting with Puppies - Bangalore",
+    "description": "Get ready for a little painting, a lot of puppy love, and an experience that does some good along the way!At Pawga, you'll get to enjoy a painting session while adorable puppies from a local animal shelter roam around you. They'll be free to explore, play and interact with everyone at their own pace. And since puppies can be a little distracted, feel free to bring along some toys or treats if you'd like to catch their attention!The idea is simple: give shelter puppies a chance to socialise and meet new people, while giving you the opportunity to spend time with some lovely four-legged companions.And there's more to it than just a fun afternoon. All the puppies at Pawga are from local animal shelters and are available for adoption. A portion of every ticket also goes towards supporting the welfare of animals at the shelter.Come for the painting, stay for the puppy cuddles, and leave knowing you've been part of something meaningful!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/0B308A28EBCF4A6092AD8F896EBE58B6_converted_webp.webp"
+    ],
+    "startDate": "2027-01-30T11:00:00+05:30",
+    "endDate": "2027-01-30T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "1st floor, 42, 1st Main Rd, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.92917,
+        "longitude": 77.6346981
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 13,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1416.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pawga Pets Yoga",
+      "description": "We are India's first experience based adoption that helps raise funds for shelters and helps with adoptions.",
+      "url": "https://urbanaut.app/partner/pawga",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/56384ED1915F45B195D3A130290A4940_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/matka-painting-with-puppies-bangalore",
+    "keywords": [
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Sankranti Spl Pot Painting w Puppies - Bangalore",
+    "description": "Spend your time painting while adorable puppies from a local animal shelter roam around you! The puppies will be free to explore, play and interact with everyone at their own pace. Since they can be a little distracted, feel free to bring along some toys or treats to catch their attention.At Pawga, we want to create a space where shelter puppies can socialise and meet new people, while you get to spend some time with them. There’s no pressure on the puppies to perform or interact—they'll be free to be themselves.And there's a little more to the experience! All the puppies at Pawga are from local animal shelters and are up for adoption. A portion of every ticket also goes towards supporting the animals at the shelter.So come for the painting, stay for the puppy love, and be part of something that makes a difference!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/CF028592B5994816A2388841BC78070B_converted_webp.webp"
+    ],
+    "startDate": "2027-01-09T11:00:00+05:30",
+    "endDate": "2027-01-09T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "966, 12th Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9699919,
+        "longitude": 77.6395209
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 13,
+    "remainingAttendeeCapacity": 13,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 1416.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pawga Pets Yoga",
+      "description": "We are India's first experience based adoption that helps raise funds for shelters and helps with adoptions.",
+      "url": "https://urbanaut.app/partner/pawga",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/56384ED1915F45B195D3A130290A4940_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/sankranti-spl-pot-painting-w-puppies-bangalore",
+    "keywords": [
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Monthly Poetry Meet",
+    "description": "An intimate gathering celebrating original poetry, creative expression and thoughtful perspectives.The Monthly Poetry Meet by Family of Unscripted Souls brings together individuals who enjoy writing poetry and sharing their work with others.Whether you write about philosophy, spirituality, nature, society, human behaviour, history, existence, personal experiences or anything else that inspires you, there's room for your words here.Participation GuidelinesOpen to adults aged 18 and above.Original poetry only.Languages allowed: English, Hindi and Urdu.All topics are welcome, provided they don't go against the rules listed below.RulesNo feminismNo simpingNo love or relationship poemsNo hatredNo sexismNo communismFor PerformersParticipants who wish to perform must submit their complete set of poems.10 poets will be shortlisted following a review of submissions.Each performer gets a maximum of 8 minutes.Participants can perform only the poems from their submitted set.For Audience MembersAnyone interested in listening to original poetry is welcome to attend.Participants whose submissions aren't shortlisted can also attend as audience members.A space for original words, independent thought and creative expression.Come with your words. Share your perspective. Listen to others.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/20B592218658481D9D7F4C54B7F47170_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1E237198BF6E4E248933E0A8164387BC_converted_webp.webp"
+    ],
+    "startDate": "2027-01-10T11:00:00+05:30",
+    "endDate": "2027-01-10T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "28, 80 Feet Rd, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9317392,
+        "longitude": 77.6325968
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 60,
+    "remainingAttendeeCapacity": 60,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 0.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Family of Unscripted Souls",
+      "description": "Family of Unscripted Souls is a family by choice, brought together by a shared appreciation for freedom, peace, authenticity and genuine human connection.",
+      "url": "https://urbanaut.app/partner/fous",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/B7F541563BFC49108F6A59BE96072608_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/mpm",
+    "keywords": [
+      "History & heritage",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Silent Reading Session",
+    "description": "Sometimes, the best way to connect with people is simply to share the same space, enjoy a good book and let conversations flow naturally.Bring a book you're currently reading or one you've been meaning to pick up, and join us for a relaxed reading session.We'll spend 1.5 hours reading silently, at our own pace, followed by 30 minutes of open discussion where we can share what we're reading, exchange thoughts, discover new books and get to know one another.Bring your own book. Any genre, any language, any subject. There's no assigned reading or preparation.Read at your own pace. There's no pressure to finish anything.Whether you're an avid reader or someone trying to get back into reading, you're welcome.Come for the books. Stay for the conversations. Leave with a few new connections.Good books. Quiet moments. Meaningful connections.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/68B7166A9B3E403C8BA9000B1648024D_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/539997AF08EF4DB1B26058BFFA3B0608_converted_webp.webp"
+    ],
+    "startDate": "2027-01-24T11:00:00+05:30",
+    "endDate": "2027-01-24T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "28, 80 Feet Rd, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9317392,
+        "longitude": 77.6325968
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 70,
+    "remainingAttendeeCapacity": 70,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 0.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Family of Unscripted Souls",
+      "description": "Family of Unscripted Souls is a family by choice, brought together by a shared appreciation for freedom, peace, authenticity and genuine human connection.",
+      "url": "https://urbanaut.app/partner/fous",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/B7F541563BFC49108F6A59BE96072608_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/srs",
+    "keywords": [
+      "History & heritage",
+      "Art & culture",
       "URBANAUT"
     ]
   }
