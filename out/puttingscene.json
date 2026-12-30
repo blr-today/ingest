@@ -1,27 +1,6 @@
 [
   {
     "@type": "Event",
-    "name": "Samira Rathod: Lost Moments (Open House)",
-    "url": "https://puttingscene.com/events/4J3XS4",
-    "description": "See architect Samira Rathod's sculptures and layered photographic works on the last day of Lost Moments at Project Sight.",
-    "image": "https://cdn.puttingscene.com/base/image/OKeKU4VKSs23BvvGxdk9sA.jpg",
-    "location": {
-      "name": "Project Sight, Andheri West",
-      "address": "Project Sight by Belezza, 23d, Laxmi Industrial Estate Rd 1, Laxmi Industrial Estate, Suresh Nagar, Andheri West, Mumbai, Maharashtra 400053",
-      "url": "https://maps.app.goo.gl/QRJd73d77uJfSGmUA",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 19.1358186,
-        "longitude": 72.82980979999999
-      }
-    },
-    "sameAs": "https://www.instagram.com/p/DhX7ObnqKfW/",
-    "startDate": "2026-12-30T12:00:00+05:30",
-    "endDate": "2026-12-30T13:00:00+05:30",
-    "isAccessibleForFree": true
-  },
-  {
-    "@type": "Event",
     "name": "Fort Bazaar Type Walk With Typography Designer : Tanya George",
     "url": "https://puttingscene.com/events/T2OIE7",
     "description": "This walk covers a brief history of typography, lettering and signage while highlighting various Indian and foreign Languages and letters.\n\nThe Fort Bazaar Type Walk takes you through one of the oldest precincts of Bombay. You are introduced to the basics of typography and type design while meandering the bylanes. We discover more about the various types of letters and styles that appear around us and how their origin story and how they can be used to date objects. I take you through all of this using live examples of the signs and letters that we come across.\n\nTanya George is a Mumbai-based designer and educator with a wide-ranging freelance practice that includes designing : Letterforms for brand identities as well as fonts across different Indian scripts. Her research in the subject currently manifests in the form of type walks around Mumbai. She is also a docent and an editorial correspondent for the Letterform Archive.",
@@ -637,7 +616,7 @@
     },
     "startDate": "2027-01-01T09:00:00+05:30",
     "endDate": "2027-01-01T12:00:00+05:30",
-    "maximumAttendeeCapacity": 20,
+    "maximumAttendeeCapacity": 15,
     "offers": [
       {
         "@type": "Offer",
@@ -645,7 +624,7 @@
         "price": "1993.95",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock",
-        "remainingAttendeeCapacity": 8
+        "remainingAttendeeCapacity": 2
       },
       {
         "@type": "Offer",
@@ -986,6 +965,40 @@
     "endDate": "2027-01-03T19:00:00+05:30",
     "maximumAttendeeCapacity": 50,
     "isAccessibleForFree": true
+  },
+  {
+    "@type": "Event",
+    "name": "Hoofs & Heal",
+    "url": "https://puttingscene.com/events/EYZGJL",
+    "description": "Some company asks nothing of you. It does not check the time, discuss work or enquire about your plans for the year. It simply stands there, magnificent, and carries on being a horse.\n\nOn Sunday, 10th January 2027, Out of Order invites you to AKT Stud Farms to spend a morning at their pace. From 8 o’clock, Riya Dhavada will lead you through gentle movement, with these splendid creatures for your neighbours. Sound healing and meditation follow, inviting you to grow as still as the morning itself.\n\nThen comes the matter of making friends. Armed with carrots, you may find yourself suddenly very popular. A stroll about the farm, agreeable conversation and a well-earned breakfast complete the morning.\n\nArrive with a busy mind. Leave with a little more horse sense.\n\n**What’s included**\n\n- One hour of gentle movement\n- Thirty minutes of sound healing and meditation\n- A farm walk among the horses\n- A bag of carrots to feed them\n- A bento box breakfast\n- A small goodie bag from Out of Order\n\n**₹1,999 per guest.** Places are strictly limited.",
+    "image": "https://cdn.puttingscene.com/base/image/VexnWKywRyOu3ZaamwGw3w.jpg",
+    "location": {
+      "name": "Ak stud farms (coconut fram)",
+      "address": "Ak stud farms (coconut fram), Reva Circle, Bagalur Main Rd, Niranthara Layout, Sathnur Village, Bengaluru, Karnataka 562149",
+      "url": "https://maps.google.com/?cid=4883484329261384466",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.1209956,
+        "longitude": 77.6317304
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Order"
+    },
+    "startDate": "2027-01-10T08:00:00+05:30",
+    "endDate": "2027-01-10T10:00:00+05:30",
+    "maximumAttendeeCapacity": 35,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "The Stable Pass",
+        "price": "1999.00",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "remainingAttendeeCapacity": 35
+      }
+    ]
   },
   {
     "@type": "Event",

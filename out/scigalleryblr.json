@@ -355,5 +355,32 @@
         "name": "Sriniketh R"
       }
     ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Mathematics as a Human Activity in the Age of AI",
+    "location": {
+      "@type": "Place",
+      "name": "Lecture Hall, Science Gallery Bengaluru",
+      "address": "Science Gallery, Bangalore",
+      "url": "https://maps.app.goo.gl/9fmR5U8zi4PSS2CC8"
+    },
+    "startDate": "2027-01-10T14:00:00+05:30",
+    "endDate": "2027-01-10T15:00:00+05:30",
+    "description": "Pure mathematics is going through a period of extraordinary upheaval.  Mathematicians have traditionally arrived at a proof through understanding. With Artificial Intelligence (AI), mathematicians find themselves trying to understand arguments whose correctness has already been established. Why has mathematics proved so amenable to the advances of AI? \n\nJoin mathematician Chandrashekhar Khare for a Public Lecture as he explores how the role of mathematicians might evolve in this new era of AI. Drawing on his recent essay, Mathematics as a Longue Durée Activity, and his own experiences of working with AI, he reflects on what these developments mean for mathematics as an integral part of human culture. This will be followed by a discussion with Jahnavi Phalkey.\n\nThis programme is organised in collaboration with Infosys Science Foundation.",
+    "url": "https://quantum.scigalleryblr.org/programmes?p=Mathematics-as-a-Human-Activity-in-the-Age-of-AI",
+    "isAccessibleForFree": true,
+    "maximumAttendeeCapacity": "100",
+    "image": "https://firebasestorage.googleapis.com/v0/b/quantum-7bdd1.firebasestorage.app/o/images%2FP._Oxy._I_29.jpg-1798609959733?alt=media&token=ebb9d54e-9087-414a-a7be-acf42832df71",
+    "performer": [
+      {
+        "@type": "Person",
+        "name": "Chandrashekhar B. Khare"
+      },
+      {
+        "@type": "Person",
+        "name": "Jahnavi Phalkey"
+      }
+    ]
   }
 ]

@@ -1,5 +1,40 @@
 [
   {
+    "name": "SIS X LEAP SELF DEFENCE",
+    "@type": "SportsEvent",
+    "url": "https://sistersinsweat.com/bengaluru/products/sis-leap-self-defence",
+    "@context": "https://schema.org",
+    "keywords": [
+      "SISTERSINSWEAT",
+      "SISTERSINSWEAT/SPORTS"
+    ],
+    "audience": {
+      "@type": "Audience",
+      "AudienceType": "women"
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "inLanguage": "en",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sisters In Sweat",
+      "url": "https://sistersinsweat.com"
+    },
+    "description": "See more details at https://sistersinsweat.com/bengaluru/products/sis-leap-self-defence",
+    "isAccessibleForFree": false,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "799",
+        "priceCurrency": "INR"
+      }
+    ],
+    "sport": "Self Defence",
+    "image": "https://sistersinsweat.com/api/media/file/WhatsApp%20Image%202026-12-30%20at%2010.33.56.jpeg",
+    "startDate": "2027-01-17T11:00:00+05:30",
+    "endDate": "2027-01-17T12:30:00+05:30"
+  },
+  {
     "name": "Cricket with the Sisters",
     "@type": "SportsEvent",
     "url": "https://sistersinsweat.com/bengaluru/products/cricket-with-the-sisters",

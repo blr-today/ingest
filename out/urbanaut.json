@@ -509,7 +509,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 13,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -2210,52 +2210,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "5 Day Beginner's Crochet Wokshop",
-    "description": "Take home a completed crochet projectDevelop patience, focus & creativity.Learn crochet basics, step by step.Create your own handmade pieces.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/ABFBB167626C4D80B597BCD96708EE2D_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/F28C35AC72D645AFB84AC4D0E5C052BA_converted_webp.webp"
-    ],
-    "startDate": "2026-12-30T11:00:00+05:30",
-    "endDate": "2026-12-30T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9116081,
-        "longitude": 77.57306350000002
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 10,
-    "remainingAttendeeCapacity": 10,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Vetaas Education Foundation",
-      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
-      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/5-day-beginners-crochet-wokshop",
-    "keywords": [
-      "Workshop",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Her Stories (Margazhi India Tour)",
     "description": "Her Stories brings together two friends, two continents and two classical traditions, Bharatanatyam and Kuchipudi, to celebrate the many facets of the feminine, from the divine to the deeply human. The evening moves through stories of goddesses, the women of our literary traditions, and the intimate world of friendship, exploring divinity, strength, grace, devotion, sisterhood and love. At its heart is also the dancers' own story: two contemporary dancers in different parts of the world, finding common ground through dance.The repertoire has been created on them by Katyayani Kanak, Poornima Gururaja and Sreelakshmy Govardhanan.",
@@ -2376,7 +2330,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 90,
-    "remainingAttendeeCapacity": 76,
+    "remainingAttendeeCapacity": 72,
     "typicalAgeRange": "2-",
     "offers": {
       "@type": "Offer",
@@ -2893,7 +2847,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 500,
-    "remainingAttendeeCapacity": 348,
+    "remainingAttendeeCapacity": 342,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3059,6 +3013,50 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Sangam: The Gita in Urdu",
+    "description": "What happens when the timeless philosophy of the Bhagavad Gita meets the lyrical soul of Urdu? ✨You get an unforgettable evening of storytelling, reflection, and spoken word.Experience the Bhagavad Gita like never before—performed in the expressive, soulful cadence of Urdu.On the battlefield of Kurukshetra, Arjuna asked the questions we all ask today: What is my duty? How do I overcome doubt? How do I act without fear?Join me as I bring this epic dialogue to life in Urdu—exploring themes of farz (duty), amal (action), and sukoon (inner peace) in a way that feels deeply intimate, poetic, and relevant to our modern lives. Whether you are a lover of Urdu, a seeker of wisdom, a follower of Krishna, interested in newer tellings of our traditional tales or simply looking for an evening that moves you, this performance is for you.About Ameen Haque: Ameen is a poet, storyteller, story coach and theatre artist. The founder of StoryWallahs, he loves climbing hills and playing table tennis. ‘Sangam: The Gita in Urdu’ was first performed at the NCPA, Mumbai. ",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/E982B797FE8148318C350C7B5AF583F2_converted_webp.webp"
+    ],
+    "startDate": "2027-01-09T19:00:00+05:30",
+    "endDate": "2027-01-09T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Atta Galatta",
+      "address": "178, 5th Main Rd, Binnamangala, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.980109,
+        "longitude": 77.6393497
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 100,
+    "remainingAttendeeCapacity": 38,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 318.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Atta Galatta",
+      "description": null,
+      "url": "https://urbanaut.app/partner/attagalatta",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/A0AE8E40BAEE4242B36C606889D8B0CA_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/sangam-the-gita-in-urdu",
+    "keywords": [
+      "History & heritage",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Get High On Life - A New Year's Eve Gathering",
     "description": "GET HIGH ON LIFE! 2027Because life's too beautiful not to celebrate!This New Year's Eve, leave behind the usual plans and get ready for a celebration that brings everyone together!Welcome 2027 with an evening full of music, laughter, games, dancing, food, creative experiences and memorable moments at Dialogues Cafe, Koramangala.Whether you're coming with family, your partner, your friends or simply looking to spend the evening meeting new people, there's something for everyone.WHAT'S WAITING FOR YOU?🎶 Music & Dancing: Get on the dance floor, groove to your favourite numbers and celebrate the night.🎯 Games & Challenges: Participate in interactive games, friendly competitions, quizzes and exciting challenges.🎨 Creative Experiences: Enjoy fun art activities and creative corners for children and the young at heart.👨‍👩‍👧‍👦 Family Fun: A celebration where children, parents and grandparents can all find something to enjoy.❤️ Moments Together: Little experiences, new friendships, laughter and plenty of opportunities to make memories.🍕 Food & Beverages: Enjoy delicious food and refreshing non-alcoholic beverages as you celebrate.🥳 Midnight Celebration: Come together for a special countdown and welcome 2027 with a whole lot of happiness!WHO CAN JOIN?Families, couples, groups of friends, solo guests and people of all generations who love celebrating life.THE DIALOGUES PROMISEThis is an alcohol-free celebration. No alcohol or BYOB permitted. Just good music, great company, delicious food and experiences worth remembering.Bring your best energy and let's make the last evening of 2026 count!GET HIGH ON LIFE! 2027The best highs come from living life to the fullest. ❤️",
     "image": [
@@ -3178,7 +3176,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 20,
-    "remainingAttendeeCapacity": 18,
+    "remainingAttendeeCapacity": 15,
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
@@ -3223,7 +3221,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 15,
-    "remainingAttendeeCapacity": 14,
+    "remainingAttendeeCapacity": 10,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -3586,7 +3584,13 @@
     "description": "You're Invited to the 4th Edition of the NYE Block Party! The largest block party in India happens in KoramangalaThis New Year's Eve, Koramangala gets a celebration of its own. Four distinct spaces, four different experiences, and one big night where you get to choose your own vibe.Think of it as a little world of its own, with something happening around every corner.The Dance Floor: A high-energy ground-floor takeover with DJs playing electronic, house, dance and global sounds. Come ready to dance.The Vinyl Listening Room: An intimate, speakeasy-style space for good records, great music and a slower kind of energy.The Private Lobby: An exclusive-access space with its own karaoke setup. Your moment, your mic, your people.The Rooftop: A dinner-meets-midnight affair. Good food, late-night conversations, a little speakeasy energy and a special way to welcome the New Year.Four spaces. Completely different moods. Move around, find your people, switch things up or settle into one space for the night. There's no one way to do NYE here.For its fourth edition, the Love ooru Block Party brings something a little different to Koramangala. A thoughtfully curated night for people who love their music, their spaces and their celebrations a little differently.Less predictable. More personal. A whole different kind of NYE.Koramangala, BengaluruTHURSDAY | 31ST DECEMBER | 9 PM ONWARDS - 1:00 AMChoose your vibe. We'll take care of the night.Last year's NYE block party event: https://www.instagram.com/reel/DgILW-MzD2d/?gwpx=d2dlM3Bnbmlma2Jx*NOTE: Pizza pop up not part of the buffet.ID is required for entry.",
     "image": [
       "https://d10y46cwh6y6x1.cloudfront.net/images/6A370240D69D442AAD79F9BA174F8DD5_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/D88116D766C74B668772C55C35EE4BE2_converted_webp.webp"
+      "https://d10y46cwh6y6x1.cloudfront.net/images/54523AE7DB4C4ED68911EEA5E0450D5B_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/4343F3E198774BD5A5647142434A25DB_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/82CE7C90403B4B839F8C812A39153F85_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/9270816E25ED47BB9A586A3C8E413C94_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/6AEBB7E129DC4455B01F7FF0D5BFC6E4_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/697DA0351C9640EF9C20254C8A9DC65F_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/857777C44F5A4E67A7CD95FF2822BE84_converted_webp.webp"
     ],
     "startDate": "2026-12-31T21:00:00+05:30",
     "endDate": "2026-12-31T23:59:00+05:30",
@@ -3622,50 +3626,6 @@
     "keywords": [
       "Music",
       "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Sapphic Speed Dating @ Beku",
-    "description": "Sapphic Speed Dating at Beku 💜Meet a bunch of like-minded queer folks, with icebreakers and activities to keep things easy and fun. No awkward silences, we've got you covered. Come for a spark, a new friend, or just a good evening out.⚠️ Disclaimer: This event is open only to Sapphic identifying individualsThis event welcomes poly and aro-ace identifying individualsThis event is open only to individuals aged 21 and aboveThis event is only accessible by stairs. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BFBCF5D4B07847769D0F4A75002887DE_converted_webp.webp"
-    ],
-    "startDate": "2027-01-02T18:30:00+05:30",
-    "endDate": "2027-01-02T21:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Beku",
-      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9106601,
-        "longitude": 77.5967054
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 20,
-    "typicalAgeRange": "21+",
-    "offers": {
-      "@type": "Offer",
-      "price": 399.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Beku",
-      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
-      "url": "https://urbanaut.app/partner/beku",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/sapphic-speed-dating-beku",
-    "keywords": [
-      "Local",
       "URBANAUT"
     ]
   },
@@ -3921,7 +3881,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 97,
+    "remainingAttendeeCapacity": 94,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -3966,7 +3926,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 97,
+    "remainingAttendeeCapacity": 94,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4011,7 +3971,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 97,
+    "remainingAttendeeCapacity": 94,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4056,7 +4016,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 97,
+    "remainingAttendeeCapacity": 94,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4101,7 +4061,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 97,
+    "remainingAttendeeCapacity": 94,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4146,7 +4106,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
+    "remainingAttendeeCapacity": 48,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4191,7 +4151,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 100,
-    "remainingAttendeeCapacity": 100,
+    "remainingAttendeeCapacity": 98,
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
@@ -4282,7 +4242,7 @@
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
     "maximumAttendeeCapacity": 12,
-    "remainingAttendeeCapacity": 10,
+    "remainingAttendeeCapacity": 7,
     "typicalAgeRange": "21+",
     "offers": {
       "@type": "Offer",
@@ -4627,6 +4587,61 @@
     "url": "https://urbanaut.app/spot/sober-sundays",
     "keywords": [
       "Wellness",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Toffee & Talk Book Club Meet-Up — Jan 2027",
+    "description": "If you crave connection, wholesome conversations, and cosy meet-ups with other book lovers, this is the place to be!Toffee & Talk Book Club is a cosy little community of book lovers celebrating incredible literature from around the world. It’s a safe space for literary fiction lovers who enjoy reading together and talking about books in a warm, relaxed setting. Every month, we pick a book, read it together on the Fable app or WhatsApp (our free online community), and then gather for an in-person meet up at the end of the month to discuss, play, and connect.About this month's book: Fruit Fly by Josh Silver Mallory Maddox is a fading literary sensation desperate to reclaim her place in the spotlight. Leo is a troubled, young, gay man whose life seems to offer the perfect inspiration for her next bestseller because authentic dark, gay, and sad stories are so in. But as secrets threaten to unravel more than just Mallory's career: how far will she go to pen the perfect story? This is a razor-sharp, wickedly funny literary satire exploring queer identity, privilege, ambition, and the murky ethics of telling someone else's story. How does this book club work? We'll have fun ice-breakers, guided book-of-the-month discussions, bookish games, and engage in some fun activities to keep things interesting. You will also receive cute book marks and a custom-made zine to take away!To read along before the meet-up: Join Toffee & Talk Book Club on the Fable app. It's completely free and open to everyone.Location:📍 Toffee & Talk, JayanagarFind more details on the @toffeeandtalk.bookclub Instagram page or WhatsApp group.This event is co-hosted by Merlin (@quarter.life.bliss) who is a lifelong book lover looking to make friends with bookish people in Bangalore.Terms & Conditions: All ticket sales are final — one ticket per person. Please show us the booking confirmation during entry. We do not offer refunds, but tickets are transferable — feel free to pass yours along to a friend if you can't make it! If the ticket is transferred, please show us the booking confirmation email to be a part of the event.Please arrive at the cafe by 1.45 PM so we can settle in and start together at 2 PM!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/E99B8DD1C6B345BC9266DD4A184EA7C3_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/9AFBC3FF64B6484F9B4DA67072E1B0D4_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/564F277298434C1B8D00620FC26BDD0B_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/8A52AFEB42344EA78A83251B12AB2596_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/F0FD3E4F615141CB88CD02FB05F743DB_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1341F87FE7A347BC938B61C6B84DC73E_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D37A34E4DACC40A3A3D77A119E41970A_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/EB304E4ED29542C7AE50513CC4C49AC4_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1E59B23F12DF49F1AC13610E80F0A519_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/BAE1F660732948FAA6A01AC36711ABD2_converted_webp.webp"
+    ],
+    "startDate": "2027-01-24T14:00:00+05:30",
+    "endDate": "2027-01-24T16:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "36th Cross, 20th Main Rd, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9231582,
+        "longitude": 77.5906605
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 14,
+    "typicalAgeRange": "21+",
+    "offers": {
+      "@type": "Offer",
+      "price": 349.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Toffee and Talk",
+      "description": "At Toffee & Talk, we believe the best moments are shared over good coffee and meaningful conversations. Our events bring people together through art, hobbies & creativity. Join us for thoughtfully curated experiences that turn everyday moments into something special.",
+      "url": "https://urbanaut.app/partner/toffee-and-talk",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/22FACA17BB9E4855A6B0F86B0ADA91FD_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/toffeeandtalk-bookclub-jan-2027",
+    "keywords": [
+      "Leisure",
+      "Local",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -5087,6 +5102,185 @@
     "url": "https://urbanaut.app/spot/srs",
     "keywords": [
       "History & heritage",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Lasya - The Kathak Edition",
+    "description": "Lasya, Aangan's intimate Friday evening of classical dance, presents a Kathak edition: two solos in one evening, by Anil David and Shubhani Sitoke.This edition features Anil David and Shubhani Sitoke. Join us and watch them create magic on stage.Presented by Aangan at Shoonya.Open to all ages, tickets applicable for attendees above 5 years of ageNote: Valid institutional to be mandatorily produced for entry of 'Student Pass' holders.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/2852A070CC7640519FD82031F7FBBDC2_converted_webp.webp"
+    ],
+    "startDate": "2027-01-08T19:30:00+05:30",
+    "endDate": "2027-01-08T20:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "4th Floor, B Block, Brahmananda Court, 37, Lal Bagh Main Rd, K.S. Garden, Raja Ram Mohanroy Extension, Sudhama Nagar, Bengaluru, Karnataka 560027, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9596437,
+        "longitude": 77.5873823
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 60,
+    "remainingAttendeeCapacity": 60,
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": 350.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Shoonya - Centre for Art and Somatic Practices",
+      "description": "An independent arts space in Bengaluru bringing together artists, communities and curious minds through performance, movement, music, conversations and experimentation. Whether it's a performance, a workshop or simply an encounter with something new, there's always something to discover at Shoonya.",
+      "url": "https://urbanaut.app/partner/shoonya-centre-for-art-and-somatic-practices",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DF4BAB3BA37F42D2855042AA499FFABF_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/lasya-the-kathak-edition-jan8th",
+    "keywords": [
+      "Live GIG",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Et Al Book Club - Remarkably Bright Creatures",
+    "description": "The Et Al. Club is a community that brings people together over books, art, films, music and everything in between, creating space for conversations and shared interests beyond the pages.About the Book: Remarkably Bright Creatures by Shelby Van Pelt is a heartwarming novel about grief, unlikely friendships and second chances, told in part through the perspective of an unusually perceptive giant Pacific octopus. Join The Et Al. Club for an open discussion as we explore the book’s characters, themes and the questions it leaves us with, while sharing our own interpretations and perspectives.Join us as we read Remarkably Bright Creatures on the 30th!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/306D13A088484EDFA6F9E41FE042C82C_converted_webp.webp"
+    ],
+    "startDate": "2027-01-30T16:00:00+05:30",
+    "endDate": "2027-01-30T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Beku",
+      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9106601,
+        "longitude": 77.5967054
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 20,
+    "remainingAttendeeCapacity": 20,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 350.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Beku",
+      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
+      "url": "https://urbanaut.app/partner/beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/et-al-book-club-remarkably-bright-creatures",
+    "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Cities in Fiction Writing Workshop",
+    "description": "Read the city like a text. Write it like a story.A familiar neighbourhood can become a whole new world when you learn to look at it like a writer. Join us for a two-day writing workshop, brought to you by the Cities in Fiction project, where we’ll read city-based stories closely, share ideas, and begin writing an original story rooted in a place you know.Together, we’ll explore India’s literary landscapes, and find stories in the places we call home.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/A6EE929B27B44D519C72F0365BCAC09D_converted_webp.webp"
+    ],
+    "startDate": "2027-01-09T14:00:00+05:30",
+    "endDate": "2027-01-09T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Beku",
+      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9106601,
+        "longitude": 77.5967054
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 12,
+    "remainingAttendeeCapacity": 12,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 5000.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Beku",
+      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
+      "url": "https://urbanaut.app/partner/beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/cities-in-fiction-writing-workshop#2027-01-09T1400",
+    "keywords": [
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Cities in Fiction Writing Workshop",
+    "description": "Read the city like a text. Write it like a story.A familiar neighbourhood can become a whole new world when you learn to look at it like a writer. Join us for a two-day writing workshop, brought to you by the Cities in Fiction project, where we’ll read city-based stories closely, share ideas, and begin writing an original story rooted in a place you know.Together, we’ll explore India’s literary landscapes, and find stories in the places we call home.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/A6EE929B27B44D519C72F0365BCAC09D_converted_webp.webp"
+    ],
+    "startDate": "2027-01-10T14:00:00+05:30",
+    "endDate": "2027-01-10T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": "Beku",
+      "address": "542, 9th Cross Rd, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9106601,
+        "longitude": 77.5967054
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 12,
+    "remainingAttendeeCapacity": 12,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 5000.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Beku",
+      "description": "🪴 the third space at Beku - come gather, meet, make\n✨ workshops, gigs, book clubs & everything in between\n📍 hosted at Beku, JP Nagar",
+      "url": "https://urbanaut.app/partner/beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/DEA6D63BC61A4DE082C2451CF0172A1B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/cities-in-fiction-writing-workshop#2027-01-10T1400",
+    "keywords": [
+      "Workshop",
       "Art & culture",
       "URBANAUT"
     ]
