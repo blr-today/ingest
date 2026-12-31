@@ -1,5 +1,120 @@
 [
   {
+    "name": "Sisters & Misters Republic Day Football Tournament",
+    "@type": "SportsEvent",
+    "url": "https://sistersinsweat.com/bengaluru/products/republic-day-football-tournament",
+    "@context": "https://schema.org",
+    "keywords": [
+      "SISTERSINSWEAT",
+      "SISTERSINSWEAT/SPORTS"
+    ],
+    "audience": {
+      "@type": "Audience",
+      "AudienceType": "women"
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "inLanguage": "en",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sisters In Sweat",
+      "url": "https://sistersinsweat.com"
+    },
+    "description": "See more details at https://sistersinsweat.com/bengaluru/products/republic-day-football-tournament",
+    "isAccessibleForFree": false,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "600",
+        "priceCurrency": "INR"
+      }
+    ],
+    "sport": "Football",
+    "image": "https://sistersinsweat.com/api/media/file/IMG_9119.PNG",
+    "location": {
+      "name": "Rush Arena",
+      "address": "Rush Arena, Cooke Town, Jaibharath Nagar, D Costa Layout, Maruthi Sevanagar, Bengaluru, Karnataka 560084",
+      "@type": "Place"
+    },
+    "startDate": "2027-01-26T08:00:00+05:30",
+    "endDate": "2027-01-26T11:00:00+05:30"
+  },
+  {
+    "name": "SIS X Pilates",
+    "@type": "SportsEvent",
+    "url": "https://sistersinsweat.com/bengaluru/products/sis-pilates",
+    "@context": "https://schema.org",
+    "keywords": [
+      "SISTERSINSWEAT",
+      "SISTERSINSWEAT/SPORTS"
+    ],
+    "audience": {
+      "@type": "Audience",
+      "AudienceType": "women"
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "inLanguage": "en",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sisters In Sweat",
+      "url": "https://sistersinsweat.com"
+    },
+    "description": "See more details at https://sistersinsweat.com/bengaluru/products/sis-pilates",
+    "isAccessibleForFree": false,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "799",
+        "priceCurrency": "INR"
+      }
+    ],
+    "sport": "Reformer Pilates",
+    "image": "https://sistersinsweat.com/api/media/file/Pilates%20poster.jpeg",
+    "startDate": "2027-01-31T11:00:00+05:30",
+    "endDate": "2027-01-31T12:30:00+05:30"
+  },
+  {
+    "name": "Republic Day Basketball Tournament",
+    "@type": "SportsEvent",
+    "url": "https://sistersinsweat.com/bengaluru/products/republic-day-basketball-tournament",
+    "@context": "https://schema.org",
+    "keywords": [
+      "SISTERSINSWEAT",
+      "SISTERSINSWEAT/SPORTS"
+    ],
+    "audience": {
+      "@type": "Audience",
+      "AudienceType": "women"
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "inLanguage": "en",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sisters In Sweat",
+      "url": "https://sistersinsweat.com"
+    },
+    "description": "See more details at https://sistersinsweat.com/bengaluru/products/republic-day-basketball-tournament",
+    "isAccessibleForFree": false,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "600",
+        "priceCurrency": "INR"
+      }
+    ],
+    "sport": "Basketball",
+    "image": "https://sistersinsweat.com/api/media/file/IMG_9114.PNG",
+    "location": {
+      "name": "St. Joseph's Arts And Science College",
+      "address": "St. Joseph's Arts And Science College, #36, Langford Rd, opposite Axis Bank ATM, Bheemanna Garden, Langford Gardens, Bengaluru, Karnataka 560027",
+      "@type": "Place"
+    },
+    "startDate": "2027-01-26T11:00:00+05:30",
+    "endDate": "2027-01-26T13:00:00+05:30"
+  },
+  {
     "name": "SIS X LEAP SELF DEFENCE",
     "@type": "SportsEvent",
     "url": "https://sistersinsweat.com/bengaluru/products/sis-leap-self-defence",
@@ -687,162 +802,6 @@
       "@type": "Place"
     },
     "startDate": "2027-01-31T06:45:00+05:30"
-  },
-  {
-    "name": "Badminton Coaching-Beginner & Intermediate",
-    "@type": "SportsEvent",
-    "url": "https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "@context": "https://schema.org",
-    "keywords": [
-      "SISTERSINSWEAT",
-      "SISTERSINSWEAT/SPORTS"
-    ],
-    "audience": {
-      "@type": "Audience",
-      "AudienceType": "women"
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "inLanguage": "en",
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sisters In Sweat",
-      "url": "https://sistersinsweat.com"
-    },
-    "description": "See more details at https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "isAccessibleForFree": false,
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "425",
-        "priceCurrency": "INR"
-      }
-    ],
-    "sport": "Badminton",
-    "image": "https://sistersinsweat.com/api/media/file/SPORT%20BADMINTON%20MATCH%20DAY%2011-1%20PM%20Game%20Theory%2C%20Double%20Road%20_%20EFF_14.webp",
-    "location": {
-      "name": "Game Theory, Double Road, Indiranagar",
-      "address": "Game Theory Double Road Indiranagar - Badminton Court, Pickleball, Basketball, Paramahansa Yogananda Rd, above Sree Cauvery School, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
-      "@type": "Place"
-    },
-    "startDate": "2027-01-02T11:00:00+05:30"
-  },
-  {
-    "name": "Badminton Coaching-Beginner & Intermediate",
-    "@type": "SportsEvent",
-    "url": "https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "@context": "https://schema.org",
-    "keywords": [
-      "SISTERSINSWEAT",
-      "SISTERSINSWEAT/SPORTS"
-    ],
-    "audience": {
-      "@type": "Audience",
-      "AudienceType": "women"
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "inLanguage": "en",
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sisters In Sweat",
-      "url": "https://sistersinsweat.com"
-    },
-    "description": "See more details at https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "isAccessibleForFree": false,
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "425",
-        "priceCurrency": "INR"
-      }
-    ],
-    "sport": "Badminton",
-    "image": "https://sistersinsweat.com/api/media/file/SPORT%20BADMINTON%20MATCH%20DAY%2011-1%20PM%20Game%20Theory%2C%20Double%20Road%20_%20EFF_14.webp",
-    "location": {
-      "name": "Game Theory, Double Road, Indiranagar",
-      "address": "Game Theory Double Road Indiranagar - Badminton Court, Pickleball, Basketball, Paramahansa Yogananda Rd, above Sree Cauvery School, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
-      "@type": "Place"
-    },
-    "startDate": "2027-01-09T11:00:00+05:30"
-  },
-  {
-    "name": "Badminton Coaching-Beginner & Intermediate",
-    "@type": "SportsEvent",
-    "url": "https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "@context": "https://schema.org",
-    "keywords": [
-      "SISTERSINSWEAT",
-      "SISTERSINSWEAT/SPORTS"
-    ],
-    "audience": {
-      "@type": "Audience",
-      "AudienceType": "women"
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "inLanguage": "en",
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sisters In Sweat",
-      "url": "https://sistersinsweat.com"
-    },
-    "description": "See more details at https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "isAccessibleForFree": false,
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "425",
-        "priceCurrency": "INR"
-      }
-    ],
-    "sport": "Badminton",
-    "image": "https://sistersinsweat.com/api/media/file/SPORT%20BADMINTON%20MATCH%20DAY%2011-1%20PM%20Game%20Theory%2C%20Double%20Road%20_%20EFF_14.webp",
-    "location": {
-      "name": "Game Theory, Double Road, Indiranagar",
-      "address": "Game Theory Double Road Indiranagar - Badminton Court, Pickleball, Basketball, Paramahansa Yogananda Rd, above Sree Cauvery School, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
-      "@type": "Place"
-    },
-    "startDate": "2027-01-16T11:00:00+05:30"
-  },
-  {
-    "name": "Badminton Coaching-Beginner & Intermediate",
-    "@type": "SportsEvent",
-    "url": "https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "@context": "https://schema.org",
-    "keywords": [
-      "SISTERSINSWEAT",
-      "SISTERSINSWEAT/SPORTS"
-    ],
-    "audience": {
-      "@type": "Audience",
-      "AudienceType": "women"
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "inLanguage": "en",
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sisters In Sweat",
-      "url": "https://sistersinsweat.com"
-    },
-    "description": "See more details at https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Badminton-Combined",
-    "isAccessibleForFree": false,
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "425",
-        "priceCurrency": "INR"
-      }
-    ],
-    "sport": "Badminton",
-    "image": "https://sistersinsweat.com/api/media/file/SPORT%20BADMINTON%20MATCH%20DAY%2011-1%20PM%20Game%20Theory%2C%20Double%20Road%20_%20EFF_14.webp",
-    "location": {
-      "name": "Game Theory, Double Road, Indiranagar",
-      "address": "Game Theory Double Road Indiranagar - Badminton Court, Pickleball, Basketball, Paramahansa Yogananda Rd, above Sree Cauvery School, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
-      "@type": "Place"
-    },
-    "startDate": "2027-01-23T11:00:00+05:30"
   },
   {
     "name": "Women's Football Coaching - Beginner",
