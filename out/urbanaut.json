@@ -2306,104 +2306,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Baby New Years' Eve Party",
-    "description": "A little party for the little people!Join us for an evening of games, music, dancing, laughter and plenty of festive fun with friends. We'll have all the excitement of New Year's Eve, with a special countdown at 7 PM so the little ones can celebrate, make their memories and still get home in time for bedtime. ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/1F6E71BDD1644F33816B44ECFC8C3367_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/0BCC1BB9AFAD429B8E8650EF64D34EA4_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BB1F1E39D44E4333ACC4D5F935B863E7_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/A0B220AF27574B6080483EB490B00B86_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T17:00:00+05:30",
-    "endDate": "2026-12-31T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Coro",
-      "address": "XJ6P+7VC, Kempegowda Service Rd, near Paramahansa Yogananda Road, Domlur I Stage, 1st Stage, Domlur, Bengaluru, Karnataka 560071, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9607824,
-        "longitude": 77.6372145
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 25,
-    "remainingAttendeeCapacity": 1,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 1299.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Coro",
-      "description": null,
-      "url": "https://urbanaut.app/partner/corospace",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0F2E55DAAA19467D96CA7AFC8F33B7A0_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/baby-new-years-eve-party-2026",
-    "keywords": [
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "New Years Eve 2027 @ Gulp, Banashankari",
-    "description": "Celebrate New Year's Eve at GULP with an exciting party atmosphere.Enjoy delicious food and refreshing drinks.Experience electrifying live music performances.Dance to high-energy DJ beats throughout the night.Witness spectacular fireworks as you welcome 2027.Celebrate the countdown with friends and loved ones.Welcome 2027 with an unforgettable New Year's Eve celebration at GULP! Enjoy an exciting evening filled with great food, refreshing drinks, electrifying live music and high-energy DJ beats. Dance the night away, soak in the festive atmosphere and witness spectacular fireworks as the clock strikes midnight. Gather your favourite people and make this New Year's Eve a memorable celebration with great music, food and entertainment at GULP.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/019B093357CA4D0CB8594148ED2F1D66_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/ABFDA42EAFD1477DA5AEE5C1AB4D4B11_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/246CEDFDB9C2452CA89DDFC0B00319EF_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/06C80269E4104B6AA3E8B66D8FA89C5A_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/85BB2318B98648D8A1903E3AEB87BB93_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/BBE0E4DCF7D54D1BAC453BAE6D9197ED_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/E0423004ECF444ECB1692D4001FFF8CB_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T21:00:00+05:30",
-    "endDate": "2026-12-31T23:59:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "16, Outer Ring Rd, beside dominos pizza, 3rd Phase, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9250141,
-        "longitude": 77.5510927
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 200,
-    "remainingAttendeeCapacity": 200,
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2308.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Gulp All Day Neighborhood Bar",
-      "description": "Gulp, located in Banashankari, Bengaluru, brings together authentic Naati-style flavours, delicious food, handcrafted cocktails and vibrant nightlife. From traditional Karnataka cuisine to live music, DJ nights and karaoke, Gulp is where great food meets unforgettable experiences!",
-      "url": "https://urbanaut.app/partner/gulp-all-day-neighborhood-bar",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/8F992203FA754E6798F2898B41842150_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/new-years-eve-gulp",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Argentine Tango Beginners Course",
     "description": "This is an Argentine Tango Beginners Course of 20 hours split into 2 hour sessions every Sunday starting Jan 3 2027. No experience of partner dance required and is open to all adult age brackets. We intend to promote Argentine Tango and build up a robust community of Tango enthusiasts.  And furthermore, integrate into the large community spanning across India and the world. ",
@@ -2543,52 +2445,6 @@
     "keywords": [
       "Leisure",
       "Pop-up Event",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Masquerade Fiesta",
-    "description": "Step into a night of mystery, music and midnight madness! Celebrate the New Year with a lavish feast, champagne at countdown, high-energy DJ sets, carnival-style fun, games, dazzling masks and spectacular fireworks. Dress up, turn up and dance your way into 2027!One night. Endless fiesta. An unforgettable start to 2027!Highlights of the event: Celebrate 2027 with unlimited food and drinks, a champagne countdown, high-energy DJ sets, carnival games, masquerade masks, photo moments, a 2027 Wish Wall and a spectacular midnight fireworks finale! ",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/37E8BFA1B6B548A985CC84B918D526AC_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T20:00:00+05:30",
-    "endDate": "2026-12-31T23:59:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "75, Central Jail Road (Hosa Road, Sarjapur Main Rd, opp. Silverwood Regency Apartment, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.911368,
-        "longitude": 77.6763784
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 300,
-    "remainingAttendeeCapacity": 300,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1499.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "PLaY Arena",
-      "description": "Play Arena is Bangalore’s ultimate playground for all ages — with 30+ adrenaline-packed activities, from go-karting to bowling, soft play to team events. Whether it’s fun, fitness, or a family day out, Play Arena is where the action never stops!",
-      "url": "https://urbanaut.app/partner/playarena",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/91D81E8215F74BBA920DE206444FE20E_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/masquerade-fiesta",
-    "keywords": [
-      "Leisure",
-      "Music",
       "Food & drink",
       "URBANAUT"
     ]
@@ -3056,50 +2912,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Get High On Life - A New Year's Eve Gathering",
-    "description": "GET HIGH ON LIFE! 2027Because life's too beautiful not to celebrate!This New Year's Eve, leave behind the usual plans and get ready for a celebration that brings everyone together!Welcome 2027 with an evening full of music, laughter, games, dancing, food, creative experiences and memorable moments at Dialogues Cafe, Koramangala.Whether you're coming with family, your partner, your friends or simply looking to spend the evening meeting new people, there's something for everyone.WHAT'S WAITING FOR YOU?🎶 Music & Dancing: Get on the dance floor, groove to your favourite numbers and celebrate the night.🎯 Games & Challenges: Participate in interactive games, friendly competitions, quizzes and exciting challenges.🎨 Creative Experiences: Enjoy fun art activities and creative corners for children and the young at heart.👨‍👩‍👧‍👦 Family Fun: A celebration where children, parents and grandparents can all find something to enjoy.❤️ Moments Together: Little experiences, new friendships, laughter and plenty of opportunities to make memories.🍕 Food & Beverages: Enjoy delicious food and refreshing non-alcoholic beverages as you celebrate.🥳 Midnight Celebration: Come together for a special countdown and welcome 2027 with a whole lot of happiness!WHO CAN JOIN?Families, couples, groups of friends, solo guests and people of all generations who love celebrating life.THE DIALOGUES PROMISEThis is an alcohol-free celebration. No alcohol or BYOB permitted. Just good music, great company, delicious food and experiences worth remembering.Bring your best energy and let's make the last evening of 2026 count!GET HIGH ON LIFE! 2027The best highs come from living life to the fullest. ❤️",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/5EF8077FD6C84008BBF8887A960DB6BB_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T19:00:00+05:30",
-    "endDate": "2026-12-31T23:59:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "Dialogues Cafe",
-      "address": "21, 80 Feet Rd, Nirguna Mandir Layout, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9324179,
-        "longitude": 77.631954
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": 3776.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Dialogues Cafe",
-      "description": "Dialogues Cafe is a warm, homely space in Koramangala where natural light meets community vibes. Enjoy freshly made, minimalist cuisine while engaging in open mics, book clubs, and more. Whether you’re here to work, create, or connect, Dialogues Cafe is your space to belong.",
-      "url": "https://urbanaut.app/partner/dialogues-cafe",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/9D4620F72E654189BC4C5166D27666D7_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/get-high-on-life-a-new-years-eve-gathering",
-    "keywords": [
-      "Festival",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "Sankranti Oota with Gayathri, Malleshwaram",
     "description": "One Friday afternoon, one sitting, and the meal our mothers cook for Makara Sankranti: 22 dishes on a fresh banana leaf.Gayathri cooked for family and friends for 35 years before she started Henchu, and she still measures by hand and by eye. Her table is classic Karnataka home food, the kind that turns up at every festival and gets asked for again the next year. She was named Food and Beverage Entrepreneur of the Year 2026 at the HerZindagi Womenpreneur Awards.For Sankranti she lays out the full leaf, from jolada roti and engai to sengha holige and godhi huggi, and walks you through every dish.On the leafChutneys and pudis: sengha (peanut), gurellu (niger seed), puttani and copra, and ranjaka red chutney.Palyas and curries: engai (stuffed brinjal), pundi palya (gongura greens), hesarukalu palya (green gram) and junka (gram flour).Rice: mavinakai chitranna (raw mango rice), butti (North Karnataka curd rice), and white rice with rasam.Rotis and bonda: jolada roti (jowar), gatti sajje roti (pearl millet) and Sankranti bonda.Sweets and pongal: sengha holige (sweet peanut flatbread), sweet pongal, khara pongal and godhi huggi (broken wheat and jaggery).To finish: curd, buttermilk and salad. Served with ghee, butter, salt and a banana.The meal is vegetarian and eaten by hand. It takes about 90 minutes, so please arrive 10 minutes early.",
@@ -3446,51 +3258,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Last Slice of 2026 | NYE at Serious Slice",
-    "description": "Some evenings call for a table full of your favourite people. This New Year’s Eve, The Last Slice of 2026 brings an Italian dinner party to Serious Slice Cunningham Road.Gather for an Italian feast to share, warm festive surroundings and the easygoing charm of a trattoria. Bring your friends, make it a family dinner or settle in for an evening for two, with good food and time to catch up.Join us on 31 December to close the year together. Good food. Great company. One last slice. Reserve your table.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9CC322BF348641DF9A8901CCEEAB8827_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T19:00:00+05:30",
-    "endDate": "2026-12-31T23:59:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Vasanth Nagar, Bengaluru, Karnataka 560001, India",
-      "url": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJYxyMYioXrjsRUWZk01QL4JU",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9884795,
-        "longitude": 77.5940682
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 50,
-    "remainingAttendeeCapacity": 50,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 1000.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Serious Slice",
-      "description": null,
-      "url": "https://urbanaut.app/partner/serious-slice",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/959DEA7E6AF24E67AB83FE363F1AF043_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/the-last-slice-of-2026-nye-at-serious-slice-indi",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Life Audit and Transformation System using Claude",
     "description": "You review your work every quarter. When did you last review your life?What is it - A half-day, in-person workshop where you audit your life with Claude, an AI assistant, and turn what you find into a plan.Why this session -Most goals are set in a hurry, before we've looked honestly at where we are. So we pick the obvious goal, not the one that matters. This is four hours to stop, look at the whole picture, and then choose.How it helps - • See where you stand: score the 8 areas of life that matter most to you now• Decide what comes first: find the biggest gaps and pick 3 to focus on• Start small: a 30-day action plan built from your own answers• Keep going: a daily dashboard on your phone for habits, mood and goals• Take it with you: your personal Life Audit report, to save as a PDFNo tech skills needed. Bring your laptop and phone, and we'll set everything up together. Your answers stay private to you.Your host -Arvind Raizada, a leadership coach with 22 years of industry experience.Walk in with questions, walk out with a plan.Book your seat today.",
@@ -3530,58 +3297,6 @@
     "url": "https://urbanaut.app/spot/life-audit-and-transformation-system-using-claude",
     "keywords": [
       "Workshop",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "NYE Block Party 2027",
-    "description": "You're Invited to the 4th Edition of the NYE Block Party! The largest block party in India happens in KoramangalaThis New Year's Eve, Koramangala gets a celebration of its own. Four distinct spaces, four different experiences, and one big night where you get to choose your own vibe.Think of it as a little world of its own, with something happening around every corner.The Dance Floor: A high-energy ground-floor takeover with DJs playing electronic, house, dance and global sounds. Come ready to dance.The Vinyl Listening Room: An intimate, speakeasy-style space for good records, great music and a slower kind of energy.The Private Lobby: An exclusive-access space with its own karaoke setup. Your moment, your mic, your people.The Rooftop: A dinner-meets-midnight affair. Good food, late-night conversations, a little speakeasy energy and a special way to welcome the New Year.Four spaces. Completely different moods. Move around, find your people, switch things up or settle into one space for the night. There's no one way to do NYE here.For its fourth edition, the Love ooru Block Party brings something a little different to Koramangala. A thoughtfully curated night for people who love their music, their spaces and their celebrations a little differently.Less predictable. More personal. A whole different kind of NYE.Koramangala, BengaluruTHURSDAY | 31ST DECEMBER | 9 PM ONWARDS - 1:00 AMChoose your vibe. We'll take care of the night.Last year's NYE block party event: https://www.instagram.com/reel/DgILW-MzD2d/?gwpx=d2dlM3Bnbmlma2Jx*NOTE: Pizza pop up not part of the buffet.ID is required for entry.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6A370240D69D442AAD79F9BA174F8DD5_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/54523AE7DB4C4ED68911EEA5E0450D5B_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/4343F3E198774BD5A5647142434A25DB_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/82CE7C90403B4B839F8C812A39153F85_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/9270816E25ED47BB9A586A3C8E413C94_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/6AEBB7E129DC4455B01F7FF0D5BFC6E4_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/697DA0351C9640EF9C20254C8A9DC65F_converted_webp.webp",
-      "https://d10y46cwh6y6x1.cloudfront.net/images/857777C44F5A4E67A7CD95FF2822BE84_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T21:00:00+05:30",
-    "endDate": "2026-12-31T23:59:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": "love OORU",
-      "address": "No. 136, Evergreen PARC, Rooftop, 1st Cross Road, 5th Block,, Koramangala, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9337,
-        "longitude": 77.621545
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 900,
-    "remainingAttendeeCapacity": 898,
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": 2500.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "love OORU",
-      "description": "love.OORU is a tranquil oasis on the rooftop which is the perfect setting for enjoying beautiful sunsets, hosting private dinners & events, and maybe indulging in a chef's table experience.  Taking inspiration from Bengaluru, her history, geography, culture, and most importantly her stories, love.OORU was born as an identity rooted in Bengaluru and all it has to offer.",
-      "url": "https://urbanaut.app/partner/loveooru",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/x81ndtng2u-1711448075496loveoorugrilllogojpg.jpg"
-    },
-    "url": "https://urbanaut.app/spot/nye-block-party-2027",
-    "keywords": [
-      "Music",
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -3677,50 +3392,6 @@
     "keywords": [
       "History & heritage",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Soul Of Music Live Band In Seben Pan Asian Kitchen",
-    "description": "Welcome 2027 with an unforgettable evening of live music, delicious food and warm hospitality at SEBEN Pan Asian Kitchen.Live Music & Retro ClassicsEnjoy KALAAHAMSA – Soul of Music, featuring live vocals, guitar and keyboard performing timeless Kannada and Hindi songs.Signature Pan Asian CuisineIndulge in our signature Lee Fu, Black Pepper, Butter Garlic and Korean starters, freshly prepared with house-made sauces. Explore a variety of vegetarian and non-vegetarian dishes and refreshing mocktails.Celebrate with Friends & FamilyRelax in our beautifully designed Asian-inspired dining space, sing along to your favourite classics and welcome 2027 together.Fully Redeemable EntryYour ₹200 entry ticket is fully redeemable against food and beverages during the event.31 December 2026 | 7:30 PM onwardsLimited tables available. Advance booking recommended.",
-    "image": [
-      "https://d10y46cwh6y6x1.cloudfront.net/images/C181F72DA1AD4DE88C29515FF0A91B4A_converted_webp.webp"
-    ],
-    "startDate": "2026-12-31T19:30:00+05:30",
-    "endDate": "2026-12-31T23:55:00+05:30",
-    "location": {
-      "@type": "Place",
-      "name": null,
-      "address": "Puneet, Raj Kumar Road, 14, 100 feet road, 3rd Phase, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 12.9250535,
-        "longitude": 77.5508199
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "maximumAttendeeCapacity": 80,
-    "remainingAttendeeCapacity": 80,
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": 200.0,
-      "availability": "LimitedAvailability",
-      "priceCurrency": "INR"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Soul Of Music Live Band In Seben Pan Asian Kitchen",
-      "description": null,
-      "url": "https://urbanaut.app/partner/soul-of-music-live-band-in-seben-pan-asian-kitchen",
-      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/3CD6A68E27734BC185C6D14E8C5A1C78_converted_webp.webp"
-    },
-    "url": "https://urbanaut.app/spot/soul-of-music-live-band-in-seben-pan-asian-kitchen",
-    "keywords": [
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -5694,6 +5365,190 @@
     "url": "https://urbanaut.app/spot/craftnightbekujan27",
     "keywords": [
       "Leisure",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Release & Intention Setting with Mother Earth",
+    "description": "Come, sit with a circle of women and Mother Nature. Together, let’s return to our bodies and our intuition — release what’s unnecessary and stored in our bodies to Mother Earth (she is just 🤌🏽🤌🏽🥰 and will absorb it all for you!). So that we can cleanse — create space for our intuition to speak to us, and make way for light and abundance to come in!We will start with warm introductions, followed by light movement and breathing to release, and end with intention setting for the upcoming year by journaling and sharing.Come as you are :)And to make the most of our circle:Try to wear natural materials (cotton, wool, linen, etc.) as they support better grounding. Please avoid polyester.It’s best to sit directly on the ground, but anyone who absolutely doesn’t want to can bring along a thin cotton bedsheet/cloth. Again, please avoid unnatural materials!Don’t forget your journal and pen!We’ll start with a warm and relaxing herbal tea — so bring along your favorite mug! (and warm water if you already have a thermos bottle)",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/1DD591A73A9A4E5EB4872AA46DF780C4_converted_webp.webp"
+    ],
+    "startDate": "2027-01-02T10:30:00+05:30",
+    "endDate": "2027-01-02T12:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Shivaji Nagar, Bengaluru, Karnataka 560001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9809008,
+        "longitude": 77.59746539999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 5,
+    "remainingAttendeeCapacity": 5,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 350.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Shravasti Vaidya",
+      "description": null,
+      "url": "https://urbanaut.app/partner/shravasti-vaidya",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/7B764F55506C46D58F6325DC55000D8E_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/release-intention-setting-with-mother-earth",
+    "keywords": [
+      "Wellness",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Make Your Own Calendar",
+    "description": "Start the new year by getting your hands dirty and making something that stays with you all year!In this playful, beginner-friendly clay workshop, you'll create your very own miniature perpetual calendar, complete with quirky little details, playful characters and handmade elements. From shaping tiny objects to adding textures, colours and personality, you'll get to build a calendar that's entirely your own.No prior pottery experience needed. Just bring your imagination and a willingness to play with clay!",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/192609D3514A45339B587AC4C1E48F89_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D3E34E0D7BBB4369ADE22D9988A2E229_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/AEC577C00E324D07A39C918CFE59702F_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/19AE547079E04ADA96616137A1ABE4DA_converted_webp.webp"
+    ],
+    "startDate": "2027-01-01T16:00:00+05:30",
+    "endDate": "2027-01-01T19:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "2nd floor, 137, 3rd Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9341224,
+        "longitude": 77.61731619999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 8,
+    "remainingAttendeeCapacity": 8,
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": 2500.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Studio Mudnoma",
+      "description": null,
+      "url": "https://urbanaut.app/partner/mudnoma",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/FD7AD79B5B8948F99227BBBA2C2B1FB3_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/make-your-own-calendar",
+    "keywords": [
+      "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Non-violent communication- coming home to myself",
+    "description": "A gentle self-connection session built around Nonviolent Communication (NVC), called Coming Home to Myself: My Self-Care Compass. It's a reminder to pause, connect and care for yourself.The idea behind itSelf-care isn't about doing more things for yourself. It's about changing the way you relate to yourself, and remembering that your needs matter too.When you feel overwhelmed, exhausted, frustrated or disconnected, you can pause and gently turn towards yourself. This session is a moment to practise that.Is it for you?If you've been running on empty or feeling out of touch with yourself, this is a space to slow down and come back to what you need.",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/304AB0080C444892BED9F17B8968BA70_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/0945E035BA82471CAB312906DB1814B2_converted_webp.webp"
+    ],
+    "startDate": "2027-01-09T11:00:00+05:30",
+    "endDate": "2027-01-09T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "2nd floor, D21, Dhanalakshmi Building, Kanakapura main road, Shakambari Nagar, JP JP Nagar phase 1 Opposite Total Energies petrol station, near, metro pillar 48, 1st Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9116081,
+        "longitude": 77.57306350000002
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 15,
+    "remainingAttendeeCapacity": 15,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 499.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Vetaas Education Foundation",
+      "description": "We are an organisation that works towards mental wellbeing through events that nurture connection, curiosity, compassion and expression.",
+      "url": "https://urbanaut.app/partner/vetaas-education-foundation",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/5DC281AB518E4D6ABF3A03C113725F38_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/non-violent-communication-coming-home-to-myself",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "KARNATAKA IN MOVEMENT",
+    "description": "KARNATAKA IN MOVEMENT​A land’s history can be read in it’s poetry, heard in it’s music & found in the stonework of its temples. This Sunday, Heritage Beku welcomes Archana MC, Bharatanatyam artiste, in a recital that brings these many strands of Karnataka’s cultural heritage together.​With 25 years of learning, Archana’s artistic journey began under Sri Kiran Subramanyam and Smt. Sandhya Kiran, and continues under Sri Parshwanath Upadhye, Sri Adithya PV and Smt. Shruti Gopal at the Upadhye School of Dance, Bengaluru. A Doordarshan B High graded artiste, she is recognised for her strong nritta and sensitive abhinaya.​Her curated presentation travels from the Mysore royal court & poetry of Kanaka Dasa to the sculptural beauty of Belur, the spiritual verses of Shishunala Sharif and the rhythmic delight of a Lalgudi tillana.​A morning of Karnataka’s many voices, histories and artistic traditions, brought together through the language of Bharatanatyam.​Sunday, 3 January 2027 | 8–9 am​Cubbon Park Bandstand, Bengaluru​Come begin the new year with a little poetry, music & movement. All are welcome!✨",
+    "image": [
+      "https://d10y46cwh6y6x1.cloudfront.net/images/00C9931B51314C0E98B51CF5ACD60310_converted_webp.webp",
+      "https://d10y46cwh6y6x1.cloudfront.net/images/D147E92137C747C78A229F70397418BC_converted_webp.webp"
+    ],
+    "startDate": "2027-01-03T08:00:00+05:30",
+    "endDate": "2027-01-03T09:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "name": null,
+      "address": "Band stand, Cubbon Park Rd, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.9767034,
+        "longitude": 77.59394139999999
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "maximumAttendeeCapacity": 50,
+    "remainingAttendeeCapacity": 50,
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": 0.0,
+      "availability": "LimitedAvailability",
+      "priceCurrency": "INR"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Cubbon Park Bandstand | Heritage Beku",
+      "description": "https://www.heritagebeku.com/",
+      "url": "https://urbanaut.app/partner/cubbon-park-bandstand-heritage-beku",
+      "image": "https://d10y46cwh6y6x1.cloudfront.net/images/0FA8AED134194217AFCBBF46464FD68B_converted_webp.webp"
+    },
+    "url": "https://urbanaut.app/spot/karnatakainmovement",
+    "keywords": [
+      "History & heritage",
       "Art & culture",
       "URBANAUT"
     ]

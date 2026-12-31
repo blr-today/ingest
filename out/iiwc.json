@@ -1,13 +1,459 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "ExhibitionEvent",
-    "@id": "3740-1798070400-1798761599@iiwc.in",
-    "name": "Soliloquy of Sand - Show by Sri Raghavendra Hegde",
-    "startDate": "2026-12-24T05:30:00+05:30",
-    "endDate": "2027-01-01T05:30:00+05:30",
+    "@type": "Event",
+    "@id": "3978-1799863200-1799870400@iiwc.in",
+    "name": "Carnatic Vocal Concert",
+    "startDate": "2027-01-13T18:00:00+05:30",
+    "endDate": "2027-01-13T20:00:00+05:30",
     "description": "",
-    "url": "https://iiwc.in/event/gallery-solo-show-by-sri-raghavendra-hegde/",
+    "url": "https://iiwc.in/event/carnatic-vocal-concert-8/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/13Jan-Music.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "TheaterEvent",
+    "@id": "3982-1801072800-1801078200@iiwc.in",
+    "name": "Film Festival : Mast Mahila Mandali (Cool Ladies Club)",
+    "startDate": "2027-01-27T18:00:00+05:30",
+    "endDate": "2027-01-27T19:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/film-festival-mast-mahila-mandali-cool-ladies-club/",
+    "keywords": [
+      "Theatre-Play"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "DanceEvent",
+    "@id": "4007-1800180000-1800190800@iiwc.in",
+    "name": "Bharatanatyam Dance Recital",
+    "startDate": "2027-01-17T10:00:00+05:30",
+    "endDate": "2027-01-17T13:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/bharatanatyam-dance-recital-6/",
+    "keywords": [
+      "Bharata Natyam"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "@id": "4031-1801094400-1801612799@iiwc.in",
+    "name": "“Kalpanae” – Group show",
+    "startDate": "2027-01-28T05:30:00+05:30",
+    "endDate": "2027-02-03T05:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/kalpanae-group-show/",
+    "keywords": [
+      "Art Gallery"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Art Gallery, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "@id": "4003-1800093600-1800102600@iiwc.in",
+    "name": "\"Vedanta Shravana” By Aham Brahmaasmi foundation",
+    "startDate": "2027-01-16T10:00:00+05:30",
+    "endDate": "2027-01-16T12:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/vedanta-shravana-by-aham-brahmaasmi-foundation/",
+    "keywords": [
+      "Lecture"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Karnataka, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "4015-1801159200-1801166400@iiwc.in",
+    "name": "Hindustani Vocal Concert",
+    "startDate": "2027-01-28T18:00:00+05:30",
+    "endDate": "2027-01-28T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/hindustani-vocal-concert-5/",
+    "keywords": [
+      "Hindusthani Classical"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "LiteraryEvent",
+    "@id": "4011-1800784800-1800795600@iiwc.in",
+    "name": "Book Release Program",
+    "startDate": "2027-01-24T10:00:00+05:30",
+    "endDate": "2027-01-24T13:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/book-release-program-8/",
+    "keywords": [
+      "Book Release"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3999-1799575200-1799586000@iiwc.in",
+    "name": "Swara Veenalaya Trust Presents Carnatic Veena Concert",
+    "startDate": "2027-01-10T10:00:00+05:30",
+    "endDate": "2027-01-10T13:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/swara-veenalaya-trust-presents-carnatic-veena-concert/",
+    "keywords": [
+      "Carnatic Instrumental"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3995-1799517600-1799524800@iiwc.in",
+    "name": "Saptha Swara Sangeetha Vidyalaya Presents Carnatic Vocal Concert",
+    "startDate": "2027-01-09T18:00:00+05:30",
+    "endDate": "2027-01-09T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/saptha-swara-sangeetha-vidyalaya-presents-carnatic-vocal-concert/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3966-1798972200-1798979400@iiwc.in",
+    "name": "“Lalla - the Unbound - Spiritual Journey of Lal Ded”",
+    "startDate": "2027-01-03T10:30:00+05:30",
+    "endDate": "2027-01-03T12:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/lalla-the-unbound-spiritual-journey-of-lal-ded/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/3Jan-Music.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "DanceEvent",
+    "@id": "3987-1798912800-1798920000@iiwc.in",
+    "name": "Bharatanatyam Dance Recital",
+    "startDate": "2027-01-02T18:00:00+05:30",
+    "endDate": "2027-01-02T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/bharatanatyam-dance-recital-5/",
+    "keywords": [
+      "Bharata Natyam"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3970-1799431200-1799436600@iiwc.in",
+    "name": "ಹರಿಕಥೆ ಕಾರ್ಯಕ್ರಮ – “ನವ ಕೋಟಿ ನಾರಾಯಣ ಕಥಾ ಭಾಗ”",
+    "startDate": "2027-01-08T18:00:00+05:30",
+    "endDate": "2027-01-08T19:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/%e0%b2%b9%e0%b2%b0%e0%b2%bf%e0%b2%95%e0%b2%a5%e0%b3%86-%e0%b2%95%e0%b2%be%e0%b2%b0%e0%b3%8d%e0%b2%af%e0%b2%95%e0%b3%8d%e0%b2%b0%e0%b2%ae-%e0%b2%a8%e0%b2%b5-%e0%b2%95%e0%b3%8b/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "@id": "4027-1799884800-1800835199@iiwc.in",
+    "name": "BLR Hubba Group Show \"Coloured modernity: Universal Resonance of India's Freedom\"",
+    "startDate": "2027-01-14T05:30:00+05:30",
+    "endDate": "2027-01-25T05:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/blr-hubba-group-show-coloured-modernity-universal-resonance-of-indias-freedom/",
+    "keywords": [
+      "Art Gallery"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Art Gallery, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "3974-1799604000-1799611200@iiwc.in",
+    "name": "Percussive Art Centre presents “Sthree Thaal Tharang's Laya Raaga Samarpanam”",
+    "startDate": "2027-01-10T18:00:00+05:30",
+    "endDate": "2027-01-10T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/percussive-art-centre-presents-sthree-thaal-tharangs-laya-raaga-samarpanam/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/10Jan-Music.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "4019-1801418400-1801425600@iiwc.in",
+    "name": "Music Program",
+    "startDate": "2027-01-31T18:00:00+05:30",
+    "endDate": "2027-01-31T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/music-program-3/",
+    "keywords": [
+      "Cultural Programs"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "4035-1798972200-1798977600@iiwc.in",
+    "name": "Reading Circle Meet",
+    "startDate": "2027-01-03T10:30:00+05:30",
+    "endDate": "2027-01-03T12:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/reading-circle-meet/",
+    "keywords": [
+      "World Culture Reading Circle"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Reading Room, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en",
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/3Jan-Reading-Lecture.jpeg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "@id": "3991-1798999200-1799006400@iiwc.in",
+    "name": "Sri Rama Kala Vedike Presents Hindustani Vocal Concert",
+    "startDate": "2027-01-03T18:00:00+05:30",
+    "endDate": "2027-01-03T20:00:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/sri-rama-kala-vedike-presents-hindustani-vocal-concert/",
+    "keywords": [
+      "Hindusthani Classical"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Wadia Hall, Indian Institute of World Culture, Basavanagudi, Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#6, Shri B P Wadia Road, Basavanagudi",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560004",
+        "addressCountry": "IN"
+      }
+    },
+    "inLanguage": "en"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "@id": "4023-1798934400-1799279999@iiwc.in",
+    "name": "IIWC Art Class – Group Show",
+    "startDate": "2027-01-03T05:30:00+05:30",
+    "endDate": "2027-01-07T05:30:00+05:30",
+    "description": "",
+    "url": "https://iiwc.in/event/iiwc-art-class-group-show/",
     "keywords": [
       "Art Gallery"
     ],
@@ -24,6 +470,6 @@
       }
     },
     "inLanguage": "en",
-    "image": "https://iiwc.in/wp-content/uploads/2026/12/24-31Dec-ArtGallery.jpeg"
+    "image": "https://iiwc.in/wp-content/uploads/2026/12/2-6Jan-ArtGallery.jpeg"
   }
 ]
