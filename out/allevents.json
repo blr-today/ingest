@@ -395,8 +395,60 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "WONDER WOMEN",
+    "image": "https://cdn-az.allevents.in/events1/banners/a3e0eb80-5d41-11f1-9155-03804adf040b-rimg-w1200-h600-dc061612-gmir.jpg?v=1780267193",
+    "startDate": "2026-12-30T23:39:00+05:30",
+    "endDate": "2027-07-07T23:39:00+05:30",
+    "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Big Pitcher: Sarjapur",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "16/9, Sarjapur Main road Doddakannelli, Village, Kaikondrahalli, Bengaluru, Karnataka 560035, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9715987000",
+        "longitude": "77.5945627000"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Experience the ultimate Wonder Women event at BIG PITCHER SARJAPUR featuring Djs spinning electrifying beats all night long.Get ready to unleash your inner superheroine on the dance floor amidst a vibrant atmosphere and stunning visuals. Indulge in delicious cocktails, mingle with fellow Wonder Wome",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": "2027-07-07T23:39:00+05:30",
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+        "lowPrice": "1000.00",
+        "price": "1000.00"
+      },
+      {
+        "@type": "Offer",
+        "availability": "",
+        "priceCurrency": "INR",
+        "availabilityStarts": "2026-05-27",
+        "availabilityEnds": null,
+        "validFrom": "2026-05-27",
+        "url": "https://allevents.in/bangalore/wonder-women/3900030140272831",
+        "price": "1000.00",
+        "name": "COUPLE FULLREEDEMABLE"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Sai Kiran Checks In!",
-    "image": "https://cdn-az.allevents.in/events1/banners/43c4ec60-043a-11f2-9122-a374436d7c4d-rimg-w1200-h600-dc080808-gmir.jpg?v=1798625869",
+    "image": "https://cdn-az.allevents.in/events3/banners/51e5d490-0600-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798820884",
     "startDate": "2027-01-03T16:30:00+05:30",
     "endDate": "2027-01-03T18:00:00+05:30",
     "url": "https://allevents.in/bangalore/sai-kiran-checks-in/3900030973802845",
@@ -910,7 +962,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Insecure by Gokul Kumar",
-    "image": "https://cdn-az.allevents.in/events7/banners/917ecf20-050c-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798716194",
+    "image": "https://cdn-az.allevents.in/events2/banners/9abaea80-0609-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798824872",
     "startDate": "2027-01-09T19:00:00+05:30",
     "endDate": "2027-02-28T18:29:05+05:30",
     "url": "https://allevents.in/bangalore/insecure-by-gokul-kumar/3900031277994157",
@@ -1299,45 +1351,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Clay Mood Mask",
-    "image": "https://cdn-az.allevents.in/events10/banners/d8a6d590-044a-11f2-9122-a374436d7c4d-rimg-w1200-h600-dcc8c8a8-gmir.jpg?v=1798632996",
-    "startDate": "2027-01-02T15:00:00+05:30",
-    "endDate": "2027-01-03T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/clay-mood-mask/3900031405883737",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Blue Tokai Coffee Roasters, JP Nagar: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "7th Phase, Phoenix 5, No 36 and 37, Kothnur Main Road, Kothnur, Santrupthi Nagar, Santhrupti Nagar, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.8843",
-        "longitude": "77.5829"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Clay Mood Mask(The Art of Sculpting What You Feel)What if you could shape your emotions instead of hiding them? In this one-of-a-kind Humanverse workshop, you`ll sculpt your very own mood mask - not to wear, but to express. Each curve, crack, and color becomes a reflection of how you feel today.What",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-30",
-        "availabilityEnds": "2027-01-03T18:29:05+05:30",
-        "validFrom": "2026-12-30",
-        "url": "https://allevents.in/bangalore/clay-mood-mask/3900031405883737"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Gaurav Gupta Live - India Tour",
     "image": "https://cdn-az.allevents.in/events9/banners/ea6b2c90-044a-11f2-9122-a374436d7c4d-rimg-w1200-h600-dc88f8e8-gmir.jpg?v=1798633020",
     "startDate": "2027-01-16T16:30:00+05:30",
@@ -1371,45 +1384,6 @@
         "availabilityEnds": "2027-03-14T18:29:05+05:30",
         "validFrom": "2026-12-30",
         "url": "https://allevents.in/bangalore/gaurav-gupta-live-india-tour/3900031405887701"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Glass Cup Painting",
-    "image": "https://cdn-az.allevents.in/events9/banners/dcb471c0-044e-11f2-9122-a374436d7c4d-rimg-w1200-h600-dc785838-gmir.jpg?v=1798634715",
-    "startDate": "2027-01-02T15:30:00+05:30",
-    "endDate": "2027-01-03T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/glass-cup-painting/3900031406213416",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Barista, HSR Layout: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "22nd Cross Road, Sector 3, HSR Layout, Bengaluru, Karnataka 560102, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9094",
-        "longitude": "77.6401"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Glass Cup Painting WorkshopA blank glass, a palette of colours, and a few carefree strokes - that is all it takes to turn something everyday into art.In this hands-on session, you will paint your own glass cup and explore how colour, light and simple brushstrokes can completely change the way it loo",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-30",
-        "availabilityEnds": "2027-01-03T18:29:05+05:30",
-        "validFrom": "2026-12-30",
-        "url": "https://allevents.in/bangalore/glass-cup-painting/3900031406213416"
       }
     ]
   },
@@ -1572,39 +1546,39 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Koi pond Lamp Workshop",
-    "image": "https://cdn-az.allevents.in/events10/banners/79a6e0f0-0493-11f2-835e-af4b884521cb-rimg-w1200-h600-dc080808-gmir.jpg?v=1798664255",
-    "startDate": "2027-01-02T13:05:00+05:30",
-    "endDate": "2027-01-31T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/koi-pond-lamp-workshop/3900031409303936",
+    "name": "Korean Glass Decal",
+    "image": "https://cdn-az.allevents.in/events1/banners/e5100cb0-0491-11f2-835e-af4b884521cb-rimg-w1200-h600-dce8e8e8-gmir.jpg?v=1798663511",
+    "startDate": "2027-01-02T13:00:00+05:30",
+    "endDate": "2027-01-03T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/korean-glass-decal/3900031409214912",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Kora.Blr: Bengaluru",
+      "name": "URU Whitefield: Bengaluru",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "No 425, Block 6, 80 Feet Road, Opposite National Games, 6th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "streetAddress": "Pattandur Agrahara Road, Siddapura, Brookefield, Bengaluru, Karnataka 560066, India",
         "addressLocality": "Bangalore",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.942",
-        "longitude": "77.6232"
+        "latitude": "12.9613",
+        "longitude": "77.7325"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Koi Pond Lamp Workshop Craft Calm Light Up JoyBring a tranquil pond to life inside a glowing lamp In this magical workshop you ll design and build your own Koi Pond Lamp using clay paint miniature koi fish pebbles moss and soft LED lighting No resin, no fuss just hands-on creativity and soothing vib",
+    "description": "Korean Glass Decal WorkshopSoft aesthetics clean designs and calming creativityStep into the world of Korean inspired decor with our Korean Glass Decal Workshop where youll create minimal pastel and aesthetic glass decals perfect for windows mirrors bottles or room decor.This workshop is all about s",
     "offers": [
       {
         "@type": "AggregateOffer",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "USD",
         "availabilityStarts": "2026-12-30",
-        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "availabilityEnds": "2027-01-03T18:29:05+05:30",
         "validFrom": "2026-12-30",
-        "url": "https://allevents.in/bangalore/koi-pond-lamp-workshop/3900031409303936"
+        "url": "https://allevents.in/bangalore/korean-glass-decal/3900031409214912"
       }
     ]
   },
@@ -1689,84 +1663,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Coffee Painting",
-    "image": "https://cdn-az.allevents.in/events4/banners/1a648ef0-0496-11f2-835e-af4b884521cb-rimg-w1200-h600-dc481808-gmir.jpg?v=1798665329",
-    "startDate": "2027-01-01T15:00:00+05:30",
-    "endDate": "2027-01-01T16:00:00+05:30",
-    "url": "https://allevents.in/bangalore/coffee-painting/3900031409363229",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Blue Tokai Coffee Roasters, JP Nagar: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "7th Phase, Phoenix 5, No 36 and 37, Kothnur Main Road, Kothnur, Santrupthi Nagar, Santhrupti Nagar, J. P. Nagar, Bengaluru, Karnataka 560078, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.8843",
-        "longitude": "77.5829"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Coffee Painting WorkshopWho said coffee is only meant for drinking?Come discover a different side of your favourite brew in this creative coffee painting workshop. Using coffee as your paint, you will turn simple brown tones into warm, earthy artwork and explore how different amounts of coffee and w",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-30",
-        "availabilityEnds": "2027-01-01T16:00:00+05:30",
-        "validFrom": "2026-12-30",
-        "url": "https://allevents.in/bangalore/coffee-painting/3900031409363229"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "First Night 2027 Live Jam at Wild Elephant",
-    "image": "https://cdn-az.allevents.in/events9/banners/6a8ef1c0-0542-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc280818-gmir.jpg?v=1798739321",
-    "startDate": "2027-01-01T19:00:00+05:30",
-    "endDate": "2027-01-02T00:00:00+05:30",
-    "url": "https://allevents.in/bangalore/first-night-2027-live-jam-at-wild-elephant/3900031409373142",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Wild Elephant Craft Bar and Kitchen: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "No.60/3, Sy, Vibgyor High School Road, Thubarahalli, Munnekolala, Bengaluru, Karnataka 560066, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9452",
-        "longitude": "77.7174"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Keep the New Year going on the very first night of 2027 at Wild Elephant Craft Bar and Kitchen, Thubarahalli. Expect a DJ, live singing and an open, feel-good jamming session under the lights.Your ticket includes unlimited food and beverages, with alcohol served only to guests aged 21 and above with",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-30",
-        "availabilityEnds": "2027-01-02T00:00:00+05:30",
-        "validFrom": "2026-12-30",
-        "url": "https://allevents.in/bangalore/first-night-2027-live-jam-at-wild-elephant/3900031409373142"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Resin Lotus Pond",
     "image": "https://cdn-az.allevents.in/events1/banners/f8122c20-0497-11f2-835e-af4b884521cb-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1798666128",
     "startDate": "2027-01-02T13:27:00+05:30",
@@ -1839,45 +1735,6 @@
         "availabilityEnds": "2027-01-31T18:29:05+05:30",
         "validFrom": "2026-12-30",
         "url": "https://allevents.in/bangalore/diy-flower-handbag/3900031409466432"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Clay Tic Tac Toe Workshop",
-    "image": "https://cdn-az.allevents.in/events3/banners/858ba470-049b-11f2-835e-af4b884521cb-rimg-w1200-h600-dc989888-gmir.jpg?v=1798667652",
-    "startDate": "2027-01-02T13:06:00+05:30",
-    "endDate": "2027-01-31T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/clay-tic-tac-toe-workshop/3900031409567112",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Kora.Blr: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "No 425, Block 6, 80 Feet Road, Opposite National Games, 6th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.942",
-        "longitude": "77.6232"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Clay Tic Tac Toe Where Play Meets Clay! Join us for a hands on workshop that blends creativity with classic fun. You will craft your very own Tic Tac Toe board and pieces entirely out of clay personalize it with your choice of colors, shapes, and textures. It is not just art, it is a playable keepsa",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-30",
-        "availabilityEnds": "2027-01-31T18:29:05+05:30",
-        "validFrom": "2026-12-30",
-        "url": "https://allevents.in/bangalore/clay-tic-tac-toe-workshop/3900031409567112"
       }
     ]
   },
@@ -2151,45 +2008,6 @@
         "availabilityEnds": "2027-01-03T02:00:00+05:30",
         "validFrom": "2026-12-31",
         "url": "https://allevents.in/bangalore/city-showdown-ft-archit/3900031410149000"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Potter Brunch by Partyvorous - Yule Ball version",
-    "image": "https://cdn-az.allevents.in/events1/banners/9629fa90-04b2-11f2-835e-af4b884521cb-rimg-w1200-h600-dc080808-gmir.jpg?v=1798677547",
-    "startDate": "2027-01-30T13:00:00+05:30",
-    "endDate": "2027-01-30T16:30:00+05:30",
-    "url": "https://allevents.in/bangalore/potter-brunch-by-partyvorous-yule-ball-version/3900031410151407",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Watsons Indiranagar: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "777/I, 2nd Floor, 100 Feet Road, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9673",
-        "longitude": "77.6413"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Dear witches, wizards and fellow troublemakers,The Hogwarts Express may have brought you to school, but this time, we are inviting you to the Great Hall for something rather extraordinary.The candles are floating, the Butterbeer is flowing, and the Yule Ball is almost upon us!This is not just anothe",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-31",
-        "availabilityEnds": "2027-01-30T16:30:00+05:30",
-        "validFrom": "2026-12-31",
-        "url": "https://allevents.in/bangalore/potter-brunch-by-partyvorous-yule-ball-version/3900031410151407"
       }
     ]
   },
@@ -2547,45 +2365,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Kawaii Candles Making",
-    "image": "https://cdn-az.allevents.in/events1/banners/84726010-04fa-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcb8a888-gmir.jpg?v=1798708450",
-    "startDate": "2027-01-01T14:03:00+05:30",
-    "endDate": "2027-01-05T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/kawaii-candles-making/3900031412963811",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Kora.Blr, Basavanagudi: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground Floor, 74, S End Road, Basavanagudi, Bengaluru, Karnataka 560004, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9371",
-        "longitude": "77.5733"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Kawaii Candle Making Workshop Step into the world of cute aesthetics and creativity at our Kawaii Candle Making WorkshopIn this hands on session you ll learn to craft adorable pastel candles shaped like hearts bears clouds and all things kawaii From choosing colors and fragrances to adding charming",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-31",
-        "availabilityEnds": "2027-01-05T18:29:05+05:30",
-        "validFrom": "2026-12-31",
-        "url": "https://allevents.in/bangalore/kawaii-candles-making/3900031412963811"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Clay miniatures",
     "image": "https://cdn-az.allevents.in/events9/banners/41359540-0506-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc684828-gmir.jpg?v=1798713482",
     "startDate": "2027-01-02T15:45:00+05:30",
@@ -2658,162 +2437,6 @@
         "availabilityEnds": "2027-01-02T16:30:00+05:30",
         "validFrom": "2026-12-31",
         "url": "https://allevents.in/bangalore/art-date/3900031413359059"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Couple Art",
-    "image": "https://cdn-az.allevents.in/events6/banners/a7243840-0509-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc98c8c8-gmir.jpg?v=1798714947",
-    "startDate": "2027-01-01T15:30:00+05:30",
-    "endDate": "2027-01-06T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/couple-art/3900031413441327",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Zone 6 by Biopeak: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Third Floor, Biopeak, 56, 100 Feet Road, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9751",
-        "longitude": "77.6413"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Join us for a Date Night Painting Party, a fun-filled evening of art, laughter, and romance!Dive into a vibrant world of colors with your special someone as you paint your hearts out in this magical experience. No prior painting skills are needed; just an open mind and a desire to create something b",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-31",
-        "availabilityEnds": "2027-01-06T18:29:05+05:30",
-        "validFrom": "2026-12-31",
-        "url": "https://allevents.in/bangalore/couple-art/3900031413441327"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Talking To The Moon",
-    "image": "https://cdn-az.allevents.in/events2/banners/3d38ee60-0515-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcc8b8b8-gmir.jpg?v=1798719918",
-    "startDate": "2027-01-01T16:03:00+05:30",
-    "endDate": "2027-01-03T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/talking-to-the-moon/3900031413788518",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Zone 6 by Biopeak: Bengaluru",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Third Floor, Biopeak, 56, 100 Feet Road, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9751",
-        "longitude": "77.6413"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Step into a dreamy starlit escape where art meets emotion In this workshop you  a stunning piece that blends textured art with a Starry Night inspired painting  bringing the moon stars and your imagination to lifePlay with textures layers and colors to craft a one of a kind artwork that feels both t",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-31",
-        "availabilityEnds": "2027-01-03T18:29:05+05:30",
-        "validFrom": "2026-12-31",
-        "url": "https://allevents.in/bangalore/talking-to-the-moon/3900031413788518"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Couple Pottery",
-    "image": "https://cdn-az.allevents.in/events4/banners/c9992fb0-0532-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcb8c8d8-gmir.jpg?v=1798732609",
-    "startDate": "2027-01-01T15:00:00+05:30",
-    "endDate": "2027-01-03T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/couple-pottery/3900031414249849",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Third Wave Coffee Roasters: Ashok Nagar",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Shop 52/2, Sujaya Pride Building, Church St, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9746",
-        "longitude": "77.6067"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "COUPLE POTTERYMugs made for mornings together.What is better than sharing your favourite coffee? Having mugs that you made together!Forget the usual dinner and movie date. This time, get a little creative with your partner and turn an ordinary day into something worth remembering.In Couple Pottery,",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-31",
-        "availabilityEnds": "2027-01-03T18:29:05+05:30",
-        "validFrom": "2026-12-31",
-        "url": "https://allevents.in/bangalore/couple-pottery/3900031414249849"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Japanese Kintsugi",
-    "image": "https://cdn-az.allevents.in/events4/banners/de6245c0-0533-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798733084",
-    "startDate": "2027-01-01T13:00:00+05:30",
-    "endDate": "2027-02-07T18:29:05+05:30",
-    "url": "https://allevents.in/bangalore/japanese-kintsugi/3900031414257445",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": "Cafe De Verde: Bengaluru.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "395, 18th Main Road, 6th Block, Koramangala, Bengaluru, Karnataka 560095, India",
-        "addressLocality": "Bangalore",
-        "addressRegion": "KA",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "12.9408",
-        "longitude": "77.6233"
-      }
-    },
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "description": "Discover the timeless Japanese art of Kintsugi, where broken pottery is carefully restored to celebrate its history rather than hide its imperfections.In this beginner friendly workshop, you will learn the philosophy and techniques of Kintsugi while transforming broken ceramic pieces into beautiful",
-    "offers": [
-      {
-        "@type": "AggregateOffer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD",
-        "availabilityStarts": "2026-12-31",
-        "availabilityEnds": "2027-02-07T18:29:05+05:30",
-        "validFrom": "2026-12-31",
-        "url": "https://allevents.in/bangalore/japanese-kintsugi/3900031414257445"
       }
     ]
   },
@@ -2931,6 +2554,747 @@
         "availabilityEnds": "2027-01-02T23:00:00+05:30",
         "validFrom": "2026-12-31",
         "url": "https://allevents.in/bangalore/saturday-night-live-ftjunoon/3900031415077656"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Katha Gana: Bhajans Stories Conversations",
+    "image": "https://cdn-az.allevents.in/events2/banners/87314340-054d-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc380818-gmir.jpg?v=1798744094",
+    "startDate": "2027-01-08T18:30:00+05:30",
+    "endDate": "2027-01-08T20:10:00+05:30",
+    "url": "https://allevents.in/bangalore/katha-gana-bhajans-stories-conversations/3900031415096014",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Chowdiah Memorial Hall: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "16th Cross, G.D. Park Extension, 2nd Main Road, Malleswaram, Bengaluru, Karnataka 560003, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.0066",
+        "longitude": "77.5755"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "KATHA GANA: BHAJANS - STORIES - CONVERSATIONSA singer, a dancer and an author walk onto a stage, and bhakti, devotion itself, comes alive.AN EVENING UNLIKE A CONCERTFor centuries, people across India have found their own way to the divine. A queen gave up her palace. A weaver sang to the formless. P",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-31",
+        "availabilityEnds": "2027-01-08T20:10:00+05:30",
+        "validFrom": "2026-12-31",
+        "url": "https://allevents.in/bangalore/katha-gana-bhajans-stories-conversations/3900031415096014"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Flower Candle",
+    "image": "https://cdn-az.allevents.in/events7/banners/1086f080-0617-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc984838-gmir.jpg?v=1798830679",
+    "startDate": "2027-01-02T15:00:00+05:30",
+    "endDate": "2027-01-03T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/flower-candle/3900031415317822",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Blue Tokai Coffee Roasters, JP Nagar: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7th Phase, Phoenix 5, No 36 and 37, Kothnur Main Road, Kothnur, Santrupthi Nagar, Santhrupti Nagar, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.8843",
+        "longitude": "77.5829"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Create a candle that looks as beautiful as a blooming flower!In this hands-on creative workshop, explore the art of flower candle making and create your own floral-inspired candle. Discover how wax can be transformed into beautiful petal shapes, bringing together delicate details and the charm of bl",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-31",
+        "availabilityEnds": "2027-01-03T18:29:05+05:30",
+        "validFrom": "2026-12-31",
+        "url": "https://allevents.in/bangalore/flower-candle/3900031415317822"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Texture Art",
+    "image": "https://cdn-az.allevents.in/events10/banners/67f4e0c0-0554-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcd89818-gmir.jpg?v=1798747048",
+    "startDate": "2027-01-02T15:30:00+05:30",
+    "endDate": "2027-02-09T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/texture-art/3900031415452628",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "URU Whitefield: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pattandur Agrahara Road, Siddapura, Brookefield, Bengaluru, Karnataka 560066, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9613",
+        "longitude": "77.7325"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Unwind with colors, creativity, and a little bit of chaos at our Knife Painting Workshop.Discover the art of palette knife painting and create a textured masterpiece using bold strokes, layered colors, and expressive techniques. Whether you choose to paint landscapes, florals, or abstract art, this",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-31",
+        "availabilityEnds": "2027-02-09T18:29:05+05:30",
+        "validFrom": "2026-12-31",
+        "url": "https://allevents.in/bangalore/texture-art/3900031415452628"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Acrylic Pour Art",
+    "image": "https://cdn-az.allevents.in/events3/banners/d6bc6a00-0563-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc583828-gmir.jpg?v=1798753681",
+    "startDate": "2027-01-02T17:23:00+05:30",
+    "endDate": "2027-01-31T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/acrylic-pour-art/3900031415869502",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "URU Whitefield: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pattandur Agrahara Road, Siddapura, Brookefield, Bengaluru, Karnataka 560066, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9613",
+        "longitude": "77.7325"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Dive into the captivating world of Acrylic Pour Art in this fun and beginner friendly workshop. Perfect for anyone looking to explore the mesmerizing technique of fluid painting, this session lets colors flow freely and creativity shine without requiring any prior art experience. What You Will Learn",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-31",
+        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "validFrom": "2026-12-31",
+        "url": "https://allevents.in/bangalore/acrylic-pour-art/3900031415869502"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Tote Bag Painting",
+    "image": "https://cdn-az.allevents.in/events6/banners/ac0838d0-0571-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dce8e8d8-gmir.jpg?v=1798759627",
+    "startDate": "2027-01-02T18:15:00+05:30",
+    "endDate": "2027-01-05T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/tote-bag-painting/3900031416229607",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Tealogy Cafe (Neo): Bengaluru.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "644, 1st Floor, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9337",
+        "longitude": "77.6302"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Unleash Your Creativity at Our Tote Bag Painting WorkshopJoin us for an engaging and artistic Tote Bag Painting Workshop at Small World. This workshop is the perfect opportunity to express your creativity and design your own unique, eco-friendly tote bag. Whether youre an experienced artist or a com",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2026-12-31",
+        "availabilityEnds": "2027-01-05T18:29:05+05:30",
+        "validFrom": "2026-12-31",
+        "url": "https://allevents.in/bangalore/tote-bag-painting/3900031416229607"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Fun Boardgames Meetup",
+    "image": "https://cdn-az.allevents.in/events6/banners/c3010de0-0577-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcf8f8b8-gmir.jpg?v=1798762233",
+    "startDate": "2027-01-02T17:00:00+05:30",
+    "endDate": "2027-01-10T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/the-fun-boardgames-meetup/3900031416376633",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Buddiezz Cafe: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4th Floor, 614, 80 Feet Road, Next to Glen Bake House, 6th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.938",
+        "longitude": "77.6261"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "* Say no to boring weekends and get started with this joyful hobby. Dont think twice, just come over to our events where fun is guaranteed. We offer a wide range of carefully chosen board games (50+ board and card games) to rekindle the child in you and bring back those joyful days you experienced a",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-10T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/the-fun-boardgames-meetup/3900031416376633"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Loco Bear Bangalore",
+    "image": "https://cdn-az.allevents.in/events2/banners/323989f0-059e-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798778740",
+    "startDate": "2027-01-02T10:30:00+05:30",
+    "endDate": "2027-01-31T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/loco-bear-bangalore/3900031417501541",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Loco Bear: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jakkasandra Extension, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9274",
+        "longitude": "77.6402"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Welcome to Loco Bear - the ultimate entertainment destination where adrenaline meets adventure. With 35+ games under one roof, from multi-storey indoor go-karting and VR battles to trampoline flips and laser tag battles, there’s no slowing down here.This isn’t just a ticket - it’s your all-access pa",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/loco-bear-bangalore/3900031417501541"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Salsa Bachata Urbankiz Night",
+    "image": "https://cdn-az.allevents.in/events3/banners/44af0120-05a1-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798780060",
+    "startDate": "2027-01-08T22:00:00+05:30",
+    "endDate": "2027-01-29T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/salsa-bachata-urbankiz-night/3900031417514840",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "D Showstoppers Performing Arts Company: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "647, 27th Main Road, Opp. HDFC Bank, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.916",
+        "longitude": "77.652"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Socials / Social Dancing Parties / Salsa nights are a fantastic way to socialise and enhance your social dancing skillsPraveen Urbankiz, one of the most sought-after Urbankiz Artists in Asia, has traveled across 20+ countries and has shared his knowledge and passion for social dancing. * Audience :O",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-29T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/salsa-bachata-urbankiz-night/3900031417514840"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Mystery Rooms - Whitefield",
+    "image": "https://cdn-az.allevents.in/events9/banners/0254c390-05ac-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798784673",
+    "startDate": "2027-01-02T12:30:00+05:30",
+    "endDate": "2027-01-31T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/mystery-rooms-whitefield/3900031417580133",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Mystery Rooms, Whitefield: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "HCS Complex, Main Borewell Road 3rd Cross, Corner, Whitefield Rd, Bengaluru, Karnataka 560066, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9685",
+        "longitude": "77.7457"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "India's No.1 Live Escape Game, where a team of 2-8 people is locked in a mysterious space for an hour with a mission to accomplish, You must find clues, hints, and mysterious objects, solve puzzles, and challenge all your senses in order to escape in time. Mystery Rooms is a unique adventure game su",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/mystery-rooms-whitefield/3900031417580133"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Mystery Rooms - Indira Nagar, Bangalore",
+    "image": "https://cdn-az.allevents.in/events3/banners/42cb5260-05b4-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc080808-gmir.jpg?v=1798788217",
+    "startDate": "2027-01-02T12:30:00+05:30",
+    "endDate": "2027-01-31T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/mystery-rooms-indira-nagar-bangalore/3900031417645738",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Mystery Rooms, Indira Nagar: Bangalore",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 1133, 2nd Flr, 100 Ft. Road, Hal 2nd Stage, Opp The Black Rabbit, Vapor Pub, Indiranagar, Bengaluru, Karnataka 560038, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9695",
+        "longitude": "77.6415"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "India's No.1 Live Escape Game, where a team of 2-8 people is locked in a mysterious space for an hour with a mission to accomplish. You must find clues, hints, and mysterious objects, solve puzzles, and challenge all your senses in order to escape in time. Mystery Rooms is a unique adventure game su",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/mystery-rooms-indira-nagar-bangalore/3900031417645738"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Rico Vineyard and Winery Tour",
+    "image": "https://cdn-az.allevents.in/events8/banners/79b930f0-05c6-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1798796040",
+    "startDate": "2027-01-02T11:00:00+05:30",
+    "endDate": "2027-01-31T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/rico-vineyard-and-winery-tour/3900031417937101",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Rico Park (Winery and Vineyard): Singanayakanahall",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sy.No-12-1 Near Singanayakanahalli Raiway Gate, Nagadasanahalli, Main Road, Yelahanka, Singanayakanahalli, Bengaluru, Karnataka 560064, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "13.1508",
+        "longitude": "77.5698"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Welcome to Rico`s World of Wines, the very place where our wines begin their journey from grape to glass. India`s leading producer of wines, Rico Vineyards is located amidst the Yelahanka & Nandi Hill Road. A visit to our vineyards and winery is an enjoyable experience for people of all ages. Indulg",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/rico-vineyard-and-winery-tour/3900031417937101"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "COCKTAIL NIGHT FT. DEEP BHAMRA",
+    "image": "https://cdn-az.allevents.in/events1/banners/c395fa40-05cc-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc381858-gmir.jpg?v=1798798741",
+    "startDate": "2027-01-08T20:00:00+05:30",
+    "endDate": "2027-01-09T00:00:00+05:30",
+    "url": "https://allevents.in/bangalore/cocktail-night-ft-deep-bhamra/3900031418022802",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Nolimmits Lounge and Club: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "8, 2nd Floor, Allied Grande Plaza, Magrath Road, Above Nalli Silks Diagonally Opposite Garuda Mall, Near MG Road, Bengaluru, Karnataka 560025, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9703",
+        "longitude": "77.611"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Kick off the weekend with handcrafted pours, smooth mixes by Deep Bhamra, and free drinks for the ladies all evening.Call early to grab your table reservations and unwind with your favorite crew in Bengaluru.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-09T00:00:00+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/cocktail-night-ft-deep-bhamra/3900031418022802"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Art Therapy",
+    "image": "https://cdn-az.allevents.in/events4/banners/87fbbdf0-05f7-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcc8c8b8-gmir.jpg?v=1798817109",
+    "startDate": "2027-01-02T13:06:00+05:30",
+    "endDate": "2027-01-06T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/art-therapy/3900031418926910",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Zone 6 by Biopeak: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Third Floor, Biopeak, 56, 100 Feet Road, Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9751",
+        "longitude": "77.6413"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Art Therapy Feel, Express, Heal A soul-soothing creative session by Small WorldTake a breather from the chaos. Join us for Art Therapy, a guided experience where you use colors, shapes, and textures to process your emotions, calm your mind, and connect with yourself  all through the simple joy of a",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-06T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/art-therapy/3900031418926910"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Paint and Swap with Strangers",
+    "image": "https://cdn-az.allevents.in/events4/banners/a8f09520-060c-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc583818-gmir.jpg?v=1798826184",
+    "startDate": "2027-01-02T13:07:00+05:30",
+    "endDate": "2027-01-02T14:37:00+05:30",
+    "url": "https://allevents.in/bangalore/paint-and-swap-with-strangers/3900031419517424",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Tealogy Cafe (Neo): Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "644, 1st Floor, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9337",
+        "longitude": "77.6302"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Paint a canvas across the table from someone new, then swap. Yours goes home with them, theirs goes home with you. Come solo and leave with a story. All materials are included, and you leave with a finished painting made by a stranger.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-02T14:37:00+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/paint-and-swap-with-strangers/3900031419517424"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Plant &amp; Paint",
+    "image": "https://cdn-az.allevents.in/events4/banners/d71071a0-060c-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcd8b8a8-gmir.jpg?v=1798826261",
+    "startDate": "2027-01-09T15:00:00+05:30",
+    "endDate": "2027-01-09T16:00:00+05:30",
+    "url": "https://allevents.in/bangalore/plant-and-paint/3900031419519042",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Grace Platina, 727, Chinmaya Mission Hospital Road, Indira Nagar 1st Stage, Bengaluru, Karnataka 560038, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9787",
+        "longitude": "77.6455"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Celebrate creativity and nature at Plant & Paint, a refreshing workshop where participants decorate beautiful plant pots before potting their own indoor plant to take home. Combining painting, gardening, and mindful creativity, this experience encourages participants to create something both artisti",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-09T16:00:00+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/plant-and-paint/3900031419519042"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Make a Clay Version of Your Partner",
+    "image": "https://cdn-az.allevents.in/events1/banners/ffc33a40-060e-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc784828-gmir.jpg?v=1798827189",
+    "startDate": "2027-01-02T13:07:00+05:30",
+    "endDate": "2027-01-02T14:37:00+05:30",
+    "url": "https://allevents.in/bangalore/make-a-clay-version-of-your-partner/3900031419550509",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Tealogy Cafe (Neo): Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "644, 1st Floor, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9337",
+        "longitude": "77.6302"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Sculpt your partner in clay while they sculpt you. Accuracy is optional, laughing is likely. Come as a couple, or bring a photo. All materials are included, and you leave with a finished clay figure.",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-02T14:37:00+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/make-a-clay-version-of-your-partner/3900031419550509"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Art Roulette",
+    "image": "https://cdn-az.allevents.in/events7/banners/16b9d420-060f-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dc481818-gmir.jpg?v=1798827227",
+    "startDate": "2027-01-02T13:07:00+05:30",
+    "endDate": "2027-01-02T14:37:00+05:30",
+    "url": "https://allevents.in/bangalore/art-roulette/3900031419550848",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Tealogy Cafe (Neo): Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "644, 1st Floor, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9337",
+        "longitude": "77.6302"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "You start the painting. Strangers finish it.Art Roulette is part game, part painting session. Everyone begins with a canvas. Every 10 minutes, it moves to someone else. You add your bit, pass it on and pick up where another person left off.Your calm sunset might gain a flying auto-rickshaw. Someone'",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-02T14:37:00+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/art-roulette/3900031419550848"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Board Games Night",
+    "image": "https://cdn-az.allevents.in/events9/banners/381568f0-060f-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dcd8e8f8-gmir.jpg?v=1798827283",
+    "startDate": "2027-01-02T20:00:00+05:30",
+    "endDate": "2027-01-02T23:00:00+05:30",
+    "url": "https://allevents.in/bangalore/board-games-night/3900031419551344",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "URU Whitefield: Bengaluru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pattandur Agrahara Road, Siddapura, Brookefield, Bengaluru, Karnataka 560066, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9613",
+        "longitude": "77.7325"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Board Games NightBoard Games Night is all about connecting with people over exciting board games where like minded individuals come together to relax laugh strategise and build genuine friendships through shared fun and memorable experiencesInclusionsA friendly community host to guide the experience",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-02T23:00:00+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/board-games-night/3900031419551344"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Candle Painting",
+    "image": "https://cdn-az.allevents.in/events7/banners/9bb70750-0615-11f2-b9e9-19ec5c44d922-rimg-w1200-h600-dca89888-gmir.jpg?v=1798830033",
+    "startDate": "2027-01-02T16:11:00+05:30",
+    "endDate": "2027-01-31T18:29:05+05:30",
+    "url": "https://allevents.in/bangalore/candle-painting/3900031419721633",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Tealogy Cafe (Neo): Bengaluru.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "644, 1st Floor, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "12.9337",
+        "longitude": "77.6302"
+      }
+    },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Candle Painting Workshop  Create Relax GlowStep into a world of creativity and calm with our Candle Painting Workshop  where art meets mindfulness Whether you an artist or someone who just wants to try something new this experience is designed for everyoneIn this hands on session you l learn how to",
+    "offers": [
+      {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01",
+        "availabilityEnds": "2027-01-31T18:29:05+05:30",
+        "validFrom": "2027-01-01",
+        "url": "https://allevents.in/bangalore/candle-painting/3900031419721633"
       }
     ]
   },
@@ -3316,6 +3680,61 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Turn Up 2027",
+    "url": "https://all.events/go/80005616824096",
+    "description": "🔥❤️‍🔥 TURN UP 2027 – SOUTH INDIAN NEW YEAR PARTY! ❤️‍🔥🔥 🎬 MADRAS MAFIA × BABYLONIA × BIG MAMA ENTERTAINMENT PRESENTS 👑 ✨ TURN UP 2027 – NEW YEAR CELEBRATION! ✨ 📅 DATE: Friday, 1st January 20",
+    "image": [
+      "https://cdn2.allevents.in/thumbs/thumb6b36d95ce8ccf.jpg",
+      "https://cdn2.allevents.in/thumbs/live6b36d96c5671e.jpeg",
+      "https://cdn2.allevents.in/thumbs/live6b36d96c53d08.jpeg",
+      "https://cdn2.allevents.in/thumbs/live6b36d96c4cbd3.jpeg",
+      "https://cdn2.allevents.in/thumbs/live6b36d96bc8549.jpeg",
+      "https://cdn2.allevents.in/thumbs/live6b36d96b56451.jpeg"
+    ],
+    "startDate": "2027-01-01T20:00:00.000Z",
+    "endDate": "2027-01-02T01:00:00.000Z",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Babylonia - Global Food and Cocktails",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7th Block, 9, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "addressLocality": "Bangalore",
+        "addressRegion": "KA",
+        "addressCountry": "India"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 12.936228,
+        "longitude": 77.6157097
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "GLAMBU",
+      "url": "https://all.events/org/27862034",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": 27,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR",
+      "url": "https://all.events/go/80005616824096",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2027-01-01T20:00:00.000Z"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "TIRANGA RALLY HIKE - MAKALIDURGA FORT - REPUBLIC DAY BANGALORE",
     "image": "https://cdn-az.allevents.in/events4/banners/b52cfc0704f9e9801f16ec91c9c2af3833fc74110e23dfc0ba5ddc7d3740080b-rimg-w1200-h600-dc080808-gmir.jpg?v=1797265926",
     "startDate": "2027-01-26T05:00:00+05:30",
@@ -3459,19 +3878,19 @@
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
       "@type": "Place",
-      "name": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+      "name": "Kaarya Shared Workspaces",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "KDP Building",
-        "postalCode": "560029",
+        "streetAddress": "15th Cross Road",
+        "postalCode": "560078",
         "addressLocality": "Bengaluru",
         "addressRegion": "KA",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "12.9345742",
-        "longitude": "77.6094961"
+        "latitude": "12.9066301",
+        "longitude": "77.5766065"
       }
     },
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
